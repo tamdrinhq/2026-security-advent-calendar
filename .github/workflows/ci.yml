@@ -1,0 +1,22 @@
+name: CI Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JS syntax
+        run: |
+          node --check assets/app.js
+          node --check assets/icons.js
+          node --check scripts/validate.mjs
+      - name: Run repository validation
+        run: node scripts/validate.mjs

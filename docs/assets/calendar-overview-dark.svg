@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="Architecture diagram of the 2026 Australian Security Advent Calendar">
+  <rect x="0" y="0" width="920" height="340" rx="10" fill="#0f1722" stroke="#27384d" stroke-width="1.5"/>
+  <text x="44" y="48" font-family="Jost, system-ui, sans-serif" font-size="20" font-weight="600" fill="#f2f4f0">2026 Australian Security Advent Calendar</text>
+  <text x="44" y="72" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="13" fill="#98a8b9">Static-first civic satire · zero trackers · audited citations · GitHub Pages</text>
+
+  <!-- Node 1: Dataset -->
+  <rect x="44" y="108" width="188" height="148" rx="6" fill="#152130" stroke="#3a506b" stroke-width="2"/>
+  <rect x="44" y="108" width="188" height="8" rx="2" fill="#e06d4c"/>
+  <text x="64" y="146" font-family="Jost, system-ui, sans-serif" font-size="14" font-weight="700" fill="#f39a7f">01 · AUDITED DATA</text>
+  <text x="64" y="172" font-family="Jost, system-ui, sans-serif" font-size="16" font-weight="600" fill="#f2f4f0">31 Incident Days</text>
+  <text x="64" y="196" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="12" fill="#cdd6e0">2016–2026 public record</text>
+  <text x="64" y="216" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="12" fill="#cdd6e0">OAIC, ACMA, ACSC &amp; court</text>
+  <text x="64" y="236" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="12" fill="#98a8b9">data/incidents.json</text>
+
+  <!-- Arrow 1 -->
+  <path d="M236 182h34m-8-7l8 7-8 7" fill="none" stroke="#c9d3de" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 2: Stamp UI -->
+  <rect x="274" y="108" width="188" height="148" rx="6" fill="#152130" stroke="#3a506b" stroke-width="2"/>
+  <rect x="274" y="108" width="188" height="8" rx="2" fill="#eab64d"/>
+  <text x="294" y="146" font-family="Jost, system-ui, sans-serif" font-size="14" font-weight="700" fill="#f5cd78">02 · STAMP SHEET</text>
+  <text x="294" y="172" font-family="Jost, system-ui, sans-serif" font-size="16" font-weight="600" fill="#f2f4f0">Risograph UI</text>
+  <text x="294" y="196" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="12" fill="#cdd6e0">31 bespoke SVG icons</text>
+  <text x="294" y="216" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="12" fill="#cdd6e0">Filters, search &amp; modal</text>
+  <text x="294" y="236" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="12" fill="#98a8b9">Light Paper + SOC Dark</text>
+
+  <!-- Arrow 2 -->
+  <path d="M466 182h34m-8-7l8 7-8 7" fill="none" stroke="#c9d3de" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 3: Survival Kit -->
+  <rect x="504" y="108" width="188" height="148" rx="6" fill="#152130" stroke="#3a506b" stroke-width="2"/>
+  <rect x="504" y="108" width="188" height="8" rx="2" fill="#4fa397"/>
+  <text x="524" y="146" font-family="Jost, system-ui, sans-serif" font-size="14" font-weight="700" fill="#7fd0c4">03 · ACTION PLAN</text>
+  <text x="524" y="172" font-family="Jost, system-ui, sans-serif" font-size="16" font-weight="600" fill="#f2f4f0">AU Survival Kit</text>
+  <text x="524" y="196" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="12" fill="#cdd6e0">Exposure bingo ranking</text>
+  <text x="524" y="216" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="12" fill="#cdd6e0">Equifax/Experian, passkeys</text>
+  <text x="524" y="236" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="12" fill="#98a8b9">localStorage only (0 bytes sent)</text>
+
+  <!-- Arrow 3 -->
+  <path d="M696 182h34m-8-7l8 7-8 7" fill="none" stroke="#c9d3de" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 4: Delivery -->
+  <rect x="734" y="108" width="142" height="148" rx="6" fill="#0b121b" stroke="#3ddc97" stroke-width="2"/>
+  <rect x="734" y="108" width="142" height="8" rx="2" fill="#3ddc97"/>
+  <text x="752" y="146" font-family="Jost, system-ui, sans-serif" font-size="14" font-weight="700" fill="#3ddc97">04 · SHIP</text>
+  <text x="752" y="172" font-family="Jost, system-ui, sans-serif" font-size="16" font-weight="600" fill="#f8f8f4">CI + Pages</text>
+  <text x="752" y="196" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="12" fill="#c9d3de">Schema &amp; URL gate</text>
+  <text x="752" y="216" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="12" fill="#c9d3de">XML &amp; link audit</text>
+  <text x="752" y="236" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="12" fill="#c9d3de">GitHub Pages</text>
+
+  <!-- Footer bar -->
+  <line x1="44" y1="286" x2="876" y2="286" stroke="#27384d" stroke-width="1"/>
+  <text x="44" y="310" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="12" fill="#98a8b9">Dual licensed: MIT (code &amp; workflows) · CC BY 4.0 (editorial text, dataset &amp; original SVG art)</text>
+  <text x="876" y="310" text-anchor="end" font-family="Jost, system-ui, sans-serif" font-size="12" font-weight="600" fill="#f2f4f0">tamdrinhq · audited 20 Dec 2026</text>
+</svg>

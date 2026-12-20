@@ -1,0 +1,39 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Tamdrin HQ
+
+This license applies to all original editorial text, satirical commentary,
+the curated incident dataset (`data/incidents.json`), documentation prose
+(`docs/*.md`), and original SVG artwork (`assets/icons.js`, `docs/assets/*.svg`)
+in the 2026 Australian Security Advent Calendar repository.
+
+Note: Third-party brand assets (`brand/tamdrin-logo.svg` and
+`brand/tamdrin-logo-dark.svg`) remain the property of Tamdrin HQ. Referenced
+public reports, regulator determinations, and court judgments belong to their
+respective publishers (including Commonwealth entities under CC BY 4.0 where
+indicated) and are linked for citation and attribution.
+
+------------------------------------------------------------------------------
+
+You are free to:
+
+  * Share — copy and redistribute the material in any medium or format for any
+    purpose, even commercially.
+  * Adapt — remix, transform, and build upon the material for any purpose,
+    even commercially.
+
+Under the following terms:
+
+  * Attribution — You must give appropriate credit, provide a link to the
+    license, and indicate if changes were made. You may do so in any
+    reasonable manner, but not in any way that suggests the licensor endorses
+    you or your use.
+  * No additional restrictions — You may not apply legal terms or
+    technological measures that legally restrict others from doing anything
+    the license permits.
+
+Full legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source code, stylesheets, client-side scripts, validation tooling, and GitHub
+Actions workflows are separately licensed under the MIT License — see `LICENSE`.
