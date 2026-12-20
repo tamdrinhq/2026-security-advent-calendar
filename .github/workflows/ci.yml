@@ -16,7 +16,7 @@ jobs:
       - name: Check JS syntax
         run: |
           node --check assets/app.js
-          node --check assets/icons.js
+          node --check assets/art.js
           node --check scripts/validate.mjs
       - name: Run repository validation
         run: node scripts/validate.mjs

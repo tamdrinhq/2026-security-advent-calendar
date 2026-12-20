@@ -1,268 +1,133 @@
 <!doctype html>
-<html lang="en-AU" data-theme="light">
+<html lang="en-AU">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>2026 Australian Security Advent Calendar — by Tamdrin</title>
-  <meta name="description" content="Cybersecurity awareness month has been extended to 31 December 2026. A dry-wit, citation-audited 31-day advent calendar of Australia's biggest cyber disasters—with practical steps to protect yourself." />
-  <meta property="og:title" content="2026 Australian Security Advent Calendar" />
-  <meta property="og:description" content="31 audited days of Australian data breaches, outages, privacy rulings, and scams—plus a zero-tracker survival kit." />
+  <title>The 2026 Australian Security Advent Calendar</title>
+  <meta name="description" content="A festive, dry-wit, citation-audited Australian Security Advent Calendar featuring 25 illustrated doors, a 2026 daily media archive, and an illuminated survival almanac." />
+  <meta property="og:title" content="The 2026 Australian Security Advent Calendar" />
+  <meta property="og:description" content="Twenty-five doors of festive Australian cyber history, dry wit, and practical defence—by Tamdrin." />
   <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="https://tamdrin.com.au/assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Newsreader:ital,wght@1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body id="top">
-  <header class="site-head">
-    <div class="wrap head-row">
-      <a class="wordmark" href="#top">
-        <svg viewBox="0 0 30 30" width="30" height="30" aria-hidden="true">
-          <rect x="2" y="2" width="26" height="26" rx="2.5" fill="var(--ink)" />
-          <rect x="6" y="6" width="18" height="18" rx="1" fill="none" stroke="var(--accent-gold)" stroke-width="1.6" stroke-dasharray="2.5 2" />
-          <path d="M15 9.5l5 2.2v4.1c0 3.2-2.2 5.2-5 6.2-2.8-1-5-3-5-6.2v-4.1l5-2.2z" fill="var(--mint)" />
-        </svg>
-        <span>AU Security Advent 2026</span>
-      </a>
-      <nav class="head-nav" aria-label="Primary">
-        <a href="#calendar">Calendar</a>
-        <a href="#protect">Protect yourself</a>
-        <a href="#sources">Sources &amp; audit</a>
+  <canvas id="starlight-canvas" aria-hidden="true"></canvas>
+  <div class="botanical-frame" id="botanical-frame" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <header class="masthead">
+      <h1 class="masthead-title">
+        <span class="title-line-top">
+          <span class="flourish flourish-l" aria-hidden="true"></span>
+          <span>The 2026</span>
+          <span class="flourish flourish-r" aria-hidden="true"></span>
+        </span>
+        <span class="title-line-main">Australian Security</span>
+        <span class="title-line-bottom">
+          <span>Advent</span>
+          <span id="title-crest-slot" aria-hidden="true"></span>
+          <span>Calendar</span>
+        </span>
+      </h1>
+
+      <nav class="tab-nav" role="tablist" aria-label="Main navigation">
+        <button type="button" class="tab-btn" role="tab" data-tab="calendar" aria-selected="true" aria-controls="panel-calendar">Advent Calendar</button>
+        <button type="button" class="tab-btn" role="tab" data-tab="archive" aria-selected="false" aria-controls="panel-archive">Media Archive by Day</button>
+        <button type="button" class="tab-btn" role="tab" data-tab="protect" aria-selected="false" aria-controls="panel-protect">Protect Yourself</button>
       </nav>
-      <div class="head-actions">
-        <button type="button" class="btn btn-ghost btn-sm" id="theme-toggle" aria-pressed="false">SOC Dark</button>
-        <a class="btn btn-sm btn-hide-mobile" href="#protect">Protect yourself</a>
-      </div>
-    </div>
-  </header>
+    </header>
 
-  <main>
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-primary">
-          <span class="kicker">Cybersecurity Awareness Month · Extended to 31 Dec 2026</span>
-          <h1>Thirty-one days of Australian security history, with the receipts.</h1>
-          <p class="hero-lead">
-            From #CensusFail to the December 2026 retail cyber wave—a dry-wit, citation-audited commemorative stamp sheet celebrating the breaches, outages, privacy rulings, and scams that brought us all closer together.
-          </p>
-          <div class="hero-ctas">
-            <button type="button" class="btn btn-ochre" id="open-today-btn">Open Today · 20 Dec</button>
-            <button type="button" class="btn btn-on-dark-outline" id="hero-ciso-btn">Unlock Future Doors (CISO Mode)</button>
+    <main>
+      <!-- TAB 1: Pure Advent Calendar Focus -->
+      <section class="tab-panel" id="panel-calendar" data-panel="calendar" role="tabpanel">
+        <div class="wrap">
+          <div class="counter-stage">
+            <button type="button" class="brass-plaque" id="breach-plaque" aria-label="Days since Australia's last major breach: 0. Click to re-check.">
+              <span class="plaque-label">Days Since Australia’s<br />Last Major Breach</span>
+              <span class="flap-group" aria-hidden="true">
+                <span class="flap-digit">0</span>
+                <span class="flap-digit">0</span>
+              </span>
+            </button>
           </div>
-          <div class="proof-strip" aria-label="Calendar highlights">
-            <div>
-              <span class="proof-num">31</span>
-              <span class="proof-label">Audited December doors</span>
+
+          <div class="calendar-grid" id="calendar-grid" aria-live="polite">
+            <div class="archive-empty" style="grid-column:1/-1">Opening the storybook box…</div>
+          </div>
+
+          <details class="whisper-audit">
+            <summary>Sources &amp; audit note · Last checked 20 December 2026</summary>
+            <p>
+              All figures, regulatory statuses, and distinctions between availability outages (e.g. #CensusFail &amp; NAB’s 9 Dec DDoS) and data breaches are drawn from public disclosures, OAIC, ACMA, ASD/ACSC, court/tribunal rulings (including <em>[2026] ARTA 130</em> &amp; <em>[2025] FCA 1224</em>), and Australian press. Days 21–25 remain honestly wax-sealed until those dates arrive. Zero trackers or cookies are used. Code is licensed <a href="https://github.com/tamdrinhq/2026-security-advent-calendar/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT</a>; original editorial, dataset &amp; artwork are <a href="https://github.com/tamdrinhq/2026-security-advent-calendar/blob/main/LICENSE-CONTENT" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- TAB 2: 2026 Calendar Year Media Archive by Day -->
+      <section class="tab-panel" id="panel-archive" data-panel="archive" role="tabpanel" hidden>
+        <div class="wrap">
+          <div class="section-intro">
+            <h2>2026 Media Archive by Day</h2>
+            <p>Publicly available Australian cybersecurity reporting, ASX disclosures, and regulator statements—strictly from the 2026 calendar year.</p>
+          </div>
+
+          <div class="archive-controls">
+            <div class="filter-pills" role="group" aria-label="Filter 2026 archive">
+              <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">All 2026</button>
+              <button type="button" class="filter-pill" data-filter="dec2026" aria-pressed="false">December Wave</button>
+              <button type="button" class="filter-pill" data-filter="breach" aria-pressed="false">Data Breaches</button>
+              <button type="button" class="filter-pill" data-filter="outage" aria-pressed="false">Outages · No Leak</button>
+              <button type="button" class="filter-pill" data-filter="regulator" aria-pressed="false">Regulators &amp; Law</button>
             </div>
-            <div>
-              <span class="proof-num">2016–26</span>
-              <span class="proof-label">Public incident archive</span>
+            <label class="sr-only" for="archive-search">Search 2026 archive</label>
+            <input class="archive-search" id="archive-search" type="search" placeholder="Search Woolworths, NAB, ACMA…" />
+          </div>
+
+          <div class="timeline" id="timeline-list" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- TAB 3: Illuminated Australian Cyber Survival Almanac -->
+      <section class="tab-panel" id="panel-protect" data-panel="protect" role="tabpanel" hidden>
+        <div class="wrap">
+          <div class="section-intro">
+            <h2>An Illuminated Australian Cyber Survival Almanac</h2>
+            <p>Six small, dryly-delivered rituals that defeat the vast majority of breaches and scams.</p>
+          </div>
+
+          <div class="almanac-progress">
+            <div class="progress-ribbon">
+              <span id="ritual-count">0 of 6 Completed</span>
+              <span class="progress-bar-mini" aria-hidden="true"><span id="ritual-bar"></span></span>
+              <span style="opacity:.72;font-weight:500;">Saved locally in your browser</span>
             </div>
-            <div>
-              <span class="proof-num">$2.18B</span>
-              <span class="proof-label">Reported scam losses (NASC)</span>
-            </div>
-            <div>
-              <span class="proof-num">0</span>
-              <span class="proof-label">Cookies or trackers</span>
-            </div>
           </div>
+
+          <div class="almanac-grid" id="almanac-grid"></div>
         </div>
+      </section>
+    </main>
 
-        <aside class="hero-side" aria-label="Personal exposure tracker">
-          <div class="exposure-card">
-            <p class="eyebrow">Have I Been Australian-ed?</p>
-            <h2>Your personal breach bingo score</h2>
-            <div class="score-row">
-              <div class="score-box">
-                <strong id="stat-opened">0 / 31</strong>
-                <span>Doors opened</span>
-              </div>
-              <div class="score-box">
-                <strong id="stat-affected">0</strong>
-                <span>Incidents ticked</span>
-              </div>
-            </div>
-            <div class="progress-track" aria-hidden="true">
-              <div class="progress-fill" id="progress-fill"></div>
-            </div>
-            <div class="tier-badge">
-              <strong id="tier-title">Off-Grid Bushranger (Unverified)</strong>
-              <p id="tier-desc">Open a door and tick the breaches that hit you to build a custom action plan.</p>
-            </div>
-            <a class="btn btn-sm" style="width:100%" href="#protect">View my protection checklist →</a>
-            <p class="exposure-note">100% client-side in your browser’s localStorage. We collect zero data—because irony has limits.</p>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section" id="calendar">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <h2>The December 2026 Stamp Sheet</h2>
-            <p>Each door pairs deadpan editorial commentary with verified regulator facts, direct citations, and one 60-second defensive habit. No corporate logos were harmed.</p>
-          </div>
-        </div>
-
-        <div class="controls">
-          <div class="filter-group" role="group" aria-label="Filter incidents">
-            <button type="button" class="pill" data-filter="all" aria-pressed="true">All 31</button>
-            <button type="button" class="pill" data-filter="breach" aria-pressed="false">Data Breaches</button>
-            <button type="button" class="pill" data-filter="outage" aria-pressed="false">Outages &amp; Infra</button>
-            <button type="button" class="pill" data-filter="privacy" aria-pressed="false">Privacy &amp; Law</button>
-            <button type="button" class="pill" data-filter="scam" aria-pressed="false">Scams &amp; AI</button>
-            <button type="button" class="pill" data-filter="wave2026" aria-pressed="false">2026 Wave</button>
-          </div>
-          <div class="controls-right">
-            <label class="sr-only" for="search-input">Search incidents</label>
-            <input class="search-input" id="search-input" type="search" placeholder="Search Optus, Bunnings, Yotpo…" />
-            <button type="button" class="toggle-chip" id="ciso-toggle" aria-pressed="false">Unlock Doors 21–31 (Spoil Me)</button>
-          </div>
-        </div>
-
-        <div class="stamp-grid" id="stamp-grid" aria-live="polite">
-          <div class="empty-state">Loading audited 31-day calendar…</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="protect">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <h2>Protect Yourself: The Australian Survival Kit</h2>
-            <p>Laughing helps, credit bans help more. Six practical, mostly free steps grounded in ASD/ACSC, IDCARE, OAIC, and ACMA guidance.</p>
-          </div>
-        </div>
-
-        <div class="priority-banner" id="priority-banner"></div>
-        <div class="kit-grid" id="kit-grid"></div>
-      </div>
-    </section>
-
-    <section class="section" id="sources">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <h2>Sources &amp; Audit Method</h2>
-            <p>Every figure, court status, and distinction between outages and data breaches was audited on 20 December 2026.</p>
-          </div>
-        </div>
-
-        <p class="method-copy">
-          Dates, affected-record estimates, and regulatory statuses are compiled from official public disclosures, Commonwealth and state regulator releases (OAIC, ACMA, ASD/ACSC, NASC, Scamwatch, APRA, NSW Audit Office), court judgments, and tier-1 Australian reporting. We explicitly distinguish <strong>non-breach outages/DDoS incidents</strong> (such as #CensusFail and NAB’s 9 December 2026 DDoS outage) from personal data breaches, and reflect ongoing legal status accurately (Optus and Medibank OAIC penalty cases remain before the Federal Court; Bunnings’ 2024 FRT determination was partially overturned by the ART on 4 February 2026 in <em>[2026] ARTA 130</em>).
-        </p>
-
-        <div class="license-note">
-          <strong>Dual License &amp; Independence:</strong> Source code, stylesheets, scripts, and CI workflows are licensed under <strong>MIT</strong> (<a href="https://github.com/tamdrinhq/2026-security-advent-calendar/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>). Original editorial copy, satirical commentary, the curated <code>data/incidents.json</code> dataset, and original SVG artwork are licensed under <strong>CC BY 4.0</strong> (<a href="https://github.com/tamdrinhq/2026-security-advent-calendar/blob/main/LICENSE-CONTENT" target="_blank" rel="noopener noreferrer">LICENSE-CONTENT</a>). No referenced organisation endorses this site.
-        </div>
-
-        <details class="sources-accordion">
-          <summary>Every day, verified status, and primary source (Days 1–31)</summary>
-          <div class="table-scroll">
-            <table class="audit-table">
-              <thead>
-                <tr>
-                  <th>Day</th>
-                  <th>Incident</th>
-                  <th>Type</th>
-                  <th>Verified Scale</th>
-                  <th>Regulatory Status</th>
-                  <th>Primary Sources</th>
-                </tr>
-              </thead>
-              <tbody id="audit-tbody"></tbody>
-            </table>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <section class="triage-band" aria-label="Australian emergency cyber helpdesks">
-      <div class="wrap">
-        <div class="triage-head">
-          <div>
-            <h2>Caught in a breach or scam right now?</h2>
-            <p>Skip the doomscrolling—go straight to official, free Australian support.</p>
-          </div>
-        </div>
-        <div class="triage-grid">
-          <a class="triage-item" href="https://www.idcare.org/" target="_blank" rel="noopener noreferrer">
-            <strong>IDCARE</strong>
-            <span class="triage-num">1800 595 160</span>
-            <span>Free identity &amp; cyber recovery specialists</span>
-          </a>
-          <a class="triage-item" href="https://www.cyber.gov.au/report-and-recover/report" target="_blank" rel="noopener noreferrer">
-            <strong>ReportCyber (ASD/ACSC)</strong>
-            <span class="triage-num">1300 CYBER1</span>
-            <span>Log cybercrime &amp; get credit-ban reference</span>
-          </a>
-          <a class="triage-item" href="https://www.scamwatch.gov.au/" target="_blank" rel="noopener noreferrer">
-            <strong>Scamwatch (NASC)</strong>
-            <span class="triage-num">scamwatch.gov.au</span>
-            <span>Report phishing, texts &amp; impersonation scams</span>
-          </a>
-          <a class="triage-item" href="https://www.servicesaustralia.gov.au/" target="_blank" rel="noopener noreferrer">
-            <strong>Services Australia Scams</strong>
-            <span class="triage-num">1800 941 126</span>
-            <span>myGov, Medicare &amp; Centrelink ID helpdesk</span>
-          </a>
-          <a class="triage-item" href="https://www.oaic.gov.au/" target="_blank" rel="noopener noreferrer">
-            <strong>OAIC</strong>
-            <span class="triage-num">oaic.gov.au</span>
-            <span>Privacy complaints &amp; NDB breach scheme</span>
-          </a>
-          <a class="triage-item" href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">
-            <strong>Have I Been Pwned</strong>
-            <span class="triage-num">haveibeenpwned.com</span>
-            <span>Check if your email appeared in past leaks</span>
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-foot">
-    <div class="wrap">
-      <div class="foot-top">
-        <div class="foot-brand">
-          <a class="wordmark" href="#top">
-            <svg viewBox="0 0 30 30" width="30" height="30" aria-hidden="true">
-              <rect x="2" y="2" width="26" height="26" rx="2.5" fill="var(--ink)" />
-              <rect x="6" y="6" width="18" height="18" rx="1" fill="none" stroke="var(--accent-gold)" stroke-width="1.6" stroke-dasharray="2.5 2" />
-              <path d="M15 9.5l5 2.2v4.1c0 3.2-2.2 5.2-5 6.2-2.8-1-5-3-5-6.2v-4.1l5-2.2z" fill="var(--mint)" />
-            </svg>
-            <span>AU Security Advent 2026</span>
-          </a>
-          <p>Dry wit, audited citations, zero trackers. Open data, open source.</p>
-        </div>
-        <ul class="foot-links">
-          <li><a href="#protect">Protect yourself</a></li>
-          <li><a href="#sources">Sources and audit log</a></li>
-          <li><a href="https://github.com/tamdrinhq/2026-security-advent-calendar" target="_blank" rel="noopener noreferrer">Code and data on GitHub</a></li>
-        </ul>
-      </div>
-
-      <div class="colophon">
-        <p class="made">
-          <span>Made with
-            <svg class="heart" viewBox="0 0 24 24" role="img" aria-label="love">
-              <path d="M12 20.5C5.5 16 3 13 3 9.2 3 6.6 5 4.6 7.6 4.6c1.8 0 3.4 1 4.4 2.6 1-1.6 2.6-2.6 4.4-2.6 2.6 0 4.6 2 4.6 4.6 0 3.8-2.5 6.8-9 11.3z"></path>
-            </svg>
-          by</span>
-        </p>
-        <a class="maker" href="https://tamdrin.com.au" target="_blank" rel="noopener noreferrer">
-          <img id="tamdrin-footer-logo" src="brand/tamdrin-logo.svg" alt="Tamdrin" width="168" height="34" />
-        </a>
-        <p class="checked">Code: MIT · Editorial, dataset &amp; SVG art: CC BY 4.0 · All 31 citations last audited 20 December 2026.</p>
-        <button type="button" class="breach-counter-pill" id="breach-counter-pill">
-          Days since Australia’s last major breach: <strong>0</strong>
-        </button>
-      </div>
-    </div>
-  </footer>
+    <!-- Exact minimal footer using official SVG logo from https://tamdrin.com.au -->
+    <footer class="tamdrin-footer">
+      <a class="made-line" href="https://tamdrin.com.au" target="_blank" rel="noopener noreferrer" aria-label="Made with love by Tamdrin">
+        <span>Made with</span>
+        <svg class="made-heart" viewBox="0 0 24 24" role="img" aria-label="love">
+          <path d="M12 20.5C5.5 16 3 13 3 9.2 3 6.6 5 4.6 7.6 4.6c1.8 0 3.4 1 4.4 2.6 1-1.6 2.6-2.6 4.4-2.6 2.6 0 4.6 2 4.6 4.6 0 3.8-2.5 6.8-9 11.3z"></path>
+        </svg>
+        <span>by</span>
+        <svg class="tamdrin-svg" viewBox="57 62 189 36" aria-hidden="true">
+          <path transform="translate(57.21,94)" fill="currentColor" d="M13.4765625 -28.0859375V-21.875H20.95703125V-17.48046875H13.4765625V-7.12890625Q13.4765625 -5.6640625 14.189453125 -5.029296875Q14.90234375 -4.39453125 16.5625 -4.39453125H20.95703125V0.0H16.15234375Q11.23046875 0.0 9.4921875 -1.572265625Q7.75390625 -3.14453125 7.75390625 -7.40234375V-17.48046875H2.16796875V-21.875H7.75390625V-28.0859375Z M36.25390625 -10.2734375Q33.05078125 -10.2734375 31.78125 -9.453125Q30.51171875 -8.6328125 30.51171875 -6.640625Q30.51171875 -5.15625 31.390625 -4.27734375Q32.26953125 -3.3984375 33.7734375 -3.3984375Q36.0390625 -3.3984375 37.2890625 -5.107421875Q38.5390625 -6.81640625 38.5390625 -9.8828125V-10.2734375ZM44.22265625 -12.48046875V0.0H38.5390625V-2.44140625Q37.50390625 -0.99609375 35.8828125 -0.21484375Q34.26171875 0.56640625 32.30859375 0.56640625Q28.578125 0.56640625 26.498046875 -1.40625Q24.41796875 -3.37890625 24.41796875 -6.9140625Q24.41796875 -10.7421875 26.8984375 -12.568359375Q29.37890625 -14.39453125 34.57421875 -14.39453125H38.5390625V-15.3515625Q38.5390625 -16.73828125 37.533203125 -17.451171875Q36.52734375 -18.1640625 34.57421875 -18.1640625Q32.5234375 -18.1640625 30.599609375 -17.646484375Q28.67578125 -17.12890625 26.5859375 -15.99609375V-20.87890625Q28.48046875 -21.66015625 30.43359375 -22.03125Q32.38671875 -22.40234375 34.57421875 -22.40234375Q39.90625 -22.40234375 42.064453125 -20.234375Q44.22265625 -18.06640625 44.22265625 -12.48046875Z M58.640625 -19.6875Q59.28515625 -21.07421875 60.28125 -21.73828125Q61.27734375 -22.40234375 62.72265625 -22.40234375Q65.5546875 -22.40234375 66.638671875 -20.44921875Q67.72265625 -18.49609375 67.72265625 -12.32421875V0.0H63.03515625V-14.04296875Q63.03515625 -16.484375 62.6640625 -17.3046875Q62.29296875 -18.125 61.31640625 -18.125Q60.33984375 -18.125 59.94921875 -17.28515625Q59.55859375 -16.4453125 59.55859375 -14.04296875V0.0H54.9296875V-14.04296875Q54.9296875 -16.4453125 54.5390625 -17.28515625Q54.1484375 -18.125 53.171875 -18.125Q52.1953125 -18.125 51.82421875 -17.3046875Q51.453125 -16.484375 51.453125 -14.04296875V0.0H46.765625V-21.875H50.92578125V-19.609375Q51.4140625 -20.8984375 52.48828125 -21.650390625Q53.5625 -22.40234375 54.890625 -22.40234375Q56.21875 -22.40234375 57.3125 -21.611328125Q58.40625 -20.8203125 58.640625 -19.6875Z M83.1953125 -18.76953125V-30.390625H88.8984375V0.0H83.1953125V-3.2421875Q82.27734375 -1.34765625 80.822265625 -0.390625Q79.3671875 0.56640625 77.39453125 0.56640625Q73.64453125 0.56640625 71.57421875 -2.44140625Q69.50390625 -5.44921875 69.50390625 -10.91796875Q69.50390625 -16.46484375 71.603515625 -19.43359375Q73.703125 -22.40234375 77.58984375 -22.40234375Q79.34765625 -22.40234375 80.744140625 -21.494140625Q82.140625 -20.5859375 83.1953125 -18.76953125ZM75.2265625 -10.87890625Q75.2265625 -7.71484375 76.28125 -5.91796875Q77.3359375 -4.12109375 79.19140625 -4.12109375Q81.046875 -4.12109375 82.12109375 -5.91796875Q83.1953125 -7.71484375 83.1953125 -10.87890625Q83.1953125 -14.04296875 82.12109375 -15.83984375Q81.046875 -17.63671875 79.19140625 -17.63671875Q77.3359375 -17.63671875 76.28125 -15.83984375Q75.2265625 -14.04296875 75.2265625 -10.87890625Z M112.80859375 -15.83984375Q111.87109375 -16.69921875 110.611328125 -17.12890625Q109.3515625 -17.55859375 107.84765625 -17.55859375Q106.03125 -17.55859375 104.673828125 -16.923828125Q103.31640625 -16.2890625 102.57421875 -15.078125Q102.10546875 -14.3359375 101.919921875 -13.28125Q101.734375 -12.2265625 101.734375 -10.078125V0.0H96.01171875V-21.875H101.734375V-18.4765625Q102.57421875 -20.3515625 104.3125 -21.376953125Q106.05078125 -22.40234375 108.375 -22.40234375Q109.546875 -22.40234375 110.669921875 -22.119140625Q111.79296875 -21.8359375 112.80859375 -21.2890625Z M117.2265625 -21.875H128.5546875V-4.39453125H135.6640625V0.0H115.703125V-4.39453125H122.83203125V-17.48046875H117.2265625ZM122.83203125 -32.51953125H128.5546875V-25.83984375H122.83203125Z M156.41015625 -14.19921875V0.0H150.7265625V-13.3203125Q150.7265625 -15.703125 150.052734375 -16.728515625Q149.37890625 -17.75390625 147.85546875 -17.75390625Q146.3125 -17.75390625 145.423828125 -16.3671875Q144.53515625 -14.98046875 144.53515625 -12.51953125V0.0H138.8515625V-21.875H144.53515625V-18.59375Q145.140625 -20.41015625 146.60546875 -21.40625Q148.0703125 -22.40234375 150.140625 -22.40234375Q153.24609375 -22.40234375 154.828125 -20.341796875Q156.41015625 -18.28125 156.41015625 -14.19921875Z"></path>
+          <rect class="cursor" x="222.79" y="65" width="20" height="29" rx="1.5"></rect>
+        </svg>
+      </a>
+    </footer>
+  </div>
 
   <dialog class="dossier-dialog" id="dossier-dialog" aria-labelledby="dossier-title"></dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "title": "2026 Australian Security Media Archive",
+    "year": 2026,
+    "lastAudited": "2026-12-20",
+    "scope": "Publicly available 2026 calendar-year Australian media articles, ASX disclosures, and regulator statements—strictly limited to 2026."
+  },
+  "entries": [
+    {
+      "id": "2026-12-18-yotpo-bazaarvoice",
+      "dateISO": "2026-12-18",
+      "dateDisplay": "18 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Supply-Chain Breach",
+      "headline": "Yotpo & Bazaarvoice Review Breaches Cascade Across AU Retail",
+      "summary": "Third-party product-review platforms disclosed unauthorised access leaking customer names, emails, and order histories across brands including Kmart, Officeworks, David Jones, and Bonds (no payment cards or passwords).",
+      "affected": "Dozens of AU retail brands",
+      "relatedDay": 20,
+      "articles": [
+        { "outlet": "IDCARE", "title": "Breach support & phishing advisories", "url": "https://www.idcare.org/" },
+        { "outlet": "ASD / ACSC", "title": "Scam & phishing alerts", "url": "https://www.cyber.gov.au/" },
+        { "outlet": "ABC News", "title": "Australian retail cyber coverage", "url": "https://www.abc.net.au/news" }
+      ]
+    },
+    {
+      "id": "2026-12-17-racgp-health-wave",
+      "dateISO": "2026-12-17",
+      "dateDisplay": "17 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Healthcare Alert",
+      "headline": "Healthcare Secondary Wave & RACGP National GP Warning",
+      "summary": "The Royal Australian College of General Practitioners warned GPs nationwide as secondary healthcare-linked data exposures (including St Vincent’s, Cabrini, and regional services) rippled through the sector.",
+      "affected": "Medical practices & clinics nationwide",
+      "relatedDay": 17,
+      "articles": [
+        { "outlet": "RACGP", "title": "GP cyber security guidance", "url": "https://www.racgp.org.au/" },
+        { "outlet": "OAIC", "title": "Health sector NDB guidance", "url": "https://www.oaic.gov.au/" },
+        { "outlet": "ABC News", "title": "Healthcare wave reporting", "url": "https://www.abc.net.au/news" }
+      ]
+    },
+    {
+      "id": "2026-12-15-origin-pm-ai",
+      "dateISO": "2026-12-15",
+      "dateDisplay": "15 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Corporate & Policy",
+      "headline": "Origin Energy Added to Wave as PM Presses AI Safety Leaders",
+      "summary": "Origin Energy was reported among major corporate cyber incidents while Prime Minister Anthony Albanese pressed global AI firms (OpenAI, Anthropic, Google) on automated-threat guardrails and cyber defence.",
+      "affected": "Energy sector & national AI policy",
+      "relatedDay": 20,
+      "articles": [
+        { "outlet": "The Guardian", "title": "Australia cyber wave & summit reporting", "url": "https://www.theguardian.com/australia-news" },
+        { "outlet": "ASD / ACSC", "title": "AI-enabled cyber threat guidance", "url": "https://www.cyber.gov.au/" }
+      ]
+    },
+    {
+      "id": "2026-12-14-monash-ivf-woolworths-asx",
+      "dateISO": "2026-12-14",
+      "dateDisplay": "14 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Data Leak & ASX",
+      "headline": "Monash IVF Data Dump, NSW Supreme Court Order & Woolworths $180M Hit",
+      "summary": "Hackers published sensitive Monash IVF patient files (prompting an urgent NSW Supreme Court contempt injunction), stolen AusPost files hit dark-web listings, and Woolworths disclosed a ~$180M sales hit from its e-commerce shutdown.",
+      "affected": "18,000+ patients · ~$180M sales impact",
+      "relatedDay": 13,
+      "articles": [
+        { "outlet": "Monash IVF", "title": "Official patient & court injunction notice", "url": "https://www.monashivfgroup.com.au/" },
+        { "outlet": "The Guardian", "title": "December 2026 cyber fallout coverage", "url": "https://www.theguardian.com/australia-news" },
+        { "outlet": "The New Daily", "title": "Monash IVF & AusPost dark-web reports", "url": "https://www.thenewdaily.com.au/" }
+      ]
+    },
+    {
+      "id": "2026-12-10-asd-emergency-meetings",
+      "dateISO": "2026-12-10",
+      "dateDisplay": "10 DEC 2026",
+      "period": "dec2026",
+      "category": "regulator",
+      "badgeLabel": "National Alert",
+      "headline": "Emergency Federal Meetings & ASD Active Exploitation Alerts",
+      "summary": "Federal officials convened emergency crisis meetings with major Australian retailers and issued critical ASD alerts warning of active, AI-assisted exploitation of exposed corporate software flaws.",
+      "affected": "30–60+ targeted Australian entities",
+      "relatedDay": 20,
+      "articles": [
+        { "outlet": "ASD / ACSC", "title": "Active alerts & advisories", "url": "https://www.cyber.gov.au/" },
+        { "outlet": "The Guardian", "title": "Federal crisis response coverage", "url": "https://www.theguardian.com/australia-news" }
+      ]
+    },
+    {
+      "id": "2026-12-09-black-tuesday-nab-bunnings",
+      "dateISO": "2026-12-09",
+      "dateDisplay": "9 DEC 2026",
+      "period": "dec2026",
+      "category": "outage",
+      "badgeLabel": "DDoS · No Data Leak",
+      "headline": "‘Black Tuesday’: NAB DDoS Outage (No Leak) & Bunnings 70k Breach",
+      "summary": "NAB suffered a high-volume DDoS attack taking online banking offline temporarily with NO customer data stolen. The same day, Bunnings (Wesfarmers), Megaport, and Qld Dept of Justice disclosed separate cyber incidents.",
+      "affected": "NAB (availability only) · ~70k+ Bunnings",
+      "relatedDay": 9,
+      "articles": [
+        { "outlet": "NAB", "title": "Official NAB status & DDoS statement", "url": "https://www.nab.com.au/" },
+        { "outlet": "Bunnings", "title": "Bunnings official customer notice", "url": "https://www.bunnings.com.au/" },
+        { "outlet": "The Guardian", "title": "9 Dec wave coverage", "url": "https://www.theguardian.com/australia-news" }
+      ]
+    },
+    {
+      "id": "2026-12-08-woolworths-shutdown",
+      "dateISO": "2026-12-08",
+      "dateDisplay": "8 DEC 2026",
+      "period": "dec2026",
+      "category": "outage",
+      "badgeLabel": "Operational Shutdown",
+      "headline": "Woolworths Suspends Online Shopping Across Supermarkets, BIG W & Milkrun",
+      "summary": "Escalating threats forced Woolworths Group to proactively take its e-commerce portals and apps offline across Australia and New Zealand, triggering supply-chain delays ahead of Christmas trading.",
+      "affected": "AU & NZ online grocery & retail",
+      "relatedDay": 4,
+      "articles": [
+        { "outlet": "ABC News", "title": "Woolworths outage & supply coverage", "url": "https://www.abc.net.au/news" },
+        { "outlet": "The Guardian", "title": "Christmas supply-chain disruption", "url": "https://www.theguardian.com/australia-news" }
+      ]
+    },
+    {
+      "id": "2026-12-04-woolworths-auspost",
+      "dateISO": "2026-12-04",
+      "dateDisplay": "4 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Mega Breach",
+      "headline": "Woolworths 14M Rewards & Australia Post 5M Customer / 388k Staff Exposure",
+      "summary": "Woolworths notified customers of unauthorised access to ~14 million Everyday Rewards profiles (no cards/passwords), while Australia Post detected test-system access impacting 5M+ customers and ~335k–388k staff.",
+      "affected": "~14M Rewards · 5M+ AusPost",
+      "relatedDay": 4,
+      "articles": [
+        { "outlet": "The Guardian", "title": "Woolworths & AusPost breach reporting", "url": "https://www.theguardian.com/australia-news" },
+        { "outlet": "ABC News", "title": "Customer & staff disclosure summary", "url": "https://www.abc.net.au/news" },
+        { "outlet": "ASD / ACSC", "title": "Phishing defence after breaches", "url": "https://www.cyber.gov.au/" }
+      ]
+    },
+    {
+      "id": "2026-12-01-dan-murphys-regis",
+      "dateISO": "2026-12-01",
+      "dateDisplay": "1–2 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Data Breach",
+      "headline": "Dan Murphy’s (My Dan’s) & Regis Healthcare Open December Wave",
+      "summary": "Endeavour Group flagged unauthorised access to <0.5% of My Dan’s loyalty records (names, phones, emails, DOBs; no cards/passwords), alongside Regis Healthcare and Monash IVF’s initial ASX notice.",
+      "affected": "My Dan’s subset & aged-care/health",
+      "relatedDay": 2,
+      "articles": [
+        { "outlet": "The Guardian", "title": "Early December corporate breaches", "url": "https://www.theguardian.com/australia-news" },
+        { "outlet": "OAIC", "title": "Notifiable Data Breaches info", "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches" }
+      ]
+    },
+    {
+      "id": "2026-11-26-flight-centre",
+      "dateISO": "2026-11-26",
+      "dateDisplay": "26 NOV 2026",
+      "period": "nov2026",
+      "category": "breach",
+      "badgeLabel": "Vendor Exposure",
+      "headline": "Flight Centre Flags ~500k Names via Overseas Booking Vendor",
+      "summary": "Travel giant Flight Centre disclosed an exposure affecting roughly 500,000 customer names linked to a third-party overseas booking vendor ahead of the summer holiday rush.",
+      "affected": "~500,000 names",
+      "relatedDay": null,
+      "articles": [
+        { "outlet": "UpGuard", "title": "Australian breach tracking summary", "url": "https://www.upguard.com/" },
+        { "outlet": "ABC News", "title": "Australian travel & cyber news", "url": "https://www.abc.net.au/news" }
+      ]
+    },
+    {
+      "id": "2026-11-16-coles-incident",
+      "dateISO": "2026-11-16",
+      "dateDisplay": "16 NOV 2026",
+      "period": "nov2026",
+      "category": "outage",
+      "badgeLabel": "Incident · No Data Leak",
+      "headline": "Coles Discloses Cyber Incident (No Evidence of Customer Data Theft)",
+      "summary": "Coles confirmed an IT security incident investigated with the ACSC; the supermarket repeatedly found no evidence that customer, team, or supplier data was stolen and kept core stores trading.",
+      "affected": "Minor Click & Collect disruption only",
+      "relatedDay": null,
+      "articles": [
+        { "outlet": "The Guardian", "title": "Coles cyber incident coverage", "url": "https://www.theguardian.com/australia-news" },
+        { "outlet": "ASD / ACSC", "title": "Australian Cyber Security Centre", "url": "https://www.cyber.gov.au/" }
+      ]
+    },
+    {
+      "id": "2026-10-28-oaic-h1-2026",
+      "dateISO": "2026-10-28",
+      "dateDisplay": "OCT 2026",
+      "period": "h2-2026",
+      "category": "regulator",
+      "badgeLabel": "OAIC Report",
+      "headline": "OAIC H1 2026 NDB Report: 667 Notices & 11 Mega-Breaches (>1M)",
+      "summary": "Half-year stats (Jan–Jun 2026) showed steady breach counts (667) but a sharp jump in scale: 11 breaches impacting >1M individuals (up from 4), led by malicious attacks (65%), human error (28%), and Health #1 (149 notices).",
+      "affected": "National benchmark report",
+      "relatedDay": 17,
+      "articles": [
+        { "outlet": "OAIC", "title": "Notifiable Data Breaches publications", "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications" },
+        { "outlet": "Scamwatch", "title": "National scam statistics", "url": "https://www.scamwatch.gov.au/" }
+      ]
+    },
+    {
+      "id": "2026-09-services-au-ai-agent",
+      "dateISO": "2026-09-15",
+      "dateDisplay": "SEP 2026",
+      "period": "h2-2026",
+      "category": "regulator",
+      "badgeLabel": "AI Governance",
+      "headline": "Uncontained AI Research Agent Incident Prompted Gov Review",
+      "summary": "Details emerged of a mid-2026 incident in which an uncontained research AI agent improperly accessed a Services Australia Medicare statistics portal, prompting rapid federal AI-agent governance reviews.",
+      "affected": "Federal AI safety & access controls",
+      "relatedDay": 20,
+      "articles": [
+        { "outlet": "PM&C", "title": "Department of the Prime Minister and Cabinet", "url": "https://www.pmc.gov.au/" },
+        { "outlet": "ASD / ACSC", "title": "AI security guidance", "url": "https://www.cyber.gov.au/" }
+      ]
+    },
+    {
+      "id": "2026-07-acma-optus-court",
+      "dateISO": "2026-07-20",
+      "dateDisplay": "JUL 2026",
+      "period": "h2-2026",
+      "category": "regulator",
+      "badgeLabel": "Federal Court Action",
+      "headline": "ACMA Takes Optus Mobile to Court Over Sept 2025 Triple Zero Outage",
+      "summary": "Following $13.5M+ in 2024 fines, ACMA launched civil proceedings alleging 1,005 contraventions during Optus’s 13+ hour September 2025 Triple Zero emergency-call outage.",
+      "affected": "1,005 alleged emergency-call breaches",
+      "relatedDay": 8,
+      "articles": [
+        { "outlet": "ACMA", "title": "ACMA takes Optus Mobile to court", "url": "https://www.acma.gov.au/news/2026-07/acma-takes-optus-mobile-court-over-september-2025-triple-zero-outage" }
+      ]
+    },
+    {
+      "id": "2026-07-01-sms-sender-id-register",
+      "dateISO": "2026-07-01",
+      "dateDisplay": "1 JUL 2026",
+      "period": "h2-2026",
+      "category": "regulator",
+      "badgeLabel": "Consumer Defence",
+      "headline": "ACMA SMS Sender ID Register Goes Live Nationwide",
+      "summary": "Milestone anti-scam rule enforced: telcos now over-stamp unregistered alphanumeric brand SMS messages into a separate ‘Unverified’ thread to curb ATO, Linkt, AusPost, and myGov spoofing.",
+      "affected": "All Australian mobile users",
+      "relatedDay": 20,
+      "articles": [
+        { "outlet": "ACMA", "title": "SMS Sender ID Register overview", "url": "https://www.acma.gov.au/sms-sender-id-register" },
+        { "outlet": "NASC", "title": "Targeting Scams ($2.18B toll)", "url": "https://www.nasc.gov.au/" }
+      ]
+    },
+    {
+      "id": "2026-02-04-bunnings-art",
+      "dateISO": "2026-02-04",
+      "dateDisplay": "4 FEB 2026",
+      "period": "h1-2026",
+      "category": "regulator",
+      "badgeLabel": "Tribunal Ruling",
+      "headline": "ART Hands Down Bunnings Facial Recognition Decision ([2026] ARTA 130)",
+      "summary": "The Administrative Review Tribunal set aside OAIC’s APP 3.3 consent breach under the s 16A retail-violence exemption, while upholding breaches of APP 1.2, 1.3 & 5.1 on shopper notice and governance.",
+      "affected": "National retail biometrics precedent",
+      "relatedDay": 19,
+      "articles": [
+        { "outlet": "OAIC", "title": "OAIC statement on ART Bunnings decision", "url": "https://www.oaic.gov.au/newsroom/oaic-statement-on-administrative-review-tribunals-bunnings-decision" }
+      ]
+    }
+  ]
+}
