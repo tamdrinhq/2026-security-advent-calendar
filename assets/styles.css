@@ -18,6 +18,8 @@
 
   --crimson: #9e2126;
   --crimson-deep: #721418;
+  --lapis: #26416d;
+  --lapis-deep: #1a2f52;
   --gold: #b88732;
   --gold-bright: #d9a94e;
   --gold-line: rgba(138, 99, 36, 0.42);
@@ -27,9 +29,10 @@
   --tamdrin-ink: #161b22;
   --tamdrin-cursor: #1f9e68;
 
-  /* Unified serif + classic fairy-tale cursive script + clean body pairing */
-  --font-script: "Great Vibes", "EB Garamond", Georgia, serif;
-  --font-display: "Fraunces", "EB Garamond", Georgia, serif;
+  /* Medieval illuminated manuscript pairing */
+  --font-uncial: "Uncial Antiqua", "Almendra", Georgia, serif;
+  --font-script: "Almendra", "EB Garamond", Georgia, serif;
+  --font-display: "Almendra", "EB Garamond", Georgia, serif;
   --font-prose: "EB Garamond", Georgia, serif;
   --font-ui: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 
@@ -102,17 +105,17 @@ body::before {
 .filigree-line {
   fill: none;
   stroke: var(--gold);
-  stroke-width: 1.4;
+  stroke-width: 1.5;
   stroke-dasharray: 2800;
   stroke-dashoffset: 0;
-  opacity: 0.62;
+  opacity: 0.66;
   animation: trace-filigree 18s ease-in-out infinite;
 }
 
 .filigree-line-inner {
   fill: none;
-  stroke: var(--gold-line);
-  stroke-width: 0.9;
+  stroke: rgba(38, 65, 109, 0.28);
+  stroke-width: 0.95;
   stroke-dasharray: 12 6;
   animation: dash-march 34s linear infinite;
 }
@@ -126,7 +129,7 @@ body::before {
   to { stroke-dashoffset: -360; }
 }
 
-/* Unified Australian Native Botanical Corners (all 3 tabs!) */
+/* Unified 1480s Book of Hours Australian Native Flora & Fauna Marginalia */
 .botanical-frame {
   position: fixed;
   inset: 0;
@@ -138,41 +141,42 @@ body::before {
 .corner-art {
   position: absolute;
   height: auto;
-  filter: drop-shadow(0 4px 10px rgba(60, 44, 22, 0.14));
+  display: block;
+  mix-blend-mode: multiply;
+  filter: drop-shadow(0 3px 8px rgba(60, 44, 22, 0.14));
 }
 
 .corner-tl {
-  top: 0; left: 0;
-  width: clamp(160px, 21vw, 270px);
+  top: 2px; left: 2px;
+  width: clamp(190px, 22vw, 305px);
   transform-origin: top left;
-  animation: sway-l 10s ease-in-out infinite alternate;
+  animation: sway-l 11s ease-in-out infinite alternate;
 }
 
 .corner-tr {
-  top: 0; right: 0;
-  width: clamp(160px, 21vw, 270px);
-  transform: scaleX(-1);
-  transform-origin: top center;
-  animation: sway-r 10s ease-in-out infinite alternate;
+  top: 2px; right: 2px;
+  width: clamp(190px, 22vw, 305px);
+  transform-origin: top right;
+  animation: sway-r 11.6s ease-in-out infinite alternate;
 }
 
 .corner-bl {
-  bottom: 0; left: 0;
-  width: clamp(120px, 16vw, 200px);
+  bottom: 2px; left: 2px;
+  width: clamp(175px, 20vw, 275px);
 }
 
 .corner-br {
-  bottom: 0; right: 0;
-  width: clamp(120px, 16vw, 200px);
+  bottom: 2px; right: 2px;
+  width: clamp(175px, 20vw, 275px);
 }
 
 @keyframes sway-l {
-  from { transform: rotate(-0.8deg); }
-  to { transform: rotate(0.8deg); }
+  from { transform: rotate(-0.6deg); }
+  to { transform: rotate(0.6deg); }
 }
 @keyframes sway-r {
-  from { transform: scaleX(-1) rotate(-0.8deg); }
-  to { transform: scaleX(-1) rotate(0.8deg); }
+  from { transform: rotate(0.6deg); }
+  to { transform: rotate(-0.6deg); }
 }
 
 .candle-flame {
@@ -252,11 +256,11 @@ body::before {
 }
 
 /* ==========================================================================
-   Title Lockup A: Illuminated Storybook Scroll Banner (100% Unified Voice)
+   Title Lockup B: Chancery Cursive Arch (Lapis, Gold & Uncial Drop-Cap)
    ========================================================================== */
 .masthead {
   text-align: center;
-  padding: clamp(24px, 3.8vw, 44px) 16px 10px;
+  padding: clamp(28px, 4.2vw, 48px) 16px 10px;
 }
 
 .title-banner {
@@ -264,121 +268,193 @@ body::before {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(8px, 2vw, 22px);
-  max-width: min(920px, 100%);
-  padding: clamp(14px, 2vw, 20px) clamp(18px, 3vw, 34px);
-  background: linear-gradient(180deg, #fcf6e8 0%, #f1e3c4 100%);
-  border: 2px solid var(--gold);
-  border-radius: 4px;
+  max-width: min(760px, calc(100% - 16px));
+  padding: clamp(24px, 3vw, 32px) clamp(26px, 4.6vw, 56px) clamp(16px, 2.2vw, 22px);
+  background:
+    radial-gradient(ellipse 85% 65% at 50% 10%, rgba(255, 252, 242, 0.92), transparent 68%),
+    linear-gradient(180deg, #fdf8ec 0%, #f1e3c3 100%);
+  border: 2.5px solid var(--lapis);
+  border-radius: 50% 50% 10px 10px / 38px 38px 10px 10px;
   box-shadow:
-    0 10px 26px rgba(68, 48, 20, 0.14),
-    inset 0 0 0 5px #fcf6e8,
-    inset 0 0 0 6.5px rgba(184, 135, 50, 0.65);
+    0 12px 28px rgba(34, 28, 18, 0.16),
+    inset 0 0 0 4px #fdf8ec,
+    inset 0 0 0 6px var(--gold);
+  overflow: visible;
 }
 
-.title-banner::before,
-.title-banner::after {
-  content: "";
+.title-arch-spandrel {
   position: absolute;
-  top: 50%;
-  width: 28px;
-  height: 46px;
-  background: linear-gradient(180deg, #f1e1be 0%, #ddc696 100%);
-  border: 1.5px solid var(--gold);
-  transform: translateY(-50%);
-  z-index: -1;
-  box-shadow: 0 6px 14px rgba(68, 48, 20, 0.14);
-}
-.title-banner::before {
-  left: -20px;
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 34% 50%);
-}
-.title-banner::after {
-  right: -20px;
-  clip-path: polygon(0 0, 100% 0, 66% 50%, 100% 100%, 0 100%);
-}
-
-.banner-sprig {
-  flex-shrink: 0;
-  width: clamp(32px, 4.4vw, 56px);
-  height: auto;
-  opacity: 0.9;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(86%, 560px);
+  height: 36px;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 4px rgba(26, 47, 82, 0.25));
 }
 
 .masthead-title {
   margin: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 1.8vw, 18px);
+  text-align: left;
+  color: #1d2a3d;
+}
+
+.title-script {
   font-family: var(--font-script);
-  font-weight: 400;
-  font-size: clamp(2rem, 4.3vw, 3.6rem);
-  line-height: 1.15;
-  letter-spacing: 0.01em;
-  color: var(--ink);
-  text-shadow: 0 1px 0 rgba(255, 252, 240, 0.8);
+  font-style: italic;
+  font-weight: 700;
+  font-size: clamp(1.45rem, 3.1vw, 2.5rem);
+  line-height: 1.14;
+  letter-spacing: 0.015em;
+  color: #1d2a3d;
+  text-shadow: 0 1px 0 rgba(255, 252, 240, 0.85);
 }
 
 .dropcap-t {
-  display: inline-block;
-  color: var(--crimson);
-  font-family: var(--font-script);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: clamp(54px, 7.2vw, 74px);
+  height: clamp(58px, 7.6vw, 78px);
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 32% 28%, rgba(255, 224, 150, 0.24), transparent 55%),
+    linear-gradient(155deg, #a8242a 0%, #6d1418 100%);
+  border: 2.5px solid var(--gold-bright);
+  box-shadow:
+    inset 0 0 0 2.5px rgba(255, 232, 175, 0.32),
+    0 6px 14px rgba(68, 18, 18, 0.3);
+  color: #f6d98e;
+  font-family: var(--font-uncial);
   font-weight: 400;
-  font-size: 1.24em;
-  line-height: 0.9;
-  margin-right: 0.02em;
+  font-size: clamp(2.4rem, 4.4vw, 3.4rem);
+  line-height: 1;
+  text-shadow: 0 2px 3px rgba(38, 10, 10, 0.55);
   cursor: pointer;
   user-select: none;
-  transition: transform 0.28s var(--spring), color 0.2s ease;
+  transition: transform 0.28s var(--spring), filter 0.2s ease;
 }
 .dropcap-t:hover {
-  transform: scale(1.08) rotate(-4deg);
-  color: var(--crimson-deep);
+  transform: scale(1.07) rotate(-5deg);
+  filter: brightness(1.08);
 }
 
 /* ==========================================================================
-   Clean 3-Tab Parchment Ribbon ("Advent Calendar" · "Media Archives" · "Protect Yourself")
+   Ornate Tabs 1: Notched Parchment Scroll Ribbons + Crimson Wax Padlock Seal
    ========================================================================== */
 .tab-nav {
-  display: inline-flex;
+  display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  margin: 22px auto 0;
-  border-radius: 4px;
-  background: linear-gradient(180deg, #faf3e4 0%, #eee1c6 100%);
-  border: 1.5px solid var(--gold);
-  box-shadow: 0 6px 16px rgba(68, 48, 20, 0.1);
-  overflow: hidden;
+  gap: clamp(14px, 2.4vw, 28px);
+  margin: 26px auto 6px;
+  padding: 6px 18px 14px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  overflow: visible;
   max-width: 100%;
 }
 
 .tab-btn {
   position: relative;
+  isolation: isolate;
   appearance: none;
-  background: transparent;
-  border: 0;
-  border-right: 1px solid var(--gold-line);
-  padding: 10px clamp(14px, 2.5vw, 26px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 148px;
+  padding: 10px clamp(20px, 2.8vw, 30px);
+  background: linear-gradient(180deg, #faf1db 0%, #e9d7b1 100%);
+  border: 1.5px solid #8c6629;
+  border-radius: 3px;
+  box-shadow:
+    inset 0 0 0 2.5px rgba(255, 250, 235, 0.62),
+    0 6px 14px -8px rgba(48, 32, 14, 0.36);
   font-family: var(--font-display);
-  font-size: clamp(0.84rem, 1.3vw, 0.98rem);
-  font-weight: 500;
-  color: var(--ink-body);
+  font-size: clamp(0.92rem, 1.35vw, 1.06rem);
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  color: #2d1e12;
   cursor: pointer;
   white-space: nowrap;
-  transition: background 0.2s ease, color 0.2s ease;
-}
-.tab-btn:last-child { border-right: 0; }
-.tab-btn:hover { background: rgba(184, 135, 50, 0.12); color: var(--ink); }
-
-.tab-btn[aria-selected="true"] {
-  background: var(--ink);
-  color: var(--parchment);
-  font-weight: 600;
+  overflow: visible;
+  transition: transform 0.22s var(--spring), background 0.22s ease, border-color 0.2s ease, box-shadow 0.22s ease;
 }
 
-.tab-btn[aria-selected="true"]::after {
+.tab-btn::before,
+.tab-btn::after {
   content: "";
   position: absolute;
-  bottom: 0; left: 0; right: 0;
-  height: 3px;
-  background: var(--crimson);
+  top: 50%;
+  width: 24px;
+  height: 32px;
+  background: linear-gradient(180deg, #e7d2a4 0%, #cfb47b 100%);
+  border: 1.3px solid #8c6629;
+  transform: translateY(-42%);
+  z-index: -1;
+  box-shadow: 0 5px 10px -5px rgba(48, 32, 14, 0.35);
+  transition: background 0.22s ease, border-color 0.2s ease;
+}
+.tab-btn::before {
+  left: -14px;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 34% 50%);
+}
+.tab-btn::after {
+  right: -14px;
+  clip-path: polygon(0 0, 100% 0, 66% 50%, 100% 100%, 0 100%);
+}
+
+.tab-btn:hover {
+  transform: translateY(-2px);
+  border-color: #6e4c16;
+  color: #24140a;
+}
+
+.tab-btn[aria-selected="true"] {
+  background: linear-gradient(180deg, #f3d99d 0%, #d9b15e 100%);
+  border-color: #6e4c16;
+  color: #24140a;
+  padding-right: clamp(28px, 3.3vw, 38px);
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 0 0 2.5px rgba(255, 246, 212, 0.68),
+    0 9px 18px -8px rgba(48, 32, 14, 0.44);
+}
+.tab-btn[aria-selected="true"]::before,
+.tab-btn[aria-selected="true"]::after {
+  background: linear-gradient(180deg, #d9b669 0%, #bc9341 100%);
+  border-color: #6e4c16;
+}
+
+.tab-label {
+  position: relative;
+  z-index: 1;
+}
+
+.tab-wax-seal {
+  position: absolute;
+  right: -12px;
+  bottom: -13px;
+  width: 32px;
+  height: 32px;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(0.4) rotate(-18deg);
+  filter: drop-shadow(0 3px 5px rgba(56, 12, 14, 0.45));
+  transition: transform 0.34s var(--spring), opacity 0.2s ease;
+}
+
+.tab-btn[aria-selected="true"] .tab-wax-seal {
+  opacity: 1;
+  transform: scale(1) rotate(-6deg);
 }
 
 .tab-panel {
@@ -738,22 +814,45 @@ body::before {
 .filter-pills { display: flex; flex-wrap: wrap; gap: 8px; }
 
 .filter-pill {
+  position: relative;
   appearance: none;
-  padding: 6px 13px;
-  border-radius: 99px;
-  border: 1px solid var(--gold-line);
-  background: var(--parchment);
-  color: var(--ink-body);
-  font-family: var(--font-ui);
-  font-size: 0.8rem;
-  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 3px;
+  border: 1.5px solid #9a7432;
+  background: linear-gradient(180deg, #faf2de 0%, #ecdcba 100%);
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 250, 238, 0.6),
+    0 2px 6px rgba(60, 42, 18, 0.1);
+  color: #2d1e12;
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
   cursor: pointer;
+  transition: transform 0.16s var(--spring), background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }
-.filter-pill:hover { border-color: var(--ink); color: var(--ink); }
+.filter-pill::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border: 1px dashed rgba(154, 116, 50, 0.4);
+  border-radius: 1.5px;
+  pointer-events: none;
+}
+.filter-pill:hover {
+  transform: translateY(-1px);
+  border-color: #6e4c16;
+  color: #24140a;
+}
 .filter-pill[aria-pressed="true"] {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--parchment);
+  background: linear-gradient(180deg, #a6262c 0%, #7c181d 100%);
+  border-color: #6b1418;
+  color: #fdf6e3;
+  box-shadow:
+    inset 0 0 0 2px rgba(242, 205, 120, 0.34),
+    0 4px 10px -4px rgba(84, 16, 20, 0.45);
+}
+.filter-pill[aria-pressed="true"]::after {
+  border-color: rgba(242, 205, 120, 0.42);
 }
 
 .search-wrap {
@@ -763,15 +862,17 @@ body::before {
 }
 .search-wrap label {
   font-family: var(--font-display);
-  font-size: 0.88rem;
+  font-size: 0.94rem;
+  font-weight: 700;
   color: var(--ink);
 }
 .archive-search {
   padding: 7px 14px;
-  min-width: 190px;
-  border-radius: 99px;
-  border: 1px solid var(--gold-line);
-  background: var(--parchment);
+  min-width: 196px;
+  border-radius: 5px;
+  border: 1.5px solid #9a7432;
+  background: #fdf8ec;
+  box-shadow: inset 0 2px 5px rgba(60, 42, 18, 0.08);
   color: var(--ink);
   font-family: var(--font-ui);
   font-size: 0.86rem;
@@ -858,30 +959,36 @@ body::before {
 .media-chip {
   display: inline-flex;
   align-items: center;
-  padding: 3px 10px;
-  border-radius: 99px;
-  border: 1px solid var(--gold-line);
-  background: var(--parchment-2);
-  color: var(--ink);
-  font-size: 0.76rem;
-  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: 3px;
+  border: 1px solid #9a7432;
+  background: linear-gradient(180deg, #faf2de 0%, #ede0c2 100%);
+  box-shadow: inset 0 0 0 1.5px rgba(255, 250, 238, 0.55);
+  color: #2d1e12;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
   text-decoration: none;
+  transition: border-color 0.16s ease, transform 0.16s ease;
 }
-.media-chip:hover { border-color: var(--crimson); }
+.media-chip:hover { border-color: var(--crimson); transform: translateY(-1px); }
 
 .open-door-chip {
   margin-left: auto;
   appearance: none;
-  background: var(--ink);
-  color: var(--parchment);
-  border: 1px solid var(--ink);
-  padding: 4px 12px;
-  border-radius: 99px;
-  font-size: 0.75rem;
-  font-weight: 600;
+  background: linear-gradient(180deg, #a6262c 0%, #7c181d 100%);
+  color: #fdf6e3;
+  border: 1.5px solid #6b1418;
+  box-shadow: inset 0 0 0 1.5px rgba(242, 205, 120, 0.34), 0 3px 8px -3px rgba(84, 16, 20, 0.4);
+  padding: 5px 14px;
+  border-radius: 3px;
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
   cursor: pointer;
+  transition: transform 0.16s var(--spring), filter 0.16s ease;
 }
-.open-door-chip:hover { background: var(--crimson); border-color: var(--crimson); }
+.open-door-chip:hover { filter: brightness(1.08); transform: translateY(-1px); }
 
 .archive-empty {
   text-align: center;
@@ -956,16 +1063,19 @@ body::before {
   gap: 6px;
 }
 .guide-links a {
-  font-size: 0.74rem;
-  font-weight: 600;
-  color: var(--ink);
-  background: var(--parchment-2);
-  border: 1px solid var(--gold-line);
-  padding: 3px 10px;
-  border-radius: 99px;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #2d1e12;
+  background: linear-gradient(180deg, #faf2de 0%, #ede0c2 100%);
+  border: 1px solid #9a7432;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 250, 238, 0.55);
+  padding: 4px 11px;
+  border-radius: 3px;
   text-decoration: none;
+  transition: border-color 0.16s ease, transform 0.16s ease;
 }
-.guide-links a:hover { border-color: var(--crimson); }
+.guide-links a:hover { border-color: var(--crimson); transform: translateY(-1px); }
 
 /* ==========================================================================
    Opened Door Storybook Dossier Modal (<dialog>)
@@ -1153,17 +1263,22 @@ body::before {
 }
 .dossier-nav-btn {
   appearance: none;
-  background: transparent;
-  border: 1px solid var(--gold-line);
-  color: var(--ink);
-  padding: 6px 14px;
-  border-radius: 4px;
-  font-family: var(--font-ui);
-  font-size: 0.8rem;
-  font-weight: 600;
+  background: linear-gradient(180deg, #faf2de 0%, #ecdcba 100%);
+  border: 1.5px solid #9a7432;
+  box-shadow: inset 0 0 0 2px rgba(255, 250, 238, 0.55), 0 2px 6px rgba(60, 42, 18, 0.12);
+  color: #2d1e12;
+  padding: 7px 16px;
+  border-radius: 3px;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 700;
   cursor: pointer;
+  transition: transform 0.16s var(--spring), border-color 0.16s ease;
 }
-.dossier-nav-btn:hover:not(:disabled) { background: var(--parchment-2); }
+.dossier-nav-btn:hover:not(:disabled) {
+  border-color: var(--crimson);
+  transform: translateY(-1px);
+}
 .dossier-nav-btn:disabled { opacity: 0.4; cursor: default; }
 
 /* ==========================================================================
@@ -1268,6 +1383,9 @@ body::before {
   .calendar-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
   .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dossier-grid { grid-template-columns: 1fr; }
+  .corner-tl, .corner-tr { width: 145px; opacity: 0.88; }
+  .corner-bl, .corner-br { width: 132px; opacity: 0.86; }
+  .masthead { padding-top: 38px; }
 }
 
 @media (max-width: 680px) {
@@ -1277,8 +1395,12 @@ body::before {
   .timeline::before { left: 5px; }
   .timeline-date { position: static; width: auto; text-align: left; margin-bottom: 4px; }
   .timeline-dot { left: -24px; top: 30px; }
-  .corner-tl, .corner-tr { width: 120px; opacity: 0.72; }
-  .corner-bl, .corner-br { width: 92px; opacity: 0.72; }
+  .corner-tl, .corner-tr { width: 108px; opacity: 0.78; }
+  .corner-bl, .corner-br { width: 96px; opacity: 0.78; }
+  .masthead { padding-top: 46px; }
+  .title-banner { padding: 22px 18px 14px; }
+  .tab-nav { gap: 14px; }
+  .tab-btn { min-width: 132px; padding: 9px 18px; }
   .southern-cross-layer { display: none; }
   .wrap { width: calc(100% - 34px); }
   .breach-plaque { flex-direction: column; gap: 8px; text-align: center; }

@@ -11,7 +11,7 @@
   <link rel="icon" type="image/svg+xml" href="https://tamdrin.com.au/assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,500&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Uncial+Antiqua&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body id="top">
@@ -45,52 +45,60 @@
   <div class="page-shell">
     <header class="masthead">
       <div class="title-banner">
-        <svg class="banner-sprig banner-sprig-l" viewBox="0 0 64 56" aria-hidden="true">
-          <g fill="none" stroke="#B88732" stroke-width="1.2" stroke-linecap="round">
-            <path d="M4 50 C18 38, 30 24, 48 10" />
-            <path d="M16 40 C26 42, 36 42, 46 38" />
-            <path d="M22 30 C16 20, 14 12, 16 4" />
-          </g>
-          <g fill="#B88732" opacity="0.28" stroke="#9A6D22" stroke-width="0.8">
-            <ellipse cx="32" cy="18" rx="7" ry="3" transform="rotate(-35 32 18)" />
-            <ellipse cx="42" cy="24" rx="6" ry="2.6" transform="rotate(15 42 24)" />
-            <ellipse cx="26" cy="36" rx="6.5" ry="2.6" transform="rotate(-12 26 36)" />
-          </g>
-          <circle cx="14" cy="44" r="6" fill="#E6C987" stroke="#9A6D22" stroke-width="0.9" />
-          <g fill="#B88732">
-            <circle cx="14" cy="44" r="2.2" />
-            <circle cx="16" cy="14" r="1.8" /><circle cx="20" cy="10" r="1.6" />
+        <svg class="title-arch-spandrel" viewBox="0 0 640 44" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M18 42 Q320 -18 622 42" fill="none" stroke="#26416d" stroke-width="6" opacity="0.92" />
+          <path d="M26 42 Q320 -10 614 42" fill="none" stroke="#d9a94e" stroke-width="1.6" stroke-dasharray="3 5" />
+          <g fill="#f2cf78">
+            <path d="M320 4 l2.4 5.2 5.4.8-4 3.8 1 5.4-4.8-2.6-4.8 2.6 1-5.4-4-3.8 5.4-.8z" />
+            <circle cx="246" cy="14" r="2.1" />
+            <circle cx="394" cy="14" r="2.1" />
+            <circle cx="176" cy="22" r="1.7" />
+            <circle cx="464" cy="22" r="1.7" />
+            <circle cx="110" cy="31" r="1.4" />
+            <circle cx="530" cy="31" r="1.4" />
           </g>
         </svg>
         <h1 class="masthead-title">
-          <span class="dropcap-t" id="dropcap-t" title="The">T</span>he 2026 Australian Security Advent Calendar
+          <span class="dropcap-t" id="dropcap-t" title="The">T</span>
+          <span class="title-script">he 2026 Australian<br class="title-break" /> Security Advent Calendar</span>
         </h1>
-        <svg class="banner-sprig banner-sprig-r" viewBox="0 0 64 56" aria-hidden="true">
-          <g transform="translate(64 0) scale(-1 1)">
-            <g fill="none" stroke="#B88732" stroke-width="1.2" stroke-linecap="round">
-              <path d="M4 50 C18 38, 30 24, 48 10" />
-              <path d="M16 40 C26 42, 36 42, 46 38" />
-              <path d="M22 30 C16 20, 14 12, 16 4" />
-            </g>
-            <g fill="#B88732" opacity="0.28" stroke="#9A6D22" stroke-width="0.8">
-              <ellipse cx="32" cy="18" rx="7" ry="3" transform="rotate(-35 32 18)" />
-              <ellipse cx="42" cy="24" rx="6" ry="2.6" transform="rotate(15 42 24)" />
-              <ellipse cx="26" cy="36" rx="6.5" ry="2.6" transform="rotate(-12 26 36)" />
-            </g>
-            <circle cx="14" cy="44" r="6" fill="#E6C987" stroke="#9A6D22" stroke-width="0.9" />
-            <g fill="#B88732">
-              <circle cx="14" cy="44" r="2.2" />
-              <circle cx="16" cy="14" r="1.8" /><circle cx="20" cy="10" r="1.6" />
-            </g>
-          </g>
-        </svg>
       </div>
 
       <div>
         <nav class="tab-nav" role="tablist" aria-label="Main navigation">
-          <button type="button" class="tab-btn" role="tab" data-tab="calendar" aria-selected="true" aria-controls="panel-calendar">Advent Calendar</button>
-          <button type="button" class="tab-btn" role="tab" data-tab="archives" aria-selected="false" aria-controls="panel-archives">Media Archives</button>
-          <button type="button" class="tab-btn" role="tab" data-tab="protect" aria-selected="false" aria-controls="panel-protect">Protect Yourself</button>
+          <button type="button" class="tab-btn" role="tab" data-tab="calendar" aria-selected="true" aria-controls="panel-calendar">
+            <span class="tab-label">Advent Calendar</span>
+            <svg class="tab-wax-seal" viewBox="0 0 36 36" aria-hidden="true">
+              <path d="M18 2.2 C23.5 1.4, 29.2 4.8, 31.8 9.6 C34.6 14.8, 34.4 21.8, 30.8 26.8 C27.2 31.8, 21.6 34.2, 16.2 33.4 C10.4 32.6, 5.2 29.2, 3.2 23.6 C1.2 17.8, 2.8 10.6, 7.6 6.2 C10.6 3.5, 14.2 2.7, 18 2.2 Z" fill="#9c1f24" stroke="#5d0f12" stroke-width="1.4" />
+              <circle cx="18" cy="18" r="10.4" fill="#7d161b" stroke="#c84e52" stroke-width="1" />
+              <rect x="13" y="16.8" width="10" height="7.6" rx="1.4" fill="#f2cd78" stroke="#6c4912" stroke-width="0.6" />
+              <path d="M14.8 16.8 V14 C14.8 11.4, 21.2 11.4, 21.2 14 V16.8" stroke="#f2cd78" stroke-width="2" fill="none" stroke-linecap="round" />
+              <circle cx="18" cy="20.4" r="1.2" fill="#6c1317" />
+              <rect x="17.4" y="20.8" width="1.2" height="2.2" rx="0.4" fill="#6c1317" />
+            </svg>
+          </button>
+          <button type="button" class="tab-btn" role="tab" data-tab="archives" aria-selected="false" aria-controls="panel-archives">
+            <span class="tab-label">Media Archives</span>
+            <svg class="tab-wax-seal" viewBox="0 0 36 36" aria-hidden="true">
+              <path d="M18 2.2 C23.5 1.4, 29.2 4.8, 31.8 9.6 C34.6 14.8, 34.4 21.8, 30.8 26.8 C27.2 31.8, 21.6 34.2, 16.2 33.4 C10.4 32.6, 5.2 29.2, 3.2 23.6 C1.2 17.8, 2.8 10.6, 7.6 6.2 C10.6 3.5, 14.2 2.7, 18 2.2 Z" fill="#9c1f24" stroke="#5d0f12" stroke-width="1.4" />
+              <circle cx="18" cy="18" r="10.4" fill="#7d161b" stroke="#c84e52" stroke-width="1" />
+              <rect x="13" y="16.8" width="10" height="7.6" rx="1.4" fill="#f2cd78" stroke="#6c4912" stroke-width="0.6" />
+              <path d="M14.8 16.8 V14 C14.8 11.4, 21.2 11.4, 21.2 14 V16.8" stroke="#f2cd78" stroke-width="2" fill="none" stroke-linecap="round" />
+              <circle cx="18" cy="20.4" r="1.2" fill="#6c1317" />
+              <rect x="17.4" y="20.8" width="1.2" height="2.2" rx="0.4" fill="#6c1317" />
+            </svg>
+          </button>
+          <button type="button" class="tab-btn" role="tab" data-tab="protect" aria-selected="false" aria-controls="panel-protect">
+            <span class="tab-label">Protect Yourself</span>
+            <svg class="tab-wax-seal" viewBox="0 0 36 36" aria-hidden="true">
+              <path d="M18 2.2 C23.5 1.4, 29.2 4.8, 31.8 9.6 C34.6 14.8, 34.4 21.8, 30.8 26.8 C27.2 31.8, 21.6 34.2, 16.2 33.4 C10.4 32.6, 5.2 29.2, 3.2 23.6 C1.2 17.8, 2.8 10.6, 7.6 6.2 C10.6 3.5, 14.2 2.7, 18 2.2 Z" fill="#9c1f24" stroke="#5d0f12" stroke-width="1.4" />
+              <circle cx="18" cy="18" r="10.4" fill="#7d161b" stroke="#c84e52" stroke-width="1" />
+              <rect x="13" y="16.8" width="10" height="7.6" rx="1.4" fill="#f2cd78" stroke="#6c4912" stroke-width="0.6" />
+              <path d="M14.8 16.8 V14 C14.8 11.4, 21.2 11.4, 21.2 14 V16.8" stroke="#f2cd78" stroke-width="2" fill="none" stroke-linecap="round" />
+              <circle cx="18" cy="20.4" r="1.2" fill="#6c1317" />
+              <rect x="17.4" y="20.8" width="1.2" height="2.2" rx="0.4" fill="#6c1317" />
+            </svg>
+          </button>
         </nav>
       </div>
     </header>

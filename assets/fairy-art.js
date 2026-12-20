@@ -3,113 +3,12 @@
 // Licensed under CC BY 4.0 (see LICENSE-CONTENT).
 
 export function renderStorybookCorners() {
-  const waratah = (x, y, s = 1) => `
-    <g transform="translate(${x} ${y}) scale(${s})">
-      <g fill="#B33236" stroke="#2D1B17" stroke-width="1">
-        <path d="M0 -24 C6 -12, 9 -4, 0 0 C-9 -4, -6 -12, 0 -24z"/>
-        <path d="M0 -24 C6 -12, 9 -4, 0 0 C-9 -4, -6 -12, 0 -24z" transform="rotate(40)"/>
-        <path d="M0 -24 C6 -12, 9 -4, 0 0 C-9 -4, -6 -12, 0 -24z" transform="rotate(80)"/>
-        <path d="M0 -24 C6 -12, 9 -4, 0 0 C-9 -4, -6 -12, 0 -24z" transform="rotate(120)"/>
-        <path d="M0 -24 C6 -12, 9 -4, 0 0 C-9 -4, -6 -12, 0 -24z" transform="rotate(160)"/>
-        <path d="M0 -24 C6 -12, 9 -4, 0 0 C-9 -4, -6 -12, 0 -24z" transform="rotate(200)"/>
-        <path d="M0 -24 C6 -12, 9 -4, 0 0 C-9 -4, -6 -12, 0 -24z" transform="rotate(240)"/>
-        <path d="M0 -24 C6 -12, 9 -4, 0 0 C-9 -4, -6 -12, 0 -24z" transform="rotate(280)"/>
-        <path d="M0 -24 C6 -12, 9 -4, 0 0 C-9 -4, -6 -12, 0 -24z" transform="rotate(320)"/>
-      </g>
-      <circle cx="0" cy="0" r="10.5" fill="#8C1E22" stroke="#2D1B17" stroke-width="0.9"/>
-      <g fill="#F0CF82">
-        <circle cx="-3.5" cy="-3.5" r="1.2"/><circle cx="2" cy="-4.5" r="1.2"/><circle cx="4.8" cy="-0.5" r="1.2"/>
-        <circle cx="3" cy="4.2" r="1.2"/><circle cx="-2.5" cy="4" r="1.2"/><circle cx="0" cy="0" r="1.4"/>
-      </g>
-    </g>`;
-
-  const banksiaCandle = (x, y) => `
-    <g transform="translate(${x} ${y})">
-      <!-- Warm flickering flame glow -->
-      <ellipse class="candle-flame" cx="0" cy="-32" rx="18" ry="18" fill="url(#banksiaGlow)"/>
-      <path class="candle-flame" d="M0 -42 C5 -34, 6 -28, 0 -24 C-6 -28, -5 -34, 0 -42z" fill="#F2C864" stroke="#9A6818" stroke-width="0.8"/>
-      <ellipse class="candle-flame" cx="0" cy="-31" rx="2.4" ry="4.5" fill="#FFF8DC"/>
-      <!-- Golden banksia cone candle -->
-      <rect x="-10" y="-22" width="20" height="36" rx="10" fill="#D5A64A" stroke="#3B2B1A" stroke-width="1.3"/>
-      <g stroke="#7A561E" stroke-width="0.9" opacity="0.7">
-        <path d="M-7 -12h14M-9 -4h18M-9 4h18M-7 11h14"/>
-      </g>
-      <!-- Banksia serrated leaves -->
-      <path d="M-10 12 C-26 6, -34 18, -14 20z" fill="#6F896E" stroke="#2D392C" stroke-width="1"/>
-      <path d="M10 12 C26 6, 34 18, 14 20z" fill="#6F896E" stroke="#2D392C" stroke-width="1"/>
-    </g>`;
-
-  const topLeft = `
-    <svg class="corner-art corner-tl" viewBox="0 0 280 220" aria-hidden="true">
-      <g fill="none" stroke="#3D3125" stroke-linecap="round">
-        <!-- Gnarled ghost-gum branch (Rackham x Gibbs ink wash) -->
-        <path d="M-8 190 C18 140, 26 92, 16 42 C10 18, 32 8, 66 12 C110 16, 152 38, 206 18 C228 10, 250 12, 268 6" stroke="#C5B69B" stroke-width="18"/>
-        <path d="M-8 190 C18 140, 26 92, 16 42 C10 18, 32 8, 66 12 C110 16, 152 38, 206 18 C228 10, 250 12, 268 6" stroke="#4D3D2D" stroke-width="2"/>
-        <path d="M22 86 C56 76, 86 94, 114 114" stroke="#B6A58A" stroke-width="8"/>
-        <path d="M22 86 C56 76, 86 94, 114 114" stroke="#4D3D2D" stroke-width="1.5"/>
-      </g>
-      <!-- Watercolor eucalyptus leaves -->
-      <g fill="#7C987F" stroke="#2D392C" stroke-width="1.1">
-        <path d="M98 28 C110 6, 134 10, 130 24 C118 28, 108 28, 98 28z"/>
-        <path d="M138 30 C152 46, 136 66, 126 52 C130 42, 134 36, 138 30z"/>
-        <path d="M174 26 C188 8, 212 12, 208 26 C194 28, 184 28, 174 26z"/>
-        <path d="M214 22 C230 38, 214 58, 204 44 C208 34, 210 28, 214 22z"/>
-        <path d="M24 126 C44 120, 56 140, 42 152 C32 142, 28 134, 24 126z"/>
-        <path d="M84 96 C94 74, 116 78, 112 94 C100 96, 92 96, 84 96z"/>
-      </g>
-      <!-- Golden wattle sprays -->
-      <g fill="#E4BA4E" stroke="#7A5A18" stroke-width="0.6">
-        <circle cx="152" cy="36" r="4"/><circle cx="161" cy="32" r="4.3"/><circle cx="168" cy="40" r="3.6"/>
-        <circle cx="158" cy="44" r="3.3"/><circle cx="48" cy="112" r="4"/><circle cx="56" cy="118" r="3.8"/>
-      </g>
-      ${waratah(62, 62, 0.96)}
-      <!-- Peeling bark & gumnuts -->
-      <g fill="#9A7B52" stroke="#3D2E1E" stroke-width="1">
-        <path d="M108 108 l-4 9 q6 5 12 0 l-4 -9z"/>
-        <ellipse cx="110" cy="108" rx="4.5" ry="2" fill="#C4A272"/>
-      </g>
-    </svg>`;
-
-  const topRight = topLeft.replace('corner-tl', 'corner-tr');
-
-  const bottomLeft = `
-    <svg class="corner-art corner-bl" viewBox="0 0 220 180" aria-hidden="true">
-      <defs>
-        <radialGradient id="banksiaGlow" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#FFF5C4" stop-opacity="0.95"/>
-          <stop offset="45%" stop-color="#E7B752" stop-opacity="0.45"/>
-          <stop offset="100%" stop-color="#E7B752" stop-opacity="0"/>
-        </radialGradient>
-      </defs>
-      <g fill="#7C987F" stroke="#2D392C" stroke-width="1">
-        <path d="M12 130 C28 110, 54 114, 48 134 C34 136, 22 134, 12 130z"/>
-        <path d="M62 152 C82 132, 108 140, 100 158 C84 158, 72 156, 62 152z"/>
-        <path d="M36 90 C22 68, 42 52, 52 72 C46 80, 42 86, 36 90z"/>
-      </g>
-      <g fill="#E4BA4E" stroke="#7A5A18" stroke-width="0.6">
-        <circle cx="96" cy="128" r="3.6"/><circle cx="104" cy="122" r="4"/><circle cx="112" cy="130" r="3.4"/>
-      </g>
-      ${banksiaCandle(68, 108)}
-      ${waratah(46, 134, 0.88)}
-    </svg>`;
-
-  const bottomRight = `
-    <svg class="corner-art corner-br" viewBox="0 0 220 180" aria-hidden="true">
-      <g transform="translate(220 0) scale(-1 1)">
-        <g fill="#7C987F" stroke="#2D392C" stroke-width="1">
-          <path d="M12 130 C28 110, 54 114, 48 134 C34 136, 22 134, 12 130z"/>
-          <path d="M62 152 C82 132, 108 140, 100 158 C84 158, 72 156, 62 152z"/>
-          <path d="M36 90 C22 68, 42 52, 52 72 C46 80, 42 86, 36 90z"/>
-        </g>
-        <g fill="#E4BA4E" stroke="#7A5A18" stroke-width="0.6">
-          <circle cx="96" cy="128" r="3.6"/><circle cx="104" cy="122" r="4"/><circle cx="112" cy="130" r="3.4"/>
-        </g>
-        ${banksiaCandle(68, 108)}
-        ${waratah(46, 134, 0.88)}
-      </g>
-    </svg>`;
-
-  return topLeft + topRight + bottomLeft + bottomRight;
+  return `
+    <img class="corner-art corner-tl" src="assets/medieval/corner-tl.png" alt="" width="720" height="720" decoding="async" />
+    <img class="corner-art corner-tr" src="assets/medieval/corner-tr.png" alt="" width="720" height="720" decoding="async" />
+    <img class="corner-art corner-bl" src="assets/medieval/corner-bl.png" alt="" width="720" height="720" decoding="async" />
+    <img class="corner-art corner-br" src="assets/medieval/corner-br.png" alt="" width="720" height="720" decoding="async" />
+  `;
 }
 
 const INK = '#26211B';

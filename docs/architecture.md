@@ -11,11 +11,12 @@
 
 ## Unified Design & Native Motion
 
-- **Single cohesive world across all 3 tabs:** Aged vellum (`#F6EFE0`), soft parchment (`#FBF6EA`), eucalyptus-ebony ink (`#1C2B24`), Waratah crimson (`#9E2126`), and antique gold leaf (`#B88732`), paired with `Great Vibes` (classic fairy-tale cursive title), `Fraunces`, `EB Garamond`, and `Plus Jakarta Sans`.
-- **Illuminated calligraphic banner title:** Sweeping Waratah-crimson `T` drop-cap + double-bordered parchment scroll ribbon with gold eucalyptus & waratah sprigs set in `Great Vibes`.
+- **Single cohesive world across all 3 tabs:** Aged vellum (`#F6EFE0`), soft parchment (`#FBF6EA`), eucalyptus-ebony ink (`#1C2B24`), Waratah crimson (`#9E2126`), royal lapis (`#26416D`), and antique gold leaf (`#B88732`), paired with `Uncial Antiqua` (illuminated drop-cap `T`), `Almendra` Italic (Renaissance chancery fairy-tale title & ribbon tabs), `EB Garamond`, and `Plus Jakarta Sans`.
+- **Chancery Cursive Arch title:** Lapis-and-gold arched illuminated cartouche with gilded stars framing a crimson-and-gold Uncial `T` medallion (Easter Egg #1 trigger) flowing into `Almendra` Italic calligraphy.
+- **Notched parchment scroll-ribbon tabs & stitched filter tags:** Open swallowtail parchment scroll ribbons topped by an embossed **crimson padlock wax seal** on the active tab, paired with stitched medieval parchment tags in `Media Archives` and matching warm-parchment dossier/guide controls.
 - **Subtle animated craft (`prefers-reduced-motion` safe):**
   - Double-line animated SVG filigree border (`stroke-dashoffset` + marching inner dash)
-  - Swaying gnarled ghost-gum & Waratah top garlands + flickering **Banksia Candles** bottom corners
+  - Bespoke 1480s *Book of Hours* Australian native flora & fauna marginalia PNGs (`assets/medieval/corner-*.png`, alpha-transparent over `#F6EFE0`): Kookaburra, Waratah, Sturt’s Desert Pea, Golden Wattle, scroll-bearing Magpie, Golden Banksia, Ringtail Possum, Echidna, Flannel Flowers, and crowned Platypus — with gentle sway on the top corners
   - Lightweight `<canvas>` drifting warm gold vellum motes
   - 3D brass-hinged arched doors (`rotateY(-108deg)`) & elastic crimson wax-seal rattle on Days `21–31`
   - Animated vellum-and-brass split-flap `00` breach counter

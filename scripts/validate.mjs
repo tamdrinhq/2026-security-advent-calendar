@@ -13,14 +13,22 @@ const readmeLines = readText('README.md').split(/\r?\n/).length;
 if (readmeLines > 90) fail(`README.md has ${readmeLines} lines (must be <= 90)`);
 
 // 2. Required hygiene & app files
-for (const req of ['LICENSE', 'LICENSE-CONTENT', '.gitattributes', '.editorconfig', '.nojekyll', 'CONTRIBUTING.md', 'index.html', '404.html', 'assets/fairy-art.js', 'assets/app.js', 'assets/styles.css', 'data/incidents.json', 'data/media-2026.json']) {
+for (const req of ['LICENSE', 'LICENSE-CONTENT', '.gitattributes', '.editorconfig', '.nojekyll', 'CONTRIBUTING.md', 'index.html', '404.html', 'assets/fairy-art.js', 'assets/app.js', 'assets/styles.css', 'assets/medieval/corner-tl.png', 'assets/medieval/corner-tr.png', 'assets/medieval/corner-bl.png', 'assets/medieval/corner-br.png', 'data/incidents.json', 'data/media-2026.json']) {
   if (!exists(req)) fail(`Missing required file: ${req}`);
+}
+
+// 2b. Verify medieval corner marginalia PNGs are non-trivial (> 10 KB)
+for (const png of ['assets/medieval/corner-tl.png', 'assets/medieval/corner-tr.png', 'assets/medieval/corner-bl.png', 'assets/medieval/corner-br.png']) {
+  if (exists(png)) {
+    const sz = fs.statSync(path.join(root, png)).size;
+    if (sz <= 10000) fail(`${png} is too small (${sz} bytes, expected > 10000)`);
+  }
 }
 
 // 3. UI invariant checks requested by user
 const indexHtml = readText('index.html');
 const appJs = readText('assets/app.js');
-if (!indexHtml.includes('>Media Archives</button>')) fail('Tab must be named "Media Archives"');
+if (!/data-tab="archives"[^>]*>[\s\S]*?Media Archives[\s\S]*?<\/button>/.test(indexHtml)) fail('Tab must be named "Media Archives"');
 const searchMatch = indexHtml.match(/<input[^>]*id="archive-search"[^>]*>/);
 if (!searchMatch) fail('Missing #archive-search input in index.html');
 else if (/placeholder=/i.test(searchMatch[0])) fail('#archive-search must NOT have a placeholder attribute');
