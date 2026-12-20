@@ -2,14 +2,14 @@
 
 **Last audited:** 20 December 2026  
 **Scope:**
-1. **Tab 1 — Advent Calendar (`data/incidents.json`):** 25 doors (`1–20 Dec` openable today blending Australia's key cyber lessons 2016–2026; `21–25 Dec` honestly wax-sealed until those dates arrive).
-2. **Tab 2 — Media Archive by Day (`data/media-2026.json`):** Strictly **2026 calendar-year** Australian press, ASX, and regulator reporting.
+1. **Tab 1 — Advent Calendar (`data/incidents.json`):** All **31 days of December 2026** (`1–20 Dec` openable today blending Australia's key cyber lessons 2016–2026; `21–31 Dec` honestly wax-sealed until each date arrives).
+2. **Tab 2 — Media Archives (`data/media-2026.json`):** Strictly **2026 calendar-year** Australian press, ASX, and regulator reporting.
 
 ## Editorial & Legal Guardrails
 
 - **Public sources only:** Every claim traces to Commonwealth/state regulators (OAIC, ACMA, ASD/ACSC, NASC, Scamwatch, APRA, NSW Audit Office, PM&C, RACGP), court/tribunal judgments, ASX disclosures, or tier-1 Australian reporting.
 - **Breaches vs. outages:** Availability incidents are explicitly distinguished from data leaks—including **#CensusFail (2016)**, **Coles (16 Nov 2026)**, and **NAB's 9 Dec 2026 DDoS outage**.
-- **Zero corporate logos:** Every visual uses original illustrated SVG artwork in [`assets/art.js`](../assets/art.js).
+- **Zero corporate logos:** Every vignette uses original pen-and-ink fairy-tale SVG artwork in [`assets/fairy-art.js`](../assets/fairy-art.js).
 
 ## Key 2026 Fact-Check Notes
 
@@ -23,7 +23,7 @@
 
 ## Machine-Readable Datasets
 
-- [`data/incidents.json`](../data/incidents.json) — 25-day Advent Calendar dataset
-- [`data/media-2026.json`](../data/media-2026.json) — 2026-only Media Archive by Day dataset
+- [`data/incidents.json`](../data/incidents.json) — 31-day Advent Calendar dataset
+- [`data/media-2026.json`](../data/media-2026.json) — 2026-only Media Archives dataset
 
 Both are validated automatically in CI by [`scripts/validate.mjs`](../scripts/validate.mjs).

@@ -4,49 +4,103 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>The 2026 Australian Security Advent Calendar</title>
-  <meta name="description" content="A festive, dry-wit, citation-audited Australian Security Advent Calendar featuring 25 illustrated doors, a 2026 daily media archive, and an illuminated survival almanac." />
+  <meta name="description" content="An illustrated Australian fairy-tale 31-day Advent calendar covering cyber incidents, a 2026 daily media archive, and practical defence—made with love by Tamdrin." />
   <meta property="og:title" content="The 2026 Australian Security Advent Calendar" />
-  <meta property="og:description" content="Twenty-five doors of festive Australian cyber history, dry wit, and practical defence—by Tamdrin." />
+  <meta property="og:description" content="Thirty-one illustrated December doors of Australian cyber history, dry wit, and quiet resilience." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="https://tamdrin.com.au/assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Newsreader:ital,wght@1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,500&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body id="top">
-  <canvas id="starlight-canvas" aria-hidden="true"></canvas>
+  <canvas id="motes-canvas" aria-hidden="true"></canvas>
+
+  <!-- Animated Bilibin-style double filigree border -->
+  <svg class="page-filigree-border" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true">
+    <rect class="filigree-line" x="4" y="4" width="1192" height="792" rx="10" />
+    <rect class="filigree-line-inner" x="14" y="14" width="1172" height="772" rx="6" />
+  </svg>
+
+  <!-- Unified Australian native botanical corners (all 3 tabs) -->
   <div class="botanical-frame" id="botanical-frame" aria-hidden="true"></div>
+
+  <!-- Easter Egg #4: Interactive Southern Cross Constellation -->
+  <svg class="southern-cross-layer" id="southern-cross-layer" viewBox="0 0 140 110" aria-label="Decorative stars">
+    <line class="constellation-line" x1="70" y1="16" x2="70" y2="92" />
+    <line class="constellation-line" x1="34" y1="48" x2="106" y2="44" />
+    <line class="constellation-line" x1="70" y1="92" x2="96" y2="68" />
+    <circle class="star-btn" data-star="alpha" cx="70" cy="92" r="4.2" />
+    <circle class="star-btn" data-star="gamma" cx="70" cy="16" r="3.8" />
+    <circle class="star-btn" data-star="beta" cx="106" cy="44" r="3.8" />
+    <circle class="star-btn" data-star="delta" cx="34" cy="48" r="3.4" />
+    <circle class="star-btn" data-star="epsilon" cx="96" cy="68" r="2.8" />
+  </svg>
+
+  <!-- Easter Eggs #1 (Swooping Magpie) & #6 (Peeking Ringtail Possum) -->
+  <div class="magpie-flyer" id="magpie-flyer" aria-hidden="true"></div>
+  <button type="button" class="peeking-possum" id="peeking-possum" aria-label="Say hello to the bush possum"></button>
 
   <div class="page-shell">
     <header class="masthead">
-      <h1 class="masthead-title">
-        <span class="title-line-top">
-          <span class="flourish flourish-l" aria-hidden="true"></span>
-          <span>The 2026</span>
-          <span class="flourish flourish-r" aria-hidden="true"></span>
-        </span>
-        <span class="title-line-main">Australian Security</span>
-        <span class="title-line-bottom">
-          <span>Advent</span>
-          <span id="title-crest-slot" aria-hidden="true"></span>
-          <span>Calendar</span>
-        </span>
-      </h1>
+      <div class="title-banner">
+        <svg class="banner-sprig banner-sprig-l" viewBox="0 0 64 56" aria-hidden="true">
+          <g fill="none" stroke="#B88732" stroke-width="1.2" stroke-linecap="round">
+            <path d="M4 50 C18 38, 30 24, 48 10" />
+            <path d="M16 40 C26 42, 36 42, 46 38" />
+            <path d="M22 30 C16 20, 14 12, 16 4" />
+          </g>
+          <g fill="#B88732" opacity="0.28" stroke="#9A6D22" stroke-width="0.8">
+            <ellipse cx="32" cy="18" rx="7" ry="3" transform="rotate(-35 32 18)" />
+            <ellipse cx="42" cy="24" rx="6" ry="2.6" transform="rotate(15 42 24)" />
+            <ellipse cx="26" cy="36" rx="6.5" ry="2.6" transform="rotate(-12 26 36)" />
+          </g>
+          <circle cx="14" cy="44" r="6" fill="#E6C987" stroke="#9A6D22" stroke-width="0.9" />
+          <g fill="#B88732">
+            <circle cx="14" cy="44" r="2.2" />
+            <circle cx="16" cy="14" r="1.8" /><circle cx="20" cy="10" r="1.6" />
+          </g>
+        </svg>
+        <h1 class="masthead-title">
+          <span class="dropcap-t" id="dropcap-t" title="The">T</span>he 2026 Australian Security Advent Calendar
+        </h1>
+        <svg class="banner-sprig banner-sprig-r" viewBox="0 0 64 56" aria-hidden="true">
+          <g transform="translate(64 0) scale(-1 1)">
+            <g fill="none" stroke="#B88732" stroke-width="1.2" stroke-linecap="round">
+              <path d="M4 50 C18 38, 30 24, 48 10" />
+              <path d="M16 40 C26 42, 36 42, 46 38" />
+              <path d="M22 30 C16 20, 14 12, 16 4" />
+            </g>
+            <g fill="#B88732" opacity="0.28" stroke="#9A6D22" stroke-width="0.8">
+              <ellipse cx="32" cy="18" rx="7" ry="3" transform="rotate(-35 32 18)" />
+              <ellipse cx="42" cy="24" rx="6" ry="2.6" transform="rotate(15 42 24)" />
+              <ellipse cx="26" cy="36" rx="6.5" ry="2.6" transform="rotate(-12 26 36)" />
+            </g>
+            <circle cx="14" cy="44" r="6" fill="#E6C987" stroke="#9A6D22" stroke-width="0.9" />
+            <g fill="#B88732">
+              <circle cx="14" cy="44" r="2.2" />
+              <circle cx="16" cy="14" r="1.8" /><circle cx="20" cy="10" r="1.6" />
+            </g>
+          </g>
+        </svg>
+      </div>
 
-      <nav class="tab-nav" role="tablist" aria-label="Main navigation">
-        <button type="button" class="tab-btn" role="tab" data-tab="calendar" aria-selected="true" aria-controls="panel-calendar">Advent Calendar</button>
-        <button type="button" class="tab-btn" role="tab" data-tab="archive" aria-selected="false" aria-controls="panel-archive">Media Archive by Day</button>
-        <button type="button" class="tab-btn" role="tab" data-tab="protect" aria-selected="false" aria-controls="panel-protect">Protect Yourself</button>
-      </nav>
+      <div>
+        <nav class="tab-nav" role="tablist" aria-label="Main navigation">
+          <button type="button" class="tab-btn" role="tab" data-tab="calendar" aria-selected="true" aria-controls="panel-calendar">Advent Calendar</button>
+          <button type="button" class="tab-btn" role="tab" data-tab="archives" aria-selected="false" aria-controls="panel-archives">Media Archives</button>
+          <button type="button" class="tab-btn" role="tab" data-tab="protect" aria-selected="false" aria-controls="panel-protect">Protect Yourself</button>
+        </nav>
+      </div>
     </header>
 
     <main>
-      <!-- TAB 1: Pure Advent Calendar Focus -->
+      <!-- TAB 1: Full 31-Day Advent Calendar -->
       <section class="tab-panel" id="panel-calendar" data-panel="calendar" role="tabpanel">
         <div class="wrap">
           <div class="counter-stage">
-            <button type="button" class="brass-plaque" id="breach-plaque" aria-label="Days since Australia's last major breach: 0. Click to re-check.">
+            <button type="button" class="breach-plaque" id="breach-plaque" aria-label="Days since Australia's last major breach: 0. Click to re-check.">
               <span class="plaque-label">Days Since Australia’s<br />Last Major Breach</span>
               <span class="flap-group" aria-hidden="true">
                 <span class="flap-digit">0</span>
@@ -56,23 +110,23 @@
           </div>
 
           <div class="calendar-grid" id="calendar-grid" aria-live="polite">
-            <div class="archive-empty" style="grid-column:1/-1">Opening the storybook box…</div>
+            <div class="archive-empty" style="grid-column:1/-1">Opening the storybook…</div>
           </div>
 
           <details class="whisper-audit">
             <summary>Sources &amp; audit note · Last checked 20 December 2026</summary>
             <p>
-              All figures, regulatory statuses, and distinctions between availability outages (e.g. #CensusFail &amp; NAB’s 9 Dec DDoS) and data breaches are drawn from public disclosures, OAIC, ACMA, ASD/ACSC, court/tribunal rulings (including <em>[2026] ARTA 130</em> &amp; <em>[2025] FCA 1224</em>), and Australian press. Days 21–25 remain honestly wax-sealed until those dates arrive. Zero trackers or cookies are used. Code is licensed <a href="https://github.com/tamdrinhq/2026-security-advent-calendar/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT</a>; original editorial, dataset &amp; artwork are <a href="https://github.com/tamdrinhq/2026-security-advent-calendar/blob/main/LICENSE-CONTENT" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.
+              All figures, court statuses, and distinctions between availability outages (#CensusFail &amp; NAB’s 9 Dec DDoS) and data breaches come from public disclosures, OAIC, ACMA, ASD/ACSC, tribunal/court rulings (<em>[2026] ARTA 130</em>, <em>[2025] FCA 1224</em>), and Australian press. Doors 21–31 remain honestly wax-sealed until each date arrives. Zero trackers or cookies. Code: <a href="https://github.com/tamdrinhq/2026-security-advent-calendar/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT</a> · Editorial, data &amp; artwork: <a href="https://github.com/tamdrinhq/2026-security-advent-calendar/blob/main/LICENSE-CONTENT" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.
             </p>
           </details>
         </div>
       </section>
 
-      <!-- TAB 2: 2026 Calendar Year Media Archive by Day -->
-      <section class="tab-panel" id="panel-archive" data-panel="archive" role="tabpanel" hidden>
+      <!-- TAB 2: Media Archives (Strictly 2026 Calendar Year, NO search placeholder) -->
+      <section class="tab-panel" id="panel-archives" data-panel="archives" role="tabpanel" hidden>
         <div class="wrap">
           <div class="section-intro">
-            <h2>2026 Media Archive by Day</h2>
+            <h2>Media Archives</h2>
             <p>Publicly available Australian cybersecurity reporting, ASX disclosures, and regulator statements—strictly from the 2026 calendar year.</p>
           </div>
 
@@ -84,36 +138,29 @@
               <button type="button" class="filter-pill" data-filter="outage" aria-pressed="false">Outages · No Leak</button>
               <button type="button" class="filter-pill" data-filter="regulator" aria-pressed="false">Regulators &amp; Law</button>
             </div>
-            <label class="sr-only" for="archive-search">Search 2026 archive</label>
-            <input class="archive-search" id="archive-search" type="search" placeholder="Search Woolworths, NAB, ACMA…" />
+            <div class="search-wrap">
+              <label for="archive-search">Search</label>
+              <input class="archive-search" id="archive-search" type="search" aria-label="Search 2026 media archives" />
+            </div>
           </div>
 
           <div class="timeline" id="timeline-list" aria-live="polite"></div>
         </div>
       </section>
 
-      <!-- TAB 3: Illuminated Australian Cyber Survival Almanac -->
+      <!-- TAB 3: Protect Yourself (Purely Visual & Informational) -->
       <section class="tab-panel" id="panel-protect" data-panel="protect" role="tabpanel" hidden>
         <div class="wrap">
           <div class="section-intro">
-            <h2>An Illuminated Australian Cyber Survival Almanac</h2>
-            <p>Six small, dryly-delivered rituals that defeat the vast majority of breaches and scams.</p>
+            <h2>Protect Yourself</h2>
+            <p>An illustrated Australian survival almanac—six small, practical habits that defeat most breaches and scams.</p>
           </div>
-
-          <div class="almanac-progress">
-            <div class="progress-ribbon">
-              <span id="ritual-count">0 of 6 Completed</span>
-              <span class="progress-bar-mini" aria-hidden="true"><span id="ritual-bar"></span></span>
-              <span style="opacity:.72;font-weight:500;">Saved locally in your browser</span>
-            </div>
-          </div>
-
-          <div class="almanac-grid" id="almanac-grid"></div>
+          <div class="guide-grid" id="guide-grid"></div>
         </div>
       </section>
     </main>
 
-    <!-- Exact minimal footer using official SVG logo from https://tamdrin.com.au -->
+    <!-- Exact minimal footer using official SVG logo from https://tamdrin.com.au (light theme colors) -->
     <footer class="tamdrin-footer">
       <a class="made-line" href="https://tamdrin.com.au" target="_blank" rel="noopener noreferrer" aria-label="Made with love by Tamdrin">
         <span>Made with</span>

@@ -1,6 +1,6 @@
 # The 2026 Australian Security Advent Calendar
 
-Cybersecurity awareness month has now been extended until the end of 2026! A festive, dry-wit, citation-audited **Midnight Eucalyptus & Champagne Gold** storybook Advent calendar covering Australia's major cyber incidents—plus a 2026-only daily media archive and an illuminated survival almanac.
+Cybersecurity awareness month has now been extended until the end of 2026! An illustrated **Australian Golden Age Fairy Tale** 31-day Advent calendar blending classic pen-and-ink storytelling, dry wit, 7 hidden Easter eggs, and audited citations.
 
 **Live site (GitHub Pages):** [tamdrinhq.github.io/2026-security-advent-calendar](https://tamdrinhq.github.io/2026-security-advent-calendar/)
 
@@ -10,7 +10,7 @@ Cybersecurity awareness month has now been extended until the end of 2026! A fes
 # Preview locally
 python -m http.server 8000
 
-# Validate datasets, URLs, SVGs, links & README budget
+# Validate 31-day dataset, 2026 archive, UI invariants, SVGs & links
 node scripts/validate.mjs
 ```
 
@@ -21,16 +21,16 @@ node scripts/validate.mjs
   <img alt="The 2026 Australian Security Advent Calendar architecture" src="docs/assets/calendar-overview-light.svg" width="920" />
 </picture>
 
-## Three Tabs
+## Three Unified Tabs
 
-- **Advent Calendar:** 25 spacious 3D hinged doors (1–20 Dec openable today; 21–25 Dec honestly wax-sealed), an animated `00` brass split-flap counter, and storybook dossier modals.
-- **Media Archive by Day:** Strictly **2026 calendar-year** Australian press, ASX, and regulator reporting on a vertical antique-gold timeline.
-- **Protect Yourself:** Six illustrated Australian Cyber Survival Almanac plates with local-only completion tracking and official helpdesks.
+- **Advent Calendar:** All **31 days of December 2026** (`1–20 Dec` openable today; `21–31 Dec` honestly wax-sealed), animated `00` breach counter, and storybook dossier modals.
+- **Media Archives:** Strictly **2026 calendar-year** Australian press, ASX, and regulator reporting on a vertical antique-gold timeline.
+- **Protect Yourself:** Six illustrated, purely informational Australian cyber survival plates with direct official links and helplines.
 
 ## Documentation
 
-- [Sources & Audit Ledger](docs/sources-and-audit.md) — 2026 fact-check notes, Advent citations, and media archive index
-- [Architecture & GitHub Pages](docs/architecture.md) — static-first motion, privacy guarantees, and deploy setup
+- [Sources & Audit Ledger](docs/sources-and-audit.md) — 2026 fact-check notes, citations, and media archive index
+- [Architecture & GitHub Pages](docs/architecture.md) — fairy-tale design system, animations, Easter eggs, and deploy setup
 - [Contributing](CONTRIBUTING.md) — citation updates, editorial guardrails, and local checks
 
 ## Dual License

@@ -8,20 +8,29 @@ const fail = (msg) => errors.push(msg);
 const readText = (relPath) => fs.readFileSync(path.join(root, relPath), 'utf8');
 const exists = (relPath) => fs.existsSync(path.join(root, relPath));
 
-// 1. Validate README.md line budget (<= 90 lines)
+// 1. README.md line budget (<= 90 lines)
 const readmeLines = readText('README.md').split(/\r?\n/).length;
 if (readmeLines > 90) fail(`README.md has ${readmeLines} lines (must be <= 90)`);
 
-// 2. Required hygiene & entry files
-for (const req of ['LICENSE', 'LICENSE-CONTENT', '.gitattributes', '.editorconfig', '.nojekyll', 'CONTRIBUTING.md', 'index.html', '404.html', 'assets/art.js', 'assets/app.js', 'assets/styles.css', 'data/incidents.json', 'data/media-2026.json']) {
+// 2. Required hygiene & app files
+for (const req of ['LICENSE', 'LICENSE-CONTENT', '.gitattributes', '.editorconfig', '.nojekyll', 'CONTRIBUTING.md', 'index.html', '404.html', 'assets/fairy-art.js', 'assets/app.js', 'assets/styles.css', 'data/incidents.json', 'data/media-2026.json']) {
   if (!exists(req)) fail(`Missing required file: ${req}`);
 }
 
-// 3. Validate data/incidents.json (25 days: 1-20 openable, 21-25 honestly sealed)
-const artSrc = exists('assets/art.js') ? readText('assets/art.js') : '';
+// 3. UI invariant checks requested by user
+const indexHtml = readText('index.html');
+const appJs = readText('assets/app.js');
+if (!indexHtml.includes('>Media Archives</button>')) fail('Tab must be named "Media Archives"');
+const searchMatch = indexHtml.match(/<input[^>]*id="archive-search"[^>]*>/);
+if (!searchMatch) fail('Missing #archive-search input in index.html');
+else if (/placeholder=/i.test(searchMatch[0])) fail('#archive-search must NOT have a placeholder attribute');
+if (/Mark Ritual Done/i.test(appJs) || /Mark Ritual Done/i.test(indexHtml)) fail('Found forbidden "Mark Ritual Done" button text');
+
+// 4. Validate data/incidents.json (ALL 31 days of December 2026: 1-20 openable, 21-31 sealed)
+const artSrc = readText('assets/fairy-art.js');
 const cal = JSON.parse(readText('data/incidents.json'));
-if (!Array.isArray(cal.days) || cal.days.length !== 25) {
-  fail(`Expected 25 days in data/incidents.json, found ${cal.days?.length}`);
+if (!Array.isArray(cal.days) || cal.days.length !== 31) {
+  fail(`Expected 31 days in data/incidents.json, found ${cal.days?.length}`);
 } else {
   const seen = new Set();
   const validCategories = new Set(['breach', 'outage', 'privacy', 'scam']);
@@ -37,7 +46,7 @@ if (!Array.isArray(cal.days) || cal.days.length !== 25) {
       if (!d[f]) fail(`Day ${d.day} missing "${f}"`);
     }
     if (!validCategories.has(d.category)) fail(`Day ${d.day} invalid category: ${d.category}`);
-    if (!artSrc.includes(`'${d.iconId}'`)) fail(`Day ${d.day} iconId "${d.iconId}" missing in assets/art.js`);
+    if (!artSrc.includes(`'${d.iconId}'`)) fail(`Day ${d.day} iconId "${d.iconId}" missing in assets/fairy-art.js`);
     for (const s of d.sources || []) {
       if (!s.url?.startsWith('https://')) fail(`Day ${d.day} invalid source URL: ${s.url}`);
       if (s.url.includes('vertexaisearch.cloud.google.com') || s.url.includes('grounding-api-redirect')) {
@@ -45,19 +54,19 @@ if (!Array.isArray(cal.days) || cal.days.length !== 25) {
       }
     }
   }
-  for (let i = 1; i <= 25; i++) {
+  for (let i = 1; i <= 31; i++) {
     if (!seen.has(i)) fail(`Missing day ${i} in data/incidents.json`);
   }
 }
 
-// 4. Validate data/media-2026.json (strictly 2026 calendar year)
+// 5. Validate data/media-2026.json (strictly 2026 calendar year)
 const media = JSON.parse(readText('data/media-2026.json'));
 if (!Array.isArray(media.entries) || media.entries.length === 0) {
   fail('data/media-2026.json missing entries array');
 } else {
   for (const e of media.entries) {
     if (!String(e.dateISO || '').startsWith('2026-')) {
-      fail(`Media archive entry "${e.id}" is outside 2026: ${e.dateISO}`);
+      fail(`Media entry "${e.id}" outside 2026: ${e.dateISO}`);
     }
     for (const a of e.articles || []) {
       if (!a.url?.startsWith('https://')) fail(`Media entry "${e.id}" invalid URL: ${a.url}`);
@@ -68,7 +77,7 @@ if (!Array.isArray(media.entries) || media.entries.length === 0) {
   }
 }
 
-// 5. Validate SVGs and paired Light/Dark viewBoxes
+// 6. Validate SVGs & paired Light/Dark viewBoxes
 function checkSvg(relPath) {
   const txt = readText(relPath);
   if (!txt.includes('<svg') || !txt.includes('</svg>')) fail(`${relPath} missing <svg> root`);
@@ -80,7 +89,6 @@ function checkSvg(relPath) {
 }
 
 for (const dir of ['brand', 'docs/assets']) {
-  if (!exists(dir)) { fail(`Missing dir: ${dir}`); continue; }
   const files = fs.readdirSync(path.join(root, dir)).filter((f) => f.endsWith('.svg'));
   const vbs = new Map();
   for (const f of files) vbs.set(f, checkSvg(path.join(dir, f)));
@@ -95,7 +103,7 @@ for (const dir of ['brand', 'docs/assets']) {
   }
 }
 
-// 6. Validate local relative links & assets
+// 7. Relative links & asset checks
 function checkRefs(relFile, patterns) {
   const txt = readText(relFile);
   const baseDir = path.dirname(path.join(root, relFile));
@@ -124,6 +132,7 @@ if (errors.length > 0) {
 
 console.log('Validation PASSED!');
 console.log(`  - README.md: ${readmeLines} lines (<= 90)`);
-console.log(`  - Advent calendar: 25 days (20 openable, 5 honestly sealed)`);
-console.log(`  - Media archive: ${media.entries.length} strictly-2026 entries`);
+console.log(`  - Advent calendar: 31 days (20 openable, 11 honestly wax-sealed)`);
+console.log(`  - Media Archives: ${media.entries.length} strictly-2026 entries (no search placeholder)`);
+console.log(`  - Protect Yourself: informational only (zero ritual buttons)`);
 console.log(`  - SVGs, clean HTTPS URLs & local links: OK`);
