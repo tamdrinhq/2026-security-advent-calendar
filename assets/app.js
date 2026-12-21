@@ -587,10 +587,6 @@ async function boot() {
     renderCalendar();
     renderArchives();
 
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      runSplitFlap('00');
-    }
-
     const hash = window.location.hash;
     const dayMatch = hash.match(/^#day-(\d+)$/);
     if (dayMatch) {

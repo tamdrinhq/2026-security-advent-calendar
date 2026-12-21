@@ -17,11 +17,27 @@ for (const req of ['LICENSE', 'LICENSE-CONTENT', '.gitattributes', '.editorconfi
   if (!exists(req)) fail(`Missing required file: ${req}`);
 }
 
-// 2b. Verify medieval corner marginalia PNGs are non-trivial (> 10 KB)
+// 2b. Verify medieval corner marginalia PNGs (> 10 KB) and 26 miniature JPEGs (> 5 KB)
 for (const png of ['assets/medieval/corner-tl.png', 'assets/medieval/corner-tr.png', 'assets/medieval/corner-bl.png', 'assets/medieval/corner-br.png']) {
   if (exists(png)) {
     const sz = fs.statSync(path.join(root, png)).size;
     if (sz <= 10000) fail(`${png} is too small (${sz} bytes, expected > 10000)`);
+  }
+}
+for (let i = 1; i <= 20; i++) {
+  const rel = `assets/medieval/doors/day-${String(i).padStart(2, '0')}.jpg`;
+  if (!exists(rel)) fail(`Missing medieval door miniature: ${rel}`);
+  else {
+    const sz = fs.statSync(path.join(root, rel)).size;
+    if (sz <= 5000) fail(`${rel} is too small (${sz} bytes, expected > 5000)`);
+  }
+}
+for (let i = 1; i <= 6; i++) {
+  const rel = `assets/medieval/guide/plate-${i}.jpg`;
+  if (!exists(rel)) fail(`Missing medieval guide miniature: ${rel}`);
+  else {
+    const sz = fs.statSync(path.join(root, rel)).size;
+    if (sz <= 5000) fail(`${rel} is too small (${sz} bytes, expected > 5000)`);
   }
 }
 
