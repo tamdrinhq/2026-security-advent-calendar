@@ -17,19 +17,19 @@
 - **Subtle animated craft (`prefers-reduced-motion` safe):**
   - Folio-anchored fading double gold edge rails (never cutting through corner animals)
   - Bespoke 1480s *Book of Hours* Australian native flora & fauna marginalia PNGs (`assets/medieval/corner-*.png`, anchored to the folio frame so they never collide with doors while scrolling): Kookaburra, Waratah, Sturt’s Desert Pea, Golden Wattle, scroll-bearing Magpie, Golden Banksia, Ringtail Possum, Echidna, Flannel Flowers, and crowned Platypus
-  - **26 bespoke medieval miniatures:** Hand-inked pen-and-watercolor scenes for all 20 openable Advent doors (`assets/medieval/doors/day-01.jpg`–`day-20.jpg`) and all 6 `Protect Yourself` plates (`assets/medieval/guide/plate-1.jpg`–`plate-6.jpg`)
+  - **27 bespoke medieval miniatures:** Hand-inked pen-and-watercolor scenes for all 21 openable Advent doors (`assets/medieval/doors/day-01.jpg`–`day-21.jpg`; Days `22–31` remain honestly wax-sealed) and all 6 `Protect Yourself` plates (`assets/medieval/guide/plate-1.jpg`–`plate-6.jpg`)
   - Lightweight `<canvas>` drifting warm gold vellum motes
-  - 3D brass-hinged arched doors (`rotateY(-108deg)`) & elastic crimson wax-seal rattle on Days `21–31`
+  - 3D brass-hinged arched doors (`rotateY(-108deg)`) & elastic crimson wax-seal rattle on Days `22–31`
   - Animated vellum-and-brass split-flap `00` breach counter
   - Native **View Transitions API** & **CSS Scroll-Driven Animations**
-- **7 Hidden Easter Eggs:**
-  1. Swooping magpie clutching `PASSWORDS.TXT` (click illuminated `T` drop-cap 3×)
-  2. 5-click `00` breach counter illusion (`01` → back to `00`)
+- **6 Unified Medieval Easter Eggs:**
+  1. Swooping *Book of Hours* magpie sprite (`assets/medieval/eggs/magpie-swoop.png`, click the crimson Uncial `T` 3×)
+  2. 5-click `00` breach counter glitch (`01` → back to `00`)
   3. `password123` / `qwerty` / `admin` trap in `Media Archives` search
-  4. Interactive 5-star Southern Cross constellation connect
-  5. “Island Australia” 3-second simulation inside Day 1
-  6. Peeking ringtail possum offering rotating Australian cyber wisdom
-  7. DevTools Console ASCII secret & hygiene badge
+  4. Interactive 5-star gilded medieval Southern Cross constellation connect
+  5. Peeking *Book of Hours* ringtail possum sprite (`assets/medieval/eggs/possum-peek.png`) offering rotating Australian advice
+  6. DevTools Console ASCII secret & hygiene badge
+  - All Easter egg toasts render as warm illuminated parchment banners matching the manuscript theme.
 - **Privacy & Official Footer:** Zero trackers, cookies, or external submissions; exact official `tamdrin.com.au` inline SVG logo (light-theme `#161B22` wordmark + `#1F9E68` mint cursor).
 
 ## Enabling Public GitHub Pages

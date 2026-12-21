@@ -32,7 +32,8 @@ const DOOR_ART_MAP = {
   'health-owlet': 'assets/medieval/doors/day-17.jpg',
   'platypus-judge': 'assets/medieval/doors/day-18.jpg',
   'emu-cctv': 'assets/medieval/doors/day-19.jpg',
-  'wreath-today': 'assets/medieval/doors/day-20.jpg'
+  'wreath-today': 'assets/medieval/doors/day-20.jpg',
+  'lyrebird-ministry': 'assets/medieval/doors/day-21.jpg'
 };
 
 const GUIDE_ART_MAP = {
@@ -57,27 +58,9 @@ export function getGuideArt(plateId) {
 }
 
 export function renderSwoopingMagpieSVG() {
-  return `<svg viewBox="0 0 150 90" width="150" height="90" aria-hidden="true">
-    <path d="M12 36 C32 14, 58 22, 68 42 C48 38, 28 46, 12 36z" fill="#1F2426"/>
-    <ellipse cx="76" cy="46" rx="26" ry="14" fill="#1F2426"/>
-    <path d="M58 50c14-8 28-8 36 0-10 8-24 10-36 0z" fill="#FAF5EB"/>
-    <circle cx="102" cy="40" r="10" fill="#1F2426"/><circle cx="105" cy="38" r="2.2" fill="#D43B40"/>
-    <path d="M112 38l18 4-18 4z" fill="#C9CDD0"/>
-    <rect x="34" y="62" width="82" height="20" rx="3" fill="#F6E9C8" stroke="#6E5224" stroke-width="1.6"/>
-    <text x="75" y="75" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="8" font-weight="700" fill="#9E2126">PASSWORDS.TXT</text>
-  </svg>`;
+  return `<img class="egg-magpie-img" src="assets/medieval/eggs/magpie-swoop.png" alt="" width="170" height="170" decoding="async" />`;
 }
 
 export function renderPeekingPossumSVG() {
-  return `<svg viewBox="0 0 88 92" width="88" height="92" aria-hidden="true">
-    <circle cx="42" cy="44" r="22" fill="#9A8F82" stroke="${INK}" stroke-width="1.8"/>
-    <ellipse cx="26" cy="24" rx="7" ry="10" fill="#9A8F82" stroke="${INK}" stroke-width="1.6" transform="rotate(-18 26 24)"/>
-    <ellipse cx="56" cy="24" rx="7" ry="10" fill="#9A8F82" stroke="${INK}" stroke-width="1.6" transform="rotate(18 56 24)"/>
-    <circle cx="35" cy="42" r="3" fill="${INK}"/><circle cx="50" cy="42" r="3" fill="${INK}"/>
-    <circle cx="43" cy="50" r="3.4" fill="#B5656A"/>
-    <g transform="translate(58 58) rotate(20)">
-      <circle cx="0" cy="0" r="8" fill="none" stroke="#D8AC52" stroke-width="3.5"/>
-      <path d="M8 0h18m-4 0v6" stroke="#D8AC52" stroke-width="3" stroke-linecap="round"/>
-    </g>
-  </svg>`;
+  return `<img class="egg-possum-img" src="assets/medieval/eggs/possum-peek.png" alt="" width="112" height="112" decoding="async" />`;
 }

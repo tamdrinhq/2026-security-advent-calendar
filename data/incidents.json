@@ -1,16 +1,16 @@
 {
   "meta": {
     "title": "The 2026 Australian Security Advent Calendar",
-    "subtitle": "An illustrated Australian fairy-tale anthology of cyber disasters, dry wit, and quiet resilience.",
+    "subtitle": "Thirty-one December doors of Australian cyber misadventures, dry wit, and quiet resilience.",
     "calendarYear": 2026,
     "calendarMonth": 12,
     "totalDays": 31,
-    "openThroughDay": 20,
+    "openThroughDay": 21,
     "daysSinceLastMajorBreach": 0,
-    "lastAudited": "2026-12-20",
+    "lastAudited": "2026-12-21",
     "licenseCode": "MIT",
     "licenseContent": "CC BY 4.0",
-    "disclaimer": "Independent public-interest satire grounded strictly in public regulator findings, court and tribunal judgments, ASX disclosures, and verified Australian reporting. Not affiliated with any referenced organisation."
+    "disclaimer": "Independent public-interest satire grounded in regulator findings, court and tribunal rulings, ASX disclosures, and Australian reporting."
   },
   "days": [
     {
@@ -23,28 +23,28 @@
       "incidentDate": "9 Aug 2016",
       "category": "outage",
       "is2026Wave": false,
-      "scale": "~40 hours offline · No personal data stolen",
+      "scale": "~40 hours offline · No data stolen",
       "tagline": "Kookaburra laughs at ‘Island Australia’",
-      "witHeadline": "When ‘Island Australia’ accidentally geoblocked Australia.",
-      "story": "On Census night 2016, a chain of DDoS attacks met router misconfigurations and a hasty geoblocking rule, prompting the ABS to take the form offline for roughly 40 hours. Crucially, no personal data was stolen—just a nation’s bedtime and several decades’ worth of IT procurement slides.",
-      "rootCause": "DDoS traffic, router failure, and geoblocking misconfiguration",
-      "regulatorStatus": "Senate Inquiry & assurance review completed; no data breach",
+      "witHeadline": "When ‘Island Australia’ politely locked Australia outside.",
+      "story": "On Census night 2016, DDoS traffic met router misconfigurations and a hasty geoblock, taking the form offline for roughly 40 hours. No personal data was stolen—only a nation’s bedtime and a shelf of optimistic IT slides.",
+      "rootCause": "DDoS traffic, router failure, and geoblocking error",
+      "regulatorStatus": "Senate Inquiry completed; no data breach",
       "iconId": "kookaburra-sms",
-      "learningPoint": "Always distinguish an availability outage (site down) from a data breach (records stolen)—scammers rely on panic to blur the two.",
-      "countermeasureTitle": "Wait for the official status page before clicking alerts",
-      "countermeasureBody": "Whenever a major portal goes dark, ignore texts promising ‘priority resubmission’ or refunds. Check the agency’s official .gov.au site directly.",
+      "learningPoint": "An outage is not a breach—scammers count on panic to blur the two.",
+      "countermeasureTitle": "Check the official status page first",
+      "countermeasureBody": "When a portal goes dark, skip ‘resubmit now’ texts and visit the official .gov.au site directly.",
       "sources": [
         {
           "label": "Senate Economics References Committee: 2016 Census Inquiry",
           "publisher": "Parliament of Australia",
           "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Economics/2016Census",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "Australian Bureau of Statistics",
           "publisher": "ABS",
           "url": "https://www.abs.gov.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -58,28 +58,28 @@
       "incidentDate": "1–2 Dec 2026",
       "category": "breach",
       "is2026Wave": true,
-      "scale": "<0.5% My Dan’s members · aged-care access disclosed",
+      "scale": "<0.5% My Dan’s · Aged-care notice",
       "tagline": "Festive drinks meet a breach notice",
-      "witHeadline": "Even the Christmas drinks run needed a breach advisory this year.",
-      "story": "As December 2026 dawned, Endeavour Group disclosed unauthorised access to a slice of My Dan’s loyalty records (names, emails, phones, dates of birth—no passwords or payment cards), alongside aged-care provider Regis Healthcare flagging unauthorised system access. It turned out to be the warm-up act for Australia’s busiest cyber fortnight.",
-      "rootCause": "Unauthorised system access during the early-December 2026 wave",
-      "regulatorStatus": "Customer notifications & ongoing incident investigations (Dec 2026)",
+      "witHeadline": "Even the Christmas drinks run opened with a privacy advisory.",
+      "story": "As December began, Endeavour Group flagged unauthorised access to under 0.5% of My Dan’s records (contact details and dates of birth, no cards or passwords) alongside a system-access incident at Regis Healthcare. It proved merely the overture to Australia’s busiest cyber fortnight.",
+      "rootCause": "Unauthorised system access in early December 2026",
+      "regulatorStatus": "Notices issued; investigations ongoing",
       "iconId": "drinks-banksia",
-      "learningPoint": "Loyalty databases routinely hold your name, phone, and DOB—the exact trio scammers need to sound eerily authentic on the phone.",
-      "countermeasureTitle": "Trim loyalty profiles down to the bare minimum",
-      "countermeasureBody": "Use a dedicated shopping email alias for retail loyalty programs and skip sharing extra personal details that aren’t strictly required by law.",
+      "learningPoint": "Loyalty profiles hold the exact name, phone, and birth date scammers need to sound convincing.",
+      "countermeasureTitle": "Trim loyalty accounts to the essentials",
+      "countermeasureBody": "Use a spare shopping email alias and leave optional personal fields blank.",
       "sources": [
         {
           "label": "December 2026 Australian cyber wave reporting",
           "publisher": "The Guardian Australia",
           "url": "https://www.theguardian.com/australia-news",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "Office of the Australian Information Commissioner",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -93,28 +93,28 @@
       "incidentDate": "2020 & May 2022",
       "category": "breach",
       "is2026Wave": false,
-      "scale": "~186k Service NSW · ~193k icare workers",
+      "scale": "~186k Service NSW · ~193k icare",
       "tagline": "Possum buried in Outlook folders",
-      "witHeadline": "Proof that Australia’s scariest zero-day is still ‘Attach File → Send’.",
-      "story": "In 2020, phishing hit 47 Service NSW staff inboxes—then lacking MFA—exposing 3.8 million documents across ~186,000 customers. Two years later, human error at icare emailed claims spreadsheets for ~193,000 injured workers to hundreds of unintended recipients. No shadowy syndicate required; just unmanaged email archives.",
-      "rootCause": "Phishing without MFA (Service NSW) & misdirected spreadsheets (icare)",
-      "regulatorStatus": "NSW Audit Office review & state-wide MFA / data-handling reforms",
+      "witHeadline": "Australia’s most reliable zero-day remains ‘Attach File → Send’.",
+      "story": "Phishing swept 47 Service NSW inboxes lacking MFA in 2020, exposing 3.8 million documents across ~186,000 customers. Two years later, icare misdirected claims spreadsheets covering ~193,000 injured workers—no syndicate required.",
+      "rootCause": "Inboxes without MFA & misdirected spreadsheets",
+      "regulatorStatus": "NSW Audit Office review & state-wide MFA reforms",
       "iconId": "inbox-possum",
-      "learningPoint": "OAIC reports show human error drives roughly a quarter to a third of notifiable breaches—simple misdirected emails hurt just as much as hacks.",
-      "countermeasureTitle": "Stop emailing ID scans when a secure portal exists",
-      "countermeasureBody": "IDs sent by email live forever in Sent folders and backups. Always ask agencies, brokers, or clubs for an encrypted upload link or in-person check.",
+      "learningPoint": "Human error drives roughly a quarter of notifiable breaches—quietly rivaling attackers.",
+      "countermeasureTitle": "Stop emailing ID scans when a portal exists",
+      "countermeasureBody": "Ask for an encrypted upload link or in-person check instead of leaving passports in Sent folders.",
       "sources": [
         {
           "label": "Audit Office of New South Wales reports",
           "publisher": "NSW Audit Office",
           "url": "https://www.audit.nsw.gov.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "OAIC Notifiable Data Breaches guidance",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -128,34 +128,34 @@
       "incidentDate": "4–8 Dec 2026",
       "category": "breach",
       "is2026Wave": true,
-      "scale": "~14M Rewards + ~5M AusPost & ~388k staff",
+      "scale": "~14M Rewards · 5M+ AusPost · ~388k staff",
       "tagline": "Banksia Man takes the trolley",
-      "witHeadline": "Your parcel is delayed, the lettuce is missing, and your postcode is trending.",
-      "story": "On 4 December 2026, Woolworths disclosed a breach exposing ~14 million Everyday Rewards profiles; days later, operational shutdowns paused online shopping across Woolworths, Big W, and Milkrun, slicing ~$180M off group sales. Simultaneously, Australia Post confirmed unauthorised access to test systems affecting 5M+ customers and ~335k–388k current and former staff (no cards, TFNs, or passports).",
-      "rootCause": "Unauthorised customer-database & pre-production system access",
-      "regulatorStatus": "Active OAIC engagement, ASX disclosures & dark-web monitoring",
+      "witHeadline": "Your parcel is late, the lettuce is missing, and your postcode is popular.",
+      "story": "Woolworths disclosed a ~14 million Everyday Rewards breach on 4 December, then paused online shopping across Woolworths, Big W, and Milkrun—taking a ~$180M sales hit. Australia Post concurrently disclosed test-system access affecting 5M+ customers and ~335k–388k staff (no cards, TFNs, or passports).",
+      "rootCause": "Unauthorised database & pre-production access",
+      "regulatorStatus": "OAIC engagement, ASX notices & monitoring active",
       "iconId": "banksia-trolley",
-      "learningPoint": "Even without passwords or credit cards, mass address + name leaks supercharge hyper-targeted parcel-fee and rewards-points phishing.",
-      "countermeasureTitle": "Track parcels only inside the official AusPost app",
-      "countermeasureBody": "Ignore ‘$2.95 redelivery fee’ or ‘bonus Everyday Rewards points’ texts and emails. Check deliveries and balances strictly inside the official apps.",
+      "learningPoint": "Name-and-address leaks supercharge convincing parcel-fee and rewards-points phishing.",
+      "countermeasureTitle": "Track deliveries only inside official apps",
+      "countermeasureBody": "Ignore ‘$2.95 redelivery’ or ‘bonus points’ texts; open AusPost or Rewards directly.",
       "sources": [
         {
           "label": "December 2026 Australian cyber wave reporting",
           "publisher": "The Guardian Australia",
           "url": "https://www.theguardian.com/australia-news",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "ABC News Australia",
           "publisher": "ABC News",
           "url": "https://www.abc.net.au/news",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "ASD / ACSC active cyber alerts",
           "publisher": "ASD / ACSC",
           "url": "https://www.cyber.gov.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -169,28 +169,28 @@
       "incidentDate": "Oct 2016 & Jun 2019",
       "category": "breach",
       "is2026Wave": false,
-      "scale": "~550k donors (1.28M) · ~200k ANU records",
+      "scale": "~550k donors · ~200k ANU records",
       "tagline": "Magpie makes off with the scroll",
-      "witHeadline": "A 19-year longitudinal thesis on why ‘keep every spreadsheet forever’ bites back.",
-      "story": "In 2016, a contractor accidentally parked a database of ~550,000 prospective blood donors on a public web server. In 2019, intruders spent weeks inside ANU’s network before exfiltrating 19 years of staff, student, and visitor records—including tax file numbers and bank details. Two classics of vendor risk and data hoarding.",
-      "rootCause": "Unsecured vendor backup server (Red Cross) & spear-phishing (ANU)",
-      "regulatorStatus": "OAIC enforceable commitments (Red Cross); ANU public report (2019)",
+      "witHeadline": "A nineteen-year study in why old spreadsheets eventually bite.",
+      "story": "In 2016, a contractor left a backup of ~550,000 prospective blood donors exposed on a public web server. In 2019, intruders exfiltrated 19 years of ANU staff, student, and visitor records—including tax file numbers and bank details.",
+      "rootCause": "Public vendor backup & spear-phishing intrusion",
+      "regulatorStatus": "OAIC commitments (Red Cross); public report (ANU)",
       "iconId": "magpie-passwords",
-      "learningPoint": "Legacy data you stopped using ten years ago still carries full breach liability—both for universities and third-party developers.",
-      "countermeasureTitle": "Ask old organisations to delete records they no longer need",
-      "countermeasureBody": "If you ever held a TFN or payroll record exposed in an old breach, harden myGov sign-in and turn on ATO activity alerts immediately.",
+      "learningPoint": "Data kept long past its usefulness carries full breach liability forever.",
+      "countermeasureTitle": "Harden myGov if old payroll records leaked",
+      "countermeasureBody": "Turn on myID or passkey sign-in and ATO activity alerts, and ask past vendors to purge stale IDs.",
       "sources": [
         {
           "label": "Red Cross Blood Service breach analysis",
           "publisher": "Troy Hunt",
           "url": "https://www.troyhunt.com/the-red-cross-blood-service-australias-largest-ever-data-breach/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "ANU data breach public incident report",
           "publisher": "Australian National University",
           "url": "https://www.anu.edu.au/news/all-news/anu-data-breach",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -204,28 +204,28 @@
       "incidentDate": "Sep 2022",
       "category": "breach",
       "is2026Wave": false,
-      "scale": "~9.8M customers (~9.5M in OAIC claim)",
+      "scale": "~9.8M customers (~9.5M OAIC claim)",
       "tagline": "Hollow-tree server unplugged",
-      "witHeadline": "An API so warmly Australian it didn’t even ask for a password at the door.",
-      "story": "In September 2022, an unauthenticated, internet-facing API allowed an attacker to scrape names, contact details, and—for a large subset—passport and driver’s licence numbers across roughly 9.8 million current and former Optus customers. It sparked Australia’s modern privacy overhaul; OAIC’s Federal Court civil penalty case (filed August 2025) remains ongoing.",
-      "rootCause": "Unauthenticated public API endpoint lacking access controls",
-      "regulatorStatus": "OAIC Federal Court civil penalty proceedings ongoing (filed Aug 2025)",
+      "witHeadline": "An API so welcoming it didn’t even ask who was knocking.",
+      "story": "An unauthenticated public API let an attacker scrape names, contacts, passports, and driver’s licences for roughly 9.8 million Optus customers. It sparked Australia’s privacy overhaul; OAIC’s Federal Court penalty case (filed August 2025) remains ongoing.",
+      "rootCause": "Unauthenticated public API endpoint",
+      "regulatorStatus": "OAIC Federal Court case ongoing (filed Aug 2025)",
       "iconId": "koala-server",
-      "learningPoint": "Exposed driver’s licence numbers aren’t enough alone—reissuing the physical card rotates the card number required by Australia’s Document Verification Service.",
-      "countermeasureTitle": "Verify your replacement card number and ban credit",
-      "countermeasureBody": "If you were impacted by Optus, confirm your physical driver’s licence card number was reissued—not just kept—and keep a free credit ban active.",
+      "learningPoint": "Replacing the physical licence card rotates the card number used to verify your identity.",
+      "countermeasureTitle": "Confirm your replacement licence card number",
+      "countermeasureBody": "Keep a free credit ban active and verify your physical ID card number was rotated after any leak.",
       "sources": [
         {
           "label": "OAIC takes civil penalty action against Optus",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/news/australian-information-commissioner-takes-civil-penalty-action-against-optus",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "OAIC representative complaints update",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/privacy/privacy-complaints/representative-complaints-update",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -239,28 +239,28 @@
       "incidentDate": "Oct 2022",
       "category": "breach",
       "is2026Wave": false,
-      "scale": "~9.7M current & former customers",
+      "scale": "~9.7M customers · $250M APRA charge",
       "tagline": "Roo stands guard over health data",
-      "witHeadline": "When ‘private health insurance’ takes an aggressive turn toward open-source.",
-      "story": "Weeks after Optus, attackers used stolen third-party contractor credentials—lacking MFA—to steal sensitive diagnoses, procedures, and Medicare numbers for ~9.7 million Medibank customers, then dumped files online when the ransom went unpaid. APRA imposed a $250M capital adjustment; OAIC’s Federal Court penalty case (filed June 2024) remains ongoing.",
-      "rootCause": "Compromised third-party contractor credentials without MFA",
-      "regulatorStatus": "OAIC Federal Court case ongoing · $250M APRA capital adjustment",
+      "witHeadline": "When ‘private health’ briefly went open-source.",
+      "story": "Stolen contractor credentials without MFA let attackers take diagnoses, procedures, and Medicare numbers for ~9.7 million Medibank customers and publish them online. APRA imposed a $250M capital adjustment; OAIC’s Federal Court case (filed June 2024) remains ongoing.",
+      "rootCause": "Stolen contractor credentials lacking MFA",
+      "regulatorStatus": "OAIC Federal Court case ongoing · $250M APRA charge",
       "iconId": "kangaroo-shield",
-      "learningPoint": "Contractor and vendor accounts with privileged access are the front door attackers check first—MFA is non-negotiable on every account.",
-      "countermeasureTitle": "Challenge unexpected health or Medicare calls",
-      "countermeasureBody": "If a caller quotes a real insurer or clinic detail and asks for verification codes, hang up and ring back on the number printed on your physical card.",
+      "learningPoint": "Privileged vendor accounts are the first door attackers try—MFA belongs on every login.",
+      "countermeasureTitle": "Ring back on the number printed on your card",
+      "countermeasureBody": "If a caller cites real health details and asks for codes, hang up and dial your insurer yourself.",
       "sources": [
         {
           "label": "OAIC takes civil penalty action against Medibank",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/newsroom/oaic-takes-civil-penalty-action-against-medibank",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "Australian Prudential Regulation Authority",
           "publisher": "APRA",
           "url": "https://www.apra.gov.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -274,28 +274,28 @@
       "incidentDate": "Nov 2023 & Sep 2025",
       "category": "outage",
       "is2026Wave": true,
-      "scale": "$13.5M+ ACMA fines · 1,005 alleged breaches",
+      "scale": "$13.5M+ fines · 1,005 alleged breaches",
       "tagline": "Possum tangled in the 000 line",
-      "witHeadline": "In an emergency, please toggle airplane mode and hope for a neighbour’s SIM.",
-      "story": "Optus suffered a 14-hour nationwide outage in November 2023 and a 13+ hour multi-state outage in September 2025 disrupting Triple Zero calls. After Optus paid $13.5M+ in 2024 ACMA fines ($12M+ emergency rules + $1.5M IPND), ACMA escalated in July 2026 by filing Federal Court proceedings alleging 1,005 contraventions.",
-      "rootCause": "Upgrade & routing failures disrupting emergency calls & welfare checks",
-      "regulatorStatus": "$13.5M+ paid (2024); ACMA Federal Court civil action filed Jul 2026",
+      "witHeadline": "In an emergency, please try the neighbour’s SIM.",
+      "story": "Optus outages in November 2023 (14 hours) and September 2025 (13+ hours) disrupted Triple Zero emergency calls. After $13.5M+ in 2024 ACMA penalties, ACMA filed Federal Court proceedings in July 2026 alleging 1,005 contraventions.",
+      "rootCause": "Routing failures breaking emergency calls & checks",
+      "regulatorStatus": "$13.5M+ paid (2024); court action filed Jul 2026",
       "iconId": "possum-000",
-      "learningPoint": "Reliability is security. Single-carrier dependencies hurt most during emergencies—always know your backup route to 000.",
-      "countermeasureTitle": "Keep a multi-carrier backup plan for emergencies",
-      "countermeasureBody": "Enable Wi-Fi Calling on modern handsets, and keep a simple household plan (e.g. a neighbour or dual-SIM) for older relatives on single-carrier services.",
+      "learningPoint": "Availability is security—single-carrier reliance hurts sharpest when minutes matter.",
+      "countermeasureTitle": "Keep a backup route to Triple Zero",
+      "countermeasureBody": "Enable Wi-Fi Calling and arrange a simple neighbour or dual-SIM plan for vulnerable family.",
       "sources": [
         {
           "label": "ACMA takes Optus Mobile to court over September 2025 Triple Zero outage",
           "publisher": "ACMA",
           "url": "https://www.acma.gov.au/news/2026-07/acma-takes-optus-mobile-court-over-september-2025-triple-zero-outage",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "Australian Communications and Media Authority",
           "publisher": "ACMA",
           "url": "https://www.acma.gov.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -309,28 +309,28 @@
       "incidentDate": "9 Dec 2026",
       "category": "breach",
       "is2026Wave": true,
-      "scale": "NAB: 0 data stolen · Bunnings: ~70k+ records",
+      "scale": "NAB: 0 leaked · Bunnings: ~70k+ records",
       "tagline": "Wombat vs. the bot-traffic flood",
-      "witHeadline": "Your bank app took a nap from bots while the sausage-sizzle database got poked.",
-      "story": "On 9 December 2026, NAB was flooded by a volumetric DDoS attack that took internet banking offline for hours—importantly, NAB confirmed NO customer data was breached. The very same day, Bunnings disclosed a cyber incident initially affecting ~70,000 customer and supplier records, later widening to e-commerce order details (no passwords, DOBs, or cards).",
-      "rootCause": "Volumetric DDoS (NAB) & AI-assisted vulnerability exploit (Bunnings)",
-      "regulatorStatus": "NAB restored with no breach; Wesfarmers/Bunnings ongoing response",
+      "witHeadline": "The bank app took a nap from bots while the hardware database got poked.",
+      "story": "On 9 December 2026, volumetric DDoS traffic knocked NAB online banking offline for hours—with zero customer data breached. The same day, Bunnings disclosed ~70,000 affected customer and supplier records, later widening to e-commerce order details (no passwords, DOBs, or cards).",
+      "rootCause": "DDoS flood (NAB) & software exploit (Bunnings)",
+      "regulatorStatus": "NAB restored cleanly; Bunnings response ongoing",
       "iconId": "wrench-ddos",
-      "learningPoint": "DDoS outages look dramatic on social media, but don’t rush to click ‘re-verify your banking’ links—scammers surf outage headlines.",
-      "countermeasureTitle": "Check official status pages, never panic-click texts",
-      "countermeasureBody": "When a banking app goes offline, wait and verify via the bank’s official status page—and expect fake ‘refund’ or ‘online order’ emails after retail disclosures.",
+      "learningPoint": "Outage headlines breed fake ‘re-verify your account’ links faster than attackers finish scanning.",
+      "countermeasureTitle": "Wait on official status pages, never SMS links",
+      "countermeasureBody": "Watch the bank’s verified site during outages, and expect bogus refund emails after retail leaks.",
       "sources": [
         {
           "label": "NAB official website & customer updates",
           "publisher": "NAB",
           "url": "https://www.nab.com.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "Bunnings official security notices",
           "publisher": "Bunnings Warehouse",
           "url": "https://www.bunnings.com.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -344,28 +344,28 @@
       "incidentDate": "Mar 2023",
       "category": "breach",
       "is2026Wave": false,
-      "scale": "~14M ANZ records · largest ID-doc haul",
+      "scale": "~14M ANZ records · Historic ID cache",
       "tagline": "Echidna guards the licence chest",
-      "witHeadline": "Proof that lenders keep your 2009 driver’s licence for purely sentimental reasons.",
-      "story": "In March 2023, compromised vendor credentials let attackers sweep up ~14 million Australian and New Zealand records—including Australia’s largest cache of stored historical driver’s licence and passport copies. A joint Australia–New Zealand regulatory investigation followed, forcing corporate Australia to finally discover ‘data minimisation’.",
-      "rootCause": "Third-party vendor credential compromise + excessive ID retention",
-      "regulatorStatus": "Joint AU–NZ privacy investigation concluded; ongoing OAIC action",
+      "witHeadline": "Lenders keep your 2009 driver’s licence out of pure sentimentality.",
+      "story": "Compromised vendor credentials in March 2023 exposed ~14 million Australian and New Zealand records, including the nation’s largest hoard of old licence and passport scans. A joint AU–NZ investigation followed, making ‘data minimisation’ suddenly fashionable.",
+      "rootCause": "Vendor credential compromise & excess ID retention",
+      "regulatorStatus": "Joint AU–NZ inquiry concluded; OAIC action ongoing",
       "iconId": "echidna-chest",
-      "learningPoint": "The safest copy of your driver’s licence is the one a company deleted the day after verifying who you are.",
+      "learningPoint": "The safest copy of your licence is the one deleted right after verification.",
       "countermeasureTitle": "Place free credit bans at Equifax & Experian",
-      "countermeasureBody": "Historical ID copies are fuel for fraudulent loans. Place a free 21-day credit ban (extendable to 12 months with a ReportCyber reference) at both bureaus.",
+      "countermeasureBody": "Request a free 21-day ban at both bureaus (illion is incorporated with Experian).",
       "sources": [
         {
           "label": "OAIC action in relation to the 2023 Latitude data breach",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/privacy/privacy-decisions-and-current-investigations/oaics-action-in-relation-to-the-2023-latitude-data-breach",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "Joint Australia–New Zealand investigation into Latitude",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/newsroom/joint-australia-new-zealand-investigation-into-latitude-group",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -379,28 +379,28 @@
       "incidentDate": "May & Nov 2023",
       "category": "breach",
       "is2026Wave": false,
-      "scale": "2.5 TB (40+ agencies) · ~40% AU freight paused",
+      "scale": "2.5 TB legal files · ~40% AU freight paused",
       "tagline": "Shipping ports & legal gavels",
-      "witHeadline": "One law firm to hold them all; one shipping port forced to unplug the router.",
-      "story": "ALPHV/BlackCat ransomware stole 2.5 TB from commercial law firm HWL Ebsworth—impacting 40+ federal and state agencies including Defence, Services Australia, and the NDIS. Months later, DP World Australia disconnected ports handling ~40% of maritime freight from the internet for days after unauthorised access (no ransomware, limited staff data stolen).",
-      "rootCause": "Ransomware on legal supplier & corporate network intrusion",
-      "regulatorStatus": "Cross-government response led by Home Affairs & Cyber Coordinator",
+      "witHeadline": "One law firm to hold them all; one port forced to unplug the router.",
+      "story": "Ransomware took 2.5 TB from law firm HWL Ebsworth, rippling across 40+ government agencies. Months later, DP World Australia disconnected ports handling ~40% of maritime freight to contain unauthorised access.",
+      "rootCause": "Supplier ransomware & corporate network intrusion",
+      "regulatorStatus": "Cross-government response via Home Affairs",
       "iconId": "wombat-container",
-      "learningPoint": "Supply-chain attacks hit far beyond the first victim—both in sensitive legal files and in physical containers sitting on wharves.",
-      "countermeasureTitle": "Ask advisors how they secure—and delete—your files",
-      "countermeasureBody": "Before sharing dossiers with lawyers, brokers, or accountants, ask if they enforce MFA and how quickly they purge copies once your matter closes.",
+      "learningPoint": "Supply-chain breaches hit far beyond the first logo—from court files to wharf cranes.",
+      "countermeasureTitle": "Ask advisors how they purge closed-matter files",
+      "countermeasureBody": "Before sending sensitive dossiers, confirm MFA is enforced and ask when copies are deleted.",
       "sources": [
         {
           "label": "DP World Australia official updates",
           "publisher": "DP World Australia",
           "url": "https://www.dpworld.com/australia",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "Department of Home Affairs cyber security",
           "publisher": "Home Affairs",
           "url": "https://www.homeaffairs.gov.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -414,28 +414,28 @@
       "incidentDate": "May 2024",
       "category": "breach",
       "is2026Wave": false,
-      "scale": "~12.9M e-scripts · 1M+ pub/club ID scans",
+      "scale": "~12.9M e-scripts · 1M+ pub ID scans",
       "tagline": "Prescriptions & Tuesday parmy IDs",
       "witHeadline": "Scanned your licence for a $15 schnitty; got a side of extortion.",
-      "story": "May 2024 hit Australia coming and going: ransomware on e-prescription vendor MediSecure exposed ~12.9 million Australians (sending the company into voluntary administration), while a breach at venue sign-in vendor Outabox exposed driver’s licence scans and signatures of over 1 million NSW and ACT pub, RSL, and club patrons.",
-      "rootCause": "Ransomware (MediSecure) & venue ID-kiosk database breach (Outabox)",
+      "story": "May 2024 brought a grim double feature: ransomware on e-script vendor MediSecure exposed ~12.9 million Australians, while a breach at kiosk vendor Outabox leaked licence scans and signatures for 1M+ NSW and ACT club patrons.",
+      "rootCause": "Ransomware (MediSecure) & ID-kiosk breach (Outabox)",
       "regulatorStatus": "OAIC closure (MediSecure); NSW Police arrest (Outabox)",
       "iconId": "parmy-rx",
-      "learningPoint": "Always question why a venue or third-party app needs a stored photo of your ID rather than a quick visual glance.",
-      "countermeasureTitle": "Know your sign-in rights & ignore fake Medicare texts",
-      "countermeasureBody": "Check prescriptions and Medicare notices only in myGov or Express Plus Medicare—and never click ‘expired script’ links in SMS messages.",
+      "learningPoint": "A pub bouncer usually needs a two-second glance, not a forever-stored scan.",
+      "countermeasureTitle": "Ignore ‘expired script’ texts",
+      "countermeasureBody": "Verify prescriptions only inside myGov or Express Plus Medicare, never via SMS links.",
       "sources": [
         {
           "label": "OAIC statement on MediSecure breach",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/newsroom/statement-on-medisecure-breach",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "OAIC statement on MediSecure closure",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/newsroom/statement-on-medisecure-data-breach",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -449,28 +449,28 @@
       "incidentDate": "Feb 2025 & Dec 2026",
       "category": "breach",
       "is2026Wave": true,
-      "scale": "18,000+ Monash IVF patients · ~1 TB Genea data",
+      "scale": "18,000+ Monash IVF · ~1 TB Genea",
       "tagline": "Court injunctions meet leak sites",
-      "witHeadline": "Cybercriminals found rock bottom in healthcare, then started drilling.",
-      "story": "In February 2025, ‘Termite’ ransomware leaked nearly 1 TB of Genea patient data. In December 2026, Monash IVF suffered a major attack exposing sensitive health records, Medicare numbers, and banking details for 18,000+ patients—after attackers dumped files on 13–14 Dec, Monash IVF won an urgent NSW Supreme Court contempt injunction.",
-      "rootCause": "Extortion & social-engineering intrusions targeting fertility networks",
-      "regulatorStatus": "NSW Supreme Court injunctions issued; IDCARE support active",
+      "witHeadline": "Attackers found rock bottom in healthcare, then started digging.",
+      "story": "In February 2025, ransomware dumped nearly 1 TB of Genea patient files. In December 2026, Monash IVF exposed records, Medicare numbers, and bank details for 18,000+ patients, securing an urgent NSW Supreme Court injunction when files surfaced.",
+      "rootCause": "Extortion targeting sensitive fertility networks",
+      "regulatorStatus": "NSW Supreme Court injunctions; IDCARE active",
       "iconId": "clinic-hearth",
-      "learningPoint": "Court injunctions make redistributing stolen data unlawful—they show resolve, though personal vigilance and IDCARE support still matter most.",
-      "countermeasureTitle": "Call IDCARE for free, confidential recovery support",
-      "countermeasureBody": "If a health provider notifies you of a breach, call IDCARE on 1800 595 160 for free specialist guidance tailored to Medicare and identity protection.",
+      "learningPoint": "Injunctions make republishing unlawful, though practical identity care matters most.",
+      "countermeasureTitle": "Call IDCARE for free recovery support",
+      "countermeasureBody": "Dial 1800 595 160 for confidential Medicare and identity guidance after any health breach.",
       "sources": [
         {
           "label": "Monash IVF Group official updates",
           "publisher": "Monash IVF Group",
           "url": "https://www.monashivfgroup.com.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "IDCARE national identity & cyber support",
           "publisher": "IDCARE",
           "url": "https://www.idcare.org/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -484,28 +484,28 @@
       "incidentDate": "2023 – Jun 2024",
       "category": "breach",
       "is2026Wave": false,
-      "scale": "~17.6M Ticketek emails · ~1.2M books · ~193k pizzas",
+      "scale": "~17.6M Ticketek · ~1.2M books · ~193k pizzas",
       "tagline": "Lorikeet swipes the Friday tickets",
-      "witHeadline": "Dynamic pricing wasn’t the only thing scalping Australian concertgoers.",
-      "story": "Cloud-warehouse raids lacking MFA swept through Ticketek (~17.6M unique emails) and Ticketmaster (560M global claim) in mid-2024—right after Dymocks lost ~1.2M Booklover records via a vendor and Pizza Hut AU exposed ~193k delivery notes in misconfigured AWS storage.",
-      "rootCause": "Un-MFA’d cloud credentials, vendor breach & misconfigured AWS",
-      "regulatorStatus": "Injunctions, notifications & class-action scrutiny",
+      "witHeadline": "Dynamic pricing wasn’t the only thing scalping Friday night.",
+      "story": "Cloud raids lacking MFA swept Ticketek (~17.6M emails) and Ticketmaster (560M global claim) in mid-2024—soon after Dymocks lost ~1.2M Booklover profiles via a vendor and Pizza Hut AU exposed ~193k delivery notes in AWS.",
+      "rootCause": "Un-MFA’d cloud logins & misconfigured storage",
+      "regulatorStatus": "Notifications, injunctions & class-action scrutiny",
       "iconId": "ticket-pizza",
-      "learningPoint": "Delivery instructions and entertainment profiles leak surprisingly often—keep notes boring and never trust ‘urgent ticket transfer’ emails.",
-      "countermeasureTitle": "Check Have I Been Pwned and drop sensitive delivery notes",
-      "countermeasureBody": "Never put gate PINs or holiday dates in takeaway notes, and always open the official ticketing app directly to verify transfers or refunds.",
+      "learningPoint": "Order notes and ticket profiles leak surprisingly often—keep them delightfully dull.",
+      "countermeasureTitle": "Keep gate PINs out of takeaway notes",
+      "countermeasureBody": "Check Have I Been Pwned and open official ticketing apps directly for transfers or refunds.",
       "sources": [
         {
           "label": "Have I Been Pwned breach catalogue",
           "publisher": "Have I Been Pwned",
           "url": "https://haveibeenpwned.com/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "NSW Government cyber advice",
           "publisher": "NSW Government",
           "url": "https://www.nsw.gov.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -519,28 +519,28 @@
       "incidentDate": "Mar–Apr 2025",
       "category": "breach",
       "is2026Wave": false,
-      "scale": "~600 AustSuper accounts · ~$500k–$750k stolen",
+      "scale": "~600 accounts · ~$500k–$750k stolen",
       "tagline": "Sugar glider brings the passkey",
-      "witHeadline": "Recycling your 2014 forum password to protect your entire retirement nest egg.",
-      "story": "In March–April 2025, automated credential-stuffing bots threw previously leaked email/password pairs at major Australian super funds. Around 600 AustralianSuper accounts were locked and ~$500k–$750k was drained across a small subset (fully reimbursed), triggering urgent industry-wide MFA rollouts.",
-      "rootCause": "Automated credential stuffing against reused passwords without MFA",
-      "regulatorStatus": "Affected members reimbursed; super sector MFA uplift accelerated",
+      "witHeadline": "Protecting your retirement with a password from a 2014 forum.",
+      "story": "In March–April 2025, bots tested leaked email-and-password pairs against major Australian super funds. Roughly 600 AustralianSuper accounts were locked and ~$500k–$750k was drained (reimbursed), accelerating sector-wide MFA.",
+      "rootCause": "Credential stuffing against reused passwords",
+      "regulatorStatus": "Members reimbursed; MFA rollout accelerated",
       "iconId": "passkey-glider",
-      "learningPoint": "Credential stuffing isn’t movie hacking—it’s bots testing passwords leaked years ago on completely unrelated websites.",
-      "countermeasureTitle": "Give your super fund a unique password + app MFA",
-      "countermeasureBody": "Use a password manager to generate a unique, random password for your super fund, banking, and primary email—then turn on passkeys or authenticator MFA.",
+      "learningPoint": "Credential stuffing is automation testing passwords leaked years ago elsewhere.",
+      "countermeasureTitle": "Give super a unique password and app MFA",
+      "countermeasureBody": "Generate a random password in a manager and enable passkeys or authenticator-app MFA.",
       "sources": [
         {
           "label": "AustralianSuper official member updates",
           "publisher": "AustralianSuper",
           "url": "https://www.australiansuper.com/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "ASD / ACSC MFA & passkey guidance",
           "publisher": "ASD / ACSC",
           "url": "https://www.cyber.gov.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -554,28 +554,28 @@
       "incidentDate": "Jun–Aug 2025",
       "category": "breach",
       "is2026Wave": false,
-      "scale": "~5.7M Qantas flyers · ~280k iiNet emails",
+      "scale": "~5.7M Qantas · ~280k iiNet emails",
       "tagline": "Cockatoo answers the helpdesk",
-      "witHeadline": "Status credits: Platinum One. Call-centre verification: Standby Economy.",
-      "story": "Mid-2025 saw voice-phishing attackers talk their way into an overseas third-party Salesforce call centre supporting Qantas—exposing ~5.7 million customer records (later leaked in October 2025; no passports, passwords, or cards). Weeks later, stolen staff credentials exposed ~280,000 iiNet customer email addresses.",
-      "rootCause": "Social engineering (vishing) & stolen employee credentials",
-      "regulatorStatus": "Public disclosures, dark-web monitoring & OAIC engagement",
+      "witHeadline": "Status credits: Platinum One. Caller verification: Standby Economy.",
+      "story": "Voice-phishing attackers talked their way into a third-party Qantas call centre in mid-2025, exposing ~5.7M customer records (no cards, passports, or passwords). Weeks later, stolen staff credentials exposed ~280k iiNet emails.",
+      "rootCause": "Voice phishing (vishing) & stolen credentials",
+      "regulatorStatus": "Disclosures, dark-web monitoring & OAIC review",
       "iconId": "qantas-cockatoo",
-      "learningPoint": "Social engineering bypasses millions of dollars of firewalls with a single friendly phone call—strong human verification matters.",
-      "countermeasureTitle": "Retire ISP email & never read OTPs to inbound callers",
-      "countermeasureBody": "Use a dedicated, MFA-protected email for critical logins instead of your broadband address, and never share a one-time PIN with someone who called you.",
+      "learningPoint": "One charming phone call still slips past millions of dollars of firewalls.",
+      "countermeasureTitle": "Never read one-time codes to inbound callers",
+      "countermeasureBody": "Retire ISP email for key logins and verify any urgent call on a published number.",
       "sources": [
         {
           "label": "Qantas official advisories",
           "publisher": "Qantas",
           "url": "https://www.qantas.com/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "iiNet official support & security notices",
           "publisher": "iiNet",
           "url": "https://www.iinet.net.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -589,28 +589,28 @@
       "incidentDate": "Jan–Dec 2026",
       "category": "breach",
       "is2026Wave": true,
-      "scale": "667 H1 notices · 11 mega-breaches (>1M)",
+      "scale": "667 notices · 11 mega-breaches (>1M)",
       "tagline": "Nightjar reads the half-year tally",
-      "witHeadline": "OAIC’s 2026 diagnosis: breach counts steadied, blast radius went stratospheric.",
-      "story": "In October 2026, OAIC’s H1 report revealed 667 notifications—steady volume, yet 11 mega-breaches hitting >1M individuals (up from 4), with Health the #1 sector (149 notices). On 17 December 2026, the RACGP issued urgent cyber warnings to GPs as secondary healthcare-linked data dumps rippled across Australian clinics.",
-      "rootCause": "Malicious attacks (65%), human error (28%) & system faults (7%)",
-      "regulatorStatus": "Active OAIC H1 2026 trend report & RACGP national GP alert (17 Dec)",
+      "witHeadline": "Breach counts held steady; blast radius took a rocket.",
+      "story": "OAIC’s H1 2026 report counted 667 notices—flat in volume, yet 11 mega-breaches crossed one million people (up from 4), led by Health (149 notices). On 17 December, the RACGP issued urgent cyber warnings to GPs nationwide.",
+      "rootCause": "Malicious attacks (65%), human error (28%), faults (7%)",
+      "regulatorStatus": "OAIC H1 report & RACGP GP alert (17 Dec 2026)",
       "iconId": "health-owlet",
-      "learningPoint": "The ‘blast radius’ is growing: one compromised supplier platform now reaches millions of people across dozens of clinics or stores.",
-      "countermeasureTitle": "Monitor medical & Medicare billing anomalies",
-      "countermeasureBody": "Check your Medicare claims history periodically via myGov and confirm any unexpected clinic invoice directly using the clinic’s published phone number.",
+      "learningPoint": "One compromised supplier now reaches millions across dozens of clinics at once.",
+      "countermeasureTitle": "Glance at your Medicare claims history",
+      "countermeasureBody": "Spot unfamiliar invoices via myGov and confirm them directly with your clinic.",
       "sources": [
         {
           "label": "OAIC Notifiable Data Breaches publications",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "Royal Australian College of General Practitioners",
           "publisher": "RACGP",
           "url": "https://www.racgp.org.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -624,28 +624,28 @@
       "incidentDate": "Oct 2025 ([2025] FCA 1224)",
       "category": "privacy",
       "is2026Wave": false,
-      "scale": "$5.8M penalty + $400k costs (>223k people)",
+      "scale": "$5.8M penalty + $400k costs",
       "tagline": "Platypus judge stamps $5.8M",
-      "witHeadline": "Breaking news for boardrooms: ‘reasonable steps’ is legally enforceable.",
-      "story": "In October 2025, the Federal Court ordered Australian Clinical Labs to pay $5.8M in civil penalties plus $400k in costs over the 2022 Medlab Pathology ransomware breach (86 GB, >223,000 individuals). It was Australia’s first-ever civil penalty under the Privacy Act 1988—and modern maximums are vastly steeper.",
-      "rootCause": "Weak post-acquisition controls, delayed assessment & slow notification",
-      "regulatorStatus": "Final Federal Court judgment: [2025] FCA 1224",
+      "witHeadline": "‘Reasonable steps’ turned out to be enforceable after all.",
+      "story": "In October 2025, the Federal Court ordered Australian Clinical Labs to pay $5.8M plus $400k costs over the 2022 Medlab breach (86 GB, >223k people). It marked Australia’s first Privacy Act civil penalty—and newer maximums cut deeper.",
+      "rootCause": "Weak post-merger controls & slow notification",
+      "regulatorStatus": "Final judgment: [2025] FCA 1224",
       "iconId": "platypus-judge",
-      "learningPoint": "Acquiring a business means immediately inheriting its legacy security debt—and its legal duty to assess and notify breaches fast.",
-      "countermeasureTitle": "Know your APP 12 & APP 11.2 privacy rights",
-      "countermeasureBody": "You can ask Australian companies what personal data they still hold about you—and ask them to destroy old ID copies they no longer need.",
+      "learningPoint": "Buying a company means inheriting its security debt—and its duty to notify promptly.",
+      "countermeasureTitle": "Use your Privacy Act access & deletion rights",
+      "countermeasureBody": "Ask companies what old IDs they still hold—and request deletion when they are no longer needed.",
       "sources": [
         {
           "label": "Australian Clinical Labs ordered to pay penalties in first for Privacy Act",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/newsroom/australian-clinical-labs-ordered-to-pay-penalties-in-relation-to-medlab-pathology-data-breach-in-first-for-privacy-act",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "Federal Court of Australia",
           "publisher": "Federal Court",
           "url": "https://www.fedcourt.gov.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -659,28 +659,28 @@
       "incidentDate": "4 Feb 2026 ([2026] ARTA 130)",
       "category": "privacy",
       "is2026Wave": true,
-      "scale": "60+ VIC/NSW stores · Split ART precedent",
+      "scale": "60+ VIC/NSW stores · Split precedent",
       "tagline": "Emu stares down the CCTV",
-      "witHeadline": "Came for a snag and a hex key; left with an administrative-law footnote.",
-      "story": "In 2024, OAIC ruled Bunnings breached the Privacy Act using CCTV facial recognition across 60+ stores without consent. On 4 February 2026, the Administrative Review Tribunal ([2026] ARTA 130) set aside the APP 3.3 consent breach under the s 16A safety/retail-violence exemption—while affirming breaches of APP 1.2, 1.3 & 5.1 for inadequate shopper notice and governance.",
-      "rootCause": "Biometric CCTV rollout lacking clear public notice & formal governance",
-      "regulatorStatus": "ART [2026] ARTA 130 (4 Feb 2026): s 16A upheld; APP 1 & 5 breaches affirmed",
+      "witHeadline": "Came for a snag; left with an administrative-law footnote.",
+      "story": "On 4 February 2026, the Administrative Review Tribunal ([2026] ARTA 130) set aside Bunnings’ APP 3.3 consent breach under the s 16A safety exemption. It still upheld APP 1.2, 1.3, and 5.1 breaches for missing notice and weak governance.",
+      "rootCause": "Biometric CCTV without clear notice or governance",
+      "regulatorStatus": "[2026] ARTA 130: s 16A upheld; notice breaches stood",
       "iconId": "emu-cctv",
-      "learningPoint": "Even when a legal exemption covers collection, organisations still must tell people clearly what’s happening and run strong privacy governance.",
-      "countermeasureTitle": "Read store-entry notices & use OAIC when missing",
-      "countermeasureBody": "If a store or gym scans biometrics without clear signage or a privacy policy explaining retention, lodge an enquiry or complaint with the OAIC.",
+      "learningPoint": "Even when an exemption applies, shoppers still deserve clear notice and proper governance.",
+      "countermeasureTitle": "Read entry notices—and report silent scanning",
+      "countermeasureBody": "If a store scans faces with no signage or privacy policy, lodge an enquiry with the OAIC.",
       "sources": [
         {
           "label": "OAIC statement on ART Bunnings decision (Feb 2026)",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/newsroom/oaic-statement-on-administrative-review-tribunals-bunnings-decision",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "Original OAIC Bunnings FRT determination (Nov 2024)",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/newsroom/bunnings-breached-australians-privacy-with-facial-recognition-tool",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
@@ -689,52 +689,98 @@
       "dateLabel": "20 Dec 2026",
       "status": "openable",
       "slug": "today-scams-sms-register-yotpo-2026",
-      "title": "Today: $2.18B Scams & Yotpo",
+      "title": "$2.18B Scams & Unverified SMS",
       "entity": "NASC · ACMA · Yotpo / Bazaarvoice · ASD/ACSC",
       "incidentDate": "Jul–Dec 2026",
       "category": "scam",
       "is2026Wave": true,
       "scale": "$2.18B losses · 82k+ cybercrime reports",
       "tagline": "Unverified sleigh mail arrives",
-      "witHeadline": "Santa checks his list twice; Australia finally started checking ‘Linkt’ once.",
-      "story": "NASC reported $2.18B in combined Australian scam losses (~481k+ reports), while ASD/ACSC logged 82,000+ cybercrime reports (~1 every 6 minutes) and warned of AI-accelerated attacks. Bright spot under the gum tree: ACMA’s SMS Sender ID Register went live on 1 July 2026, stamping unregistered brand texts ‘Unverified’—just in time for December’s Yotpo & Bazaarvoice retail review breaches hitting Kmart, Officeworks, and Bonds.",
-      "rootCause": "SMS spoofing, AI-accelerated vishing & third-party review-vendor leaks",
-      "regulatorStatus": "ACMA Register live 1 Jul 2026 · Dec 2026 vendor notices active",
+      "witHeadline": "Santa checks his list twice; Australia finally checks ‘Linkt’ once.",
+      "story": "NASC tallied $2.18B in scam losses (~481k+ reports) as ASD/ACSC logged 82,000+ cybercrime reports and warned of AI-accelerated attacks. On the bright side, ACMA’s SMS Sender ID Register went live on 1 July 2026—stamping unregistered brand texts ‘Unverified’.",
+      "rootCause": "SMS spoofing, AI vishing & review-vendor leaks",
+      "regulatorStatus": "ACMA Register live 1 Jul 2026 · Dec notices active",
       "iconId": "wreath-today",
-      "learningPoint": "Third-party product-review breaches expose real purchase history—making follow-up ‘return credit’ or ‘delivery issue’ scams look extraordinarily real.",
-      "countermeasureTitle": "Quarantine ‘Unverified’ texts & set a family code word",
-      "countermeasureBody": "Never tap links inside ‘Unverified’ SMS threads (nor any text claiming to be myGov or ATO). Agree on a quirky family code word to defeat AI voice-cloning calls.",
+      "learningPoint": "Real purchase history from review vendors makes fake refund texts feel eerily personal.",
+      "countermeasureTitle": "Quarantine ‘Unverified’ texts",
+      "countermeasureBody": "Never tap links inside ‘Unverified’ threads, and set a quirky family code word against voice clones.",
       "sources": [
         {
           "label": "ACMA SMS Sender ID Register",
           "publisher": "ACMA",
           "url": "https://www.acma.gov.au/sms-sender-id-register",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "National Anti-Scam Centre",
           "publisher": "NASC",
           "url": "https://www.nasc.gov.au/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         },
         {
           "label": "ASD / ACSC Annual Cyber Threat Reports",
           "publisher": "ASD / ACSC",
           "url": "https://www.cyber.gov.au/about-us/view-all-content/reports-and-statistics",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2026-12-21"
         }
       ]
     },
-    { "day": 21, "dateLabel": "21 Dec 2026", "status": "sealed", "sealNote": "It’s only 20 December—we refuse to publish Monday’s breach before the ASX trading halt lands." },
-    { "day": 22, "dateLabel": "22 Dec 2026", "status": "sealed", "sealNote": "Sealed until 22 December. May your inbox contain only festive cheer and zero ‘Important update about your data’ emails." },
-    { "day": 23, "dateLabel": "23 Dec 2026", "status": "sealed", "sealNote": "Sealed until 23 December. Even threat actors should be packing their esky by now—right?" },
-    { "day": 24, "dateLabel": "24 Dec 2026", "status": "sealed", "sealNote": "Sealed until Christmas Eve. Turn on phone auto-updates before the pavlova hits the table." },
-    { "day": 25, "dateLabel": "25 Dec 2026", "status": "sealed", "sealNote": "Sealed until Christmas Day. Our sole festive wish: the brass counter above finally reads ‘01’." },
-    { "day": 26, "dateLabel": "26 Dec 2026", "status": "sealed", "sealNote": "Sealed until Boxing Day. Please resist clicking ‘90% off’ links sent from an ‘Unverified’ sender." },
-    { "day": 27, "dateLabel": "27 Dec 2026", "status": "sealed", "sealNote": "Sealed until 27 December. Skeleton IT crews everywhere are quietly whispering prayers to the MFA gods." },
-    { "day": 28, "dateLabel": "28 Dec 2026", "status": "sealed", "sealNote": "Sealed until 28 December. No peeking—future breaches haven’t finished writing their holding statements yet." },
-    { "day": 29, "dateLabel": "29 Dec 2026", "status": "sealed", "sealNote": "Sealed until 29 December. Check Have I Been Pwned while eating leftover ham." },
-    { "day": 30, "dateLabel": "30 Dec 2026", "status": "sealed", "sealNote": "Sealed until 30 December. One day left in ‘Cybersecurity Awareness Month’." },
-    { "day": 31, "dateLabel": "31 Dec 2026", "status": "sealed", "sealNote": "Sealed until New Year’s Eve! Here’s to 2027 starting with passkeys, backups, and fewer public APIs." }
+    {
+      "day": 21,
+      "dateLabel": "21 Dec 2026",
+      "status": "openable",
+      "slug": "home-affairs-kmart-aldi-dec-2026",
+      "title": "Home Affairs, Kmart & Aldi",
+      "entity": "Department of Home Affairs · Kmart · Aldi",
+      "incidentDate": "19–21 Dec 2026",
+      "category": "breach",
+      "is2026Wave": true,
+      "scale": "Non-core portals offline · Kmart via Yotpo · Aldi: no leak",
+      "tagline": "The cyber ministry shuts a window",
+      "witHeadline": "Even Australia’s cyber ministry had to pull the plug on a form before Monday.",
+      "story": "On 20 December 2026, the Department of Home Affairs took several non-core public forms offline after spotting a discrete incident—leaving core border systems untouched. Over the same weekend, Kmart confirmed customer names, emails, and order histories leaked via review vendor Yotpo (no passwords or cards), while Aldi contained an internal supplier incident with no customer data affected.",
+      "rootCause": "Public-portal incident (Home Affairs), Yotpo leak (Kmart) & internal app (Aldi)",
+      "regulatorStatus": "Home Affairs & Aldi contained; Kmart notices active",
+      "iconId": "lyrebird-ministry",
+      "learningPoint": "Fast isolation, clean segmentation, and plain-English updates turn a crisis into a footnote.",
+      "countermeasureTitle": "Check .gov.au directly and doubt surprise refunds",
+      "countermeasureBody": "Use official .gov.au bookmarks for federal forms, and ignore unexpected retail ‘order issue’ links.",
+      "sources": [
+        {
+          "label": "Department of Home Affairs",
+          "publisher": "Home Affairs",
+          "url": "https://www.homeaffairs.gov.au/",
+          "verifiedDate": "2026-12-21"
+        },
+        {
+          "label": "Home Affairs, Kmart & Aldi weekend coverage",
+          "publisher": "The Guardian Australia",
+          "url": "https://www.theguardian.com/australia-news",
+          "verifiedDate": "2026-12-21"
+        },
+        {
+          "label": "Australian retail & government cyber reporting",
+          "publisher": "iTnews",
+          "url": "https://www.itnews.com.au/",
+          "verifiedDate": "2026-12-21"
+        },
+        {
+          "label": "ASD / ACSC active cyber alerts",
+          "publisher": "ASD / ACSC",
+          "url": "https://www.cyber.gov.au/",
+          "verifiedDate": "2026-12-21"
+        }
+      ]
+    },
+    { "day": 22, "dateLabel": "22 Dec 2026", "status": "sealed", "sealNote": "Still sealed—we refuse to spoil Tuesday’s trading halt." },
+    { "day": 23, "dateLabel": "23 Dec 2026", "status": "sealed", "sealNote": "Sealed until 23 December. Surely even threat actors pack an esky eventually." },
+    { "day": 24, "dateLabel": "24 Dec 2026", "status": "sealed", "sealNote": "Christmas Eve remains sealed. Turn on auto-updates before the pavlova arrives." },
+    { "day": 25, "dateLabel": "25 Dec 2026", "status": "sealed", "sealNote": "One modest Christmas wish: the brass counter reads ‘01’." },
+    { "day": 26, "dateLabel": "26 Dec 2026", "status": "sealed", "sealNote": "Boxing Day stays sealed. Skip ‘90% off’ texts from ‘Unverified’ senders." },
+    { "day": 27, "dateLabel": "27 Dec 2026", "status": "sealed", "sealNote": "Sealed until 27 December. Skeleton IT crews everywhere earn quiet applause." },
+    { "day": 28, "dateLabel": "28 Dec 2026", "status": "sealed", "sealNote": "No peeking—tomorrow’s holding statement is still in committee." },
+    { "day": 29, "dateLabel": "29 Dec 2026", "status": "sealed", "sealNote": "Sealed until 29 December. Check Have I Been Pwned over leftover ham." },
+    { "day": 30, "dateLabel": "30 Dec 2026", "status": "sealed", "sealNote": "Sealed until 30 December. One day left in Australia’s longest month." },
+    { "day": 31, "dateLabel": "31 Dec 2026", "status": "sealed", "sealNote": "New Year’s Eve stays sealed. Here’s to 2027: passkeys, backups, and fewer open APIs." }
   ]
 }

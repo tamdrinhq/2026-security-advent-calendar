@@ -62,13 +62,7 @@ body {
     linear-gradient(180deg, #f8f2e4 0%, #f3ead6 55%, #ece0c7 100%);
   background-attachment: fixed;
   overflow-x: hidden;
-  transition: filter 0.6s ease;
   -webkit-font-smoothing: antialiased;
-}
-
-/* Easter Egg #5: Island Australia (Census Night 2016) */
-body.is-island-australia {
-  filter: sepia(0.65) brightness(0.76) contrast(0.96);
 }
 
 /* Fine archival paper grain */
@@ -207,23 +201,23 @@ body::before {
 .star-btn {
   pointer-events: auto;
   cursor: pointer;
-  fill: var(--gold);
-  stroke: #7a5718;
-  stroke-width: 0.6;
-  transition: transform 0.25s ease, fill 0.25s ease;
+  fill: #d7aa48;
+  stroke: #6b4b16;
+  stroke-width: 0.7;
+  transition: transform 0.25s var(--spring), fill 0.25s ease, stroke 0.25s ease;
   transform-box: fill-box;
   transform-origin: center;
 }
-.star-btn:hover { transform: scale(1.35); fill: #f2c966; }
-.star-btn.is-lit { fill: var(--crimson); transform: scale(1.25); }
+.star-btn:hover { transform: scale(1.28) rotate(8deg); fill: #f2cf78; }
+.star-btn.is-lit { fill: var(--crimson); stroke: #f2cf78; stroke-width: 0.9; transform: scale(1.22); }
 
 .constellation-line {
-  stroke: var(--gold);
-  stroke-width: 1.3;
-  stroke-dasharray: 120;
-  stroke-dashoffset: 120;
+  stroke: #9c742c;
+  stroke-width: 1.15;
+  stroke-dasharray: 4 3;
+  stroke-dashoffset: 40;
   opacity: 0;
-  transition: stroke-dashoffset 0.7s var(--ease), opacity 0.4s ease;
+  transition: stroke-dashoffset 0.75s var(--ease), opacity 0.45s ease;
 }
 .southern-cross-layer.is-complete .constellation-line {
   stroke-dashoffset: 0;
@@ -1242,20 +1236,6 @@ body::before {
   line-height: 1.38;
 }
 
-.island-btn {
-  margin-top: 10px;
-  appearance: none;
-  background: transparent;
-  border: 1px dashed var(--gold-line);
-  color: var(--crimson);
-  padding: 4px 10px;
-  border-radius: 99px;
-  font-size: 0.72rem;
-  font-weight: 600;
-  cursor: pointer;
-}
-.island-btn:hover { background: rgba(158, 33, 38, 0.08); }
-
 .dossier-pill {
   display: inline-block;
   font-size: 0.66rem;
@@ -1371,14 +1351,20 @@ body::before {
    ========================================================================== */
 .magpie-flyer {
   position: fixed;
-  top: 22vh;
-  left: -180px;
+  top: 20vh;
+  left: -200px;
   z-index: 70;
   pointer-events: none;
-  filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.25));
+  filter: drop-shadow(0 8px 14px rgba(42, 28, 12, 0.22));
+}
+.egg-magpie-img {
+  display: block;
+  width: 170px;
+  height: auto;
+  mix-blend-mode: multiply;
 }
 .magpie-flyer.is-swooping {
-  animation: swoop-across 2.6s cubic-bezier(0.32, 0.08, 0.3, 0.96) forwards;
+  animation: swoop-across 2.8s cubic-bezier(0.32, 0.08, 0.3, 0.96) forwards;
 }
 @keyframes swoop-across {
   0% { transform: translateX(0) translateY(0) rotate(-6deg); }
@@ -1388,7 +1374,7 @@ body::before {
 
 .peeking-possum {
   position: fixed;
-  left: -94px;
+  left: -124px;
   bottom: 36vh;
   z-index: 30;
   background: transparent;
@@ -1397,11 +1383,18 @@ body::before {
   cursor: pointer;
   transition: transform 0.65s var(--spring);
 }
+.egg-possum-img {
+  display: block;
+  width: 112px;
+  height: auto;
+  mix-blend-mode: multiply;
+  filter: drop-shadow(0 4px 10px rgba(42, 28, 12, 0.18));
+}
 .peeking-possum.is-peeking {
-  transform: translateX(80px) rotate(12deg);
+  transform: translateX(108px) rotate(8deg);
 }
 .peeking-possum:hover {
-  transform: translateX(88px) rotate(6deg);
+  transform: translateX(116px) rotate(4deg);
 }
 
 /* ==========================================================================
@@ -1439,27 +1432,39 @@ body::before {
 .made-line:hover .tamdrin-svg .cursor { animation: cursor-blink 1s step-end infinite; }
 @keyframes cursor-blink { 50% { opacity: 0.2; } }
 
-/* Toast */
+/* Illuminated Aged-Vellum Scroll Toast */
 .toast {
   position: fixed;
-  bottom: 24px;
+  bottom: 26px;
   left: 50%;
   transform: translateX(-50%) translateY(10px);
   max-width: min(460px, calc(100% - 32px));
-  background: var(--ink);
-  color: var(--parchment);
-  border: 1.5px solid var(--gold);
-  border-radius: 8px;
-  padding: 11px 18px;
+  background: linear-gradient(180deg, #fdf8ec 0%, #efe0be 100%);
+  color: #2b1c12;
+  border: 1.8px solid #8c6629;
+  border-radius: 5px;
+  padding: 11px 22px 11px 26px;
   font-family: var(--font-prose);
   font-style: italic;
-  font-size: 1rem;
+  font-size: 1.02rem;
   text-align: center;
-  box-shadow: 0 14px 34px rgba(24, 18, 10, 0.35);
+  box-shadow:
+    inset 0 0 0 3px rgba(255, 250, 236, 0.72),
+    0 12px 28px rgba(42, 28, 12, 0.24);
   z-index: 80;
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.22s ease, transform 0.22s var(--ease);
+}
+.toast::before {
+  content: "";
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  background: var(--crimson);
+  transform: translateY(-50%) rotate(45deg);
 }
 .toast.is-visible { opacity: 1; transform: translateX(-50%) translateY(0); }
 

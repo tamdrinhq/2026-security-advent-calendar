@@ -24,7 +24,7 @@ for (const png of ['assets/medieval/corner-tl.png', 'assets/medieval/corner-tr.p
     if (sz <= 10000) fail(`${png} is too small (${sz} bytes, expected > 10000)`);
   }
 }
-for (let i = 1; i <= 20; i++) {
+for (let i = 1; i <= 21; i++) {
   const rel = `assets/medieval/doors/day-${String(i).padStart(2, '0')}.jpg`;
   if (!exists(rel)) fail(`Missing medieval door miniature: ${rel}`);
   else {
@@ -40,6 +40,13 @@ for (let i = 1; i <= 6; i++) {
     if (sz <= 5000) fail(`${rel} is too small (${sz} bytes, expected > 5000)`);
   }
 }
+for (const egg of ['assets/medieval/eggs/magpie-swoop.png', 'assets/medieval/eggs/possum-peek.png']) {
+  if (!exists(egg)) fail(`Missing medieval Easter egg sprite: ${egg}`);
+  else {
+    const sz = fs.statSync(path.join(root, egg)).size;
+    if (sz <= 5000) fail(`${egg} is too small (${sz} bytes, expected > 5000)`);
+  }
+}
 
 // 3. UI invariant checks requested by user
 const indexHtml = readText('index.html');
@@ -49,6 +56,7 @@ const searchMatch = indexHtml.match(/<input[^>]*id="archive-search"[^>]*>/);
 if (!searchMatch) fail('Missing #archive-search input in index.html');
 else if (/placeholder=/i.test(searchMatch[0])) fail('#archive-search must NOT have a placeholder attribute');
 if (/Mark Ritual Done/i.test(appJs) || /Mark Ritual Done/i.test(indexHtml)) fail('Found forbidden "Mark Ritual Done" button text');
+if (/island-egg-btn|Simulate ‘Island Australia’/i.test(appJs) || /island-egg-btn/i.test(indexHtml)) fail('Retired Day 1 simulate button must stay removed');
 
 // 4. Validate data/incidents.json (ALL 31 days of December 2026: 1-20 openable, 21-31 sealed)
 const artSrc = readText('assets/fairy-art.js');
@@ -154,9 +162,11 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
+const openCount = cal.days.filter((d) => d.status === 'openable').length;
+const sealedCount = cal.days.filter((d) => d.status === 'sealed').length;
 console.log('Validation PASSED!');
 console.log(`  - README.md: ${readmeLines} lines (<= 90)`);
-console.log(`  - Advent calendar: 31 days (20 openable, 11 honestly wax-sealed)`);
+console.log(`  - Advent calendar: ${cal.days.length} days (${openCount} openable, ${sealedCount} honestly wax-sealed)`);
 console.log(`  - Media Archives: ${media.entries.length} strictly-2026 entries (no search placeholder)`);
 console.log(`  - Protect Yourself: informational only (zero ritual buttons)`);
 console.log(`  - SVGs, clean HTTPS URLs & local links: OK`);

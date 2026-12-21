@@ -16,7 +16,7 @@ const GUIDE_PLATES = [
     id: 'credit-freeze',
     num: 'Plate I',
     title: 'The Velvet Credit Freeze',
-    body: 'Block fraudulent loans and mobile plans in your name—even if a breached lender kept your 2009 licence. Free 21-day ban (extendable to 12 months with a ReportCyber ref).',
+    body: 'Freeze new loans in your name—even if a lender kept your 2009 licence. Free 21-day ban at both Equifax and Experian (illion is incorporated with Experian).',
     links: [
       { label: 'Equifax', url: 'https://www.equifax.com.au/' },
       { label: 'Experian (+ illion)', url: 'https://www.experian.com.au/' }
@@ -26,7 +26,7 @@ const GUIDE_PLATES = [
     id: 'golden-passkey',
     num: 'Plate II',
     title: 'The Golden Passkey',
-    body: 'Defeat credential stuffing by retiring reused passwords across email, banking, and super. Use a password manager, passkeys, or authenticator-app MFA.',
+    body: 'Retire recycled passwords across email, banking, and super. Pair a password manager with passkeys or authenticator-app MFA.',
     links: [
       { label: 'ASD / ACSC MFA', url: 'https://www.cyber.gov.au/' },
       { label: 'Have I Been Pwned', url: 'https://haveibeenpwned.com/' }
@@ -36,7 +36,7 @@ const GUIDE_PLATES = [
     id: 'mygov-hearth',
     num: 'Plate III',
     title: 'Guarding the myGov Hearth',
-    body: 'Your myGov connects tax, Medicare, and Centrelink. Enable Digital ID (myID) or passkey sign-in and alerts. Agencies will never text direct sign-in links.',
+    body: 'Link tax, Medicare, and Centrelink behind myID or passkeys. Government agencies will never text you a direct sign-in link.',
     links: [
       { label: 'myGov Security', url: 'https://my.gov.au/' },
       { label: 'Services Australia', url: 'https://www.servicesaustralia.gov.au/' }
@@ -45,8 +45,8 @@ const GUIDE_PLATES = [
   {
     id: 'unverified-texts',
     num: 'Plate IV',
-    title: 'Unwrapping ‘Unverified’ Texts',
-    body: 'Since 1 July 2026, ACMA’s SMS Sender ID Register stamps unregistered alphanumeric brand texts as ‘Unverified’. Quarantine them—and set a quirky family code word against AI voice clones.',
+    title: 'Quarantining ‘Unverified’ Texts',
+    body: 'Since 1 July 2026, ACMA’s SMS Sender ID Register stamps unregistered brand texts ‘Unverified’. Quarantine them—and agree on a family code word against AI voice clones.',
     links: [
       { label: 'ACMA Register', url: 'https://www.acma.gov.au/sms-sender-id-register' },
       { label: 'Scamwatch', url: 'https://www.scamwatch.gov.au/' }
@@ -55,8 +55,8 @@ const GUIDE_PLATES = [
   {
     id: 'burner-alias',
     num: 'Plate V',
-    title: 'The Art of the Burner Alias',
-    body: 'When product-review or loyalty vendors leak, guest checkout and separate email aliases keep purchase-history phishing far away from your primary inbox.',
+    title: 'The Burner Alias',
+    body: 'When loyalty or review platforms leak, guest checkout and spare email aliases keep shopping-history phishing away from your real inbox.',
     links: [
       { label: 'ACSC Phishing Guide', url: 'https://www.cyber.gov.au/' },
       { label: 'OAIC Privacy Rights', url: 'https://www.oaic.gov.au/' }
@@ -65,8 +65,8 @@ const GUIDE_PLATES = [
   {
     id: 'helpdesk-bell',
     num: 'Plate VI',
-    title: 'The Emergency Helpdesk Bell',
-    body: 'Free, official Australian support: IDCARE 1800 595 160 · ReportCyber 1300 CYBER1 · Services Australia Scams 1800 941 126 · Scamwatch · OAIC.',
+    title: 'The Helpdesk Bell',
+    body: 'Free, official help when it matters: IDCARE 1800 595 160 · ReportCyber 1300 CYBER1 · Services Australia Scams 1800 941 126.',
     links: [
       { label: 'IDCARE', url: 'https://www.idcare.org/' },
       { label: 'ReportCyber', url: 'https://www.cyber.gov.au/report-and-recover/report' },
@@ -83,11 +83,11 @@ const CATEGORY_LABELS = {
 };
 
 const POSSUM_FORTUNES = [
-  'Possum wisdom: never put your gate PIN inside a pizza delivery note.',
-  'Possum wisdom: if a text says “Linkt overdue $2.95”, the possum says nah.',
-  'Possum wisdom: update your phone tonight. Threat actors don’t take boxing day off.',
-  'Possum wisdom: a password manager beats a sticky note under the keyboard.',
-  'Possum wisdom: you’re allowed to ask a pub why it still stores a photo of your licence.'
+  'Possum counsel: your gate PIN does not belong in pizza notes.',
+  'Possum counsel: if Linkt texts about $2.95, decline politely.',
+  'Possum counsel: update your phone tonight—attackers skip Boxing Day.',
+  'Possum counsel: a password manager beats a sticky note every time.',
+  'Possum counsel: it is fine to ask why a pub still scans your licence.'
 ];
 
 const state = {
@@ -222,7 +222,7 @@ function switchTab(nextTab, pushHash = true) {
 function renderCalendar() {
   const grid = document.getElementById('calendar-grid');
   if (!grid || !state.calendar) return;
-  const todayNum = state.calendar.meta.openThroughDay || 20;
+  const todayNum = state.calendar.meta.openThroughDay || 21;
 
   grid.innerHTML = state.calendar.days.map((item) => {
     if (item.status === 'sealed') {
@@ -285,7 +285,7 @@ function openDossier(dayNum) {
   saveSet(STORAGE.opened, state.opened);
   renderCalendar();
 
-  const maxDay = state.calendar.meta.openThroughDay || 20;
+  const maxDay = state.calendar.meta.openThroughDay || 21;
   const catLabel = CATEGORY_LABELS[item.category] || item.category;
 
   dialog.innerHTML = `
@@ -297,7 +297,6 @@ function openDossier(dayNum) {
         <div class="dossier-art-frame">
           ${getDoorArt(item.iconId)}
           <div class="dossier-learn">Lesson: ${esc(item.learningPoint)}</div>
-          ${item.day === 1 ? '<button type="button" class="island-btn" id="island-egg-btn">Simulate ‘Island Australia’ (3s)</button>' : ''}
         </div>
         <div class="dossier-content">
           <span class="dossier-pill">${esc(catLabel)}${item.is2026Wave ? ' · 2026 Wave' : ''}</span>
@@ -345,16 +344,6 @@ function openDossier(dayNum) {
     try { await navigator.clipboard.writeText(url); showToast(`Copied link to Day ${String(dayNum).padStart(2, '0')}.`); }
     catch { showToast(url); }
   });
-
-  // Easter Egg #5: Island Australia (Census Night 2016)
-  const islandBtn = document.getElementById('island-egg-btn');
-  if (islandBtn) {
-    islandBtn.addEventListener('click', () => {
-      document.body.classList.add('is-island-australia');
-      showToast('Island Australia engaged. No personal data was harmed.');
-      setTimeout(() => document.body.classList.remove('is-island-australia'), 3000);
-    });
-  }
 }
 
 function closeDossier() {
@@ -444,7 +433,7 @@ function initEasterEggs() {
         magpie.classList.remove('is-swooping');
         void magpie.offsetWidth;
         magpie.classList.add('is-swooping');
-        showToast('Swooped! Even the magpie knows not to keep PASSWORDS.TXT.');
+        showToast('Swooped! Even the magpie refuses to keep PASSWORDS.TXT.');
       }
     });
   }
@@ -457,10 +446,10 @@ function initEasterEggs() {
       if (state.plaqueClicks >= 5) {
         state.plaqueClicks = 0;
         runSplitFlap('00', ['01', '01', '00']);
-        showToast('WAIT—brief illusion of 01! Sorry, checked the ASX again: still 00.');
+        showToast('A fleeting glimpse of 01—checked the ASX again, still 00.');
       } else {
         runSplitFlap('00');
-        showToast('Checked the news again. Still 00 days. Update your phone anyway.');
+        showToast('Checked again. Still 00 days—update your phone anyway.');
       }
     });
   }
@@ -474,7 +463,7 @@ function initEasterEggs() {
         state.litStars.add(star.dataset.star);
         if (state.litStars.size >= 5) {
           scLayer.classList.add('is-complete');
-          showToast('Southern Cross aligned! Your passkeys are officially blessed.');
+          showToast('Southern Cross aligned. Your passkeys are blessed.');
         }
       });
     });
@@ -497,10 +486,10 @@ function initEasterEggs() {
     setInterval(peek, 42000);
   }
 
-  // Easter Egg #7: DevTools Console Secret
+  // Easter Egg #6: DevTools Console Secret
   console.log(
-    '%c   __   __\n  ( o) (o )   The 2026 Australian Security Advent Calendar\n   \\  ^  /    Zero trackers · Zero cookies · 100% honest\n   /`---`\\    If you are inspecting source, consider yourself\n  /       \\   awarded one Honorary Magpie Hygiene Badge.',
-    'color:#1C2B24;background:#F6EFE0;padding:8px 12px;border:1px solid #B88732;font-family:monospace;font-size:12px;'
+    '%cThe 2026 Australian Security Advent Calendar\nZero trackers · Zero cookies · Verified public records.\nInspecting source earns one Honorary Magpie Hygiene Badge.',
+    'color:#2B1C12;background:#F6EFE0;padding:10px 14px;border:1.5px solid #8C6629;font-family:Georgia,serif;font-style:italic;font-size:12px;'
   );
 }
 
@@ -560,7 +549,7 @@ function wireEvents() {
 
   document.addEventListener('keydown', (e) => {
     if (!state.activeDay || !state.calendar) return;
-    const maxDay = state.calendar.meta.openThroughDay || 20;
+    const maxDay = state.calendar.meta.openThroughDay || 21;
     if (e.key === 'ArrowLeft' && state.activeDay > 1) openDossier(state.activeDay - 1);
     if (e.key === 'ArrowRight' && state.activeDay < maxDay) openDossier(state.activeDay + 1);
   });
