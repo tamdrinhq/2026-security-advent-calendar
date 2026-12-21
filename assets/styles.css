@@ -1450,7 +1450,7 @@ body::before {
   .title-banner { width: min(740px, calc(100% - 32px)); min-height: 126px; padding: 38px 20px 18px; }
   .tamdrin-footer { padding: 28px 20px clamp(118px, 32vw, 152px); }
   .tab-nav { gap: 10px; }
-  .tab-btn { width: 168px; height: 50px; padding: 0 22px 4px; }
+  .tab-btn { width: 196px; height: 52px; padding: 0 26px 4px; }
   .plaque-finial { display: none; }
   .southern-cross-layer { display: none; }
   .wrap { width: calc(100% - 34px); }

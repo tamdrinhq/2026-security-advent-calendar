@@ -16,7 +16,7 @@ const GUIDE_PLATES = [
     id: 'credit-freeze',
     num: 'Plate I',
     title: 'The Velvet Credit Freeze',
-    body: 'Freeze new loans in your name, even if a lender kept your 2009 licence. Request a free 21-day ban at both Equifax and Experian (illion is incorporated with Experian).',
+    body: 'You cannot stop a lender archiving your 2009 driver’s licence, so make it useless to borrow against. Request a free 21-day credit ban at both Equifax and Experian (illion is incorporated with Experian).',
     links: [
       { label: 'Equifax', url: 'https://www.equifax.com.au/' },
       { label: 'Experian (+ illion)', url: 'https://www.experian.com.au/' }
@@ -26,7 +26,7 @@ const GUIDE_PLATES = [
     id: 'golden-passkey',
     num: 'Plate II',
     title: 'The Golden Passkey',
-    body: 'Retire recycled passwords across email, banking, and super. Pair a password manager with passkeys or authenticator-app MFA.',
+    body: 'Your retirement deserves better than a password retired from a 2014 forum. Pair a password manager with passkeys or authenticator-app MFA across email, banking, and super.',
     links: [
       { label: 'ASD / ACSC MFA', url: 'https://www.cyber.gov.au/' },
       { label: 'Have I Been Pwned', url: 'https://haveibeenpwned.com/' }
@@ -36,7 +36,7 @@ const GUIDE_PLATES = [
     id: 'mygov-hearth',
     num: 'Plate III',
     title: 'Guarding the myGov Hearth',
-    body: 'Link tax, Medicare, and Centrelink behind myID or passkeys. Government agencies will never text you a direct sign-in link.',
+    body: 'Put tax, Medicare, and Centrelink behind myID or passkeys. Despite what your inbox insists, the ATO has never once texted you a friendly sign-in link.',
     links: [
       { label: 'myGov Security', url: 'https://my.gov.au/' },
       { label: 'Services Australia', url: 'https://www.servicesaustralia.gov.au/' }
@@ -46,7 +46,7 @@ const GUIDE_PLATES = [
     id: 'unverified-texts',
     num: 'Plate IV',
     title: 'Quarantining ‘Unverified’ Texts',
-    body: 'Since 1 July 2026, ACMA’s SMS Sender ID Register stamps unregistered brand texts ‘Unverified’. Quarantine them, and agree on a family code word against AI voice clones.',
+    body: 'Since 1 July 2026, ACMA’s SMS Sender ID Register labels unregistered brand texts ‘Unverified’. Leave them unread, and pick a quirky family code word that no AI voice clone can guess.',
     links: [
       { label: 'ACMA Register', url: 'https://www.acma.gov.au/sms-sender-id-register' },
       { label: 'Scamwatch', url: 'https://www.scamwatch.gov.au/' }
@@ -56,7 +56,7 @@ const GUIDE_PLATES = [
     id: 'burner-alias',
     num: 'Plate V',
     title: 'The Burner Alias',
-    body: 'When loyalty or review platforms leak, guest checkout and spare email aliases keep shopping-history phishing away from your real inbox.',
+    body: 'Buying a toaster should not earn you a lifetime of targeted refund scams. Use guest checkout and a spare shopping email alias so retail leaks never reach your real inbox.',
     links: [
       { label: 'ACSC Phishing Guide', url: 'https://www.cyber.gov.au/' },
       { label: 'OAIC Privacy Rights', url: 'https://www.oaic.gov.au/' }
@@ -66,7 +66,7 @@ const GUIDE_PLATES = [
     id: 'helpdesk-bell',
     num: 'Plate VI',
     title: 'The Helpdesk Bell',
-    body: 'Free, official help when it matters: call IDCARE on 1800 595 160, ReportCyber on 1300 CYBER1, or Services Australia Scams on 1800 941 126.',
+    body: 'Free, official human help when something actually goes sideways: call IDCARE on 1800 595 160, ReportCyber on 1300 CYBER1, or Services Australia Scams on 1800 941 126.',
     links: [
       { label: 'IDCARE', url: 'https://www.idcare.org/' },
       { label: 'ReportCyber', url: 'https://www.cyber.gov.au/report-and-recover/report' },
@@ -341,7 +341,7 @@ function openDossier(dayNum) {
   document.getElementById('next-day').addEventListener('click', () => { if (dayNum < maxDay) openDossier(dayNum + 1); });
   document.getElementById('copy-day').addEventListener('click', async () => {
     const url = `${window.location.origin}${window.location.pathname}#day-${dayNum}`;
-    try { await navigator.clipboard.writeText(url); showToast(`Copied link to Day ${String(dayNum).padStart(2, '0')}.`); }
+    try { await navigator.clipboard.writeText(url); showToast(`Copied Day ${String(dayNum).padStart(2, '0')}. Ideal conversation starter for Christmas lunch.`); }
     catch { showToast(url); }
   });
 }
@@ -371,7 +371,7 @@ function renderArchives() {
   });
 
   if (rows.length === 0) {
-    list.innerHTML = `<div class="archive-empty">No 2026 entries match “${esc(state.archiveQuery)}”.</div>`;
+    list.innerHTML = `<div class="archive-empty">No 2026 entries match “${esc(state.archiveQuery)}”. Give it until Tuesday.</div>`;
     return;
   }
 
