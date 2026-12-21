@@ -180,17 +180,23 @@ body::before {
 /* Easter Egg #4: Interactive Southern Cross constellation */
 .southern-cross-layer {
   position: absolute;
-  top: clamp(16px, 2.2vw, 30px);
-  right: clamp(295px, 31.5vw, 460px);
-  width: 112px;
-  height: 88px;
-  z-index: 4;
+  top: clamp(10px, 1.4vw, 20px);
+  right: clamp(290px, 30.5vw, 450px);
+  width: 120px;
+  height: 92px;
+  z-index: 8;
   pointer-events: none;
 }
 
 .star-btn {
   pointer-events: auto;
   cursor: pointer;
+  outline: none;
+}
+.star-hit {
+  fill: transparent;
+}
+.star-shape {
   fill: #d7aa48;
   stroke: #6b4b16;
   stroke-width: 0.7;
@@ -198,8 +204,17 @@ body::before {
   transform-box: fill-box;
   transform-origin: center;
 }
-.star-btn:hover { transform: scale(1.28) rotate(8deg); fill: #f2cf78; }
-.star-btn.is-lit { fill: var(--crimson); stroke: #f2cf78; stroke-width: 0.9; transform: scale(1.22); }
+.star-btn:hover .star-shape,
+.star-btn:focus-visible .star-shape {
+  transform: scale(1.28) rotate(8deg);
+  fill: #f2cf78;
+}
+.star-btn.is-lit .star-shape {
+  fill: var(--crimson);
+  stroke: #f2cf78;
+  stroke-width: 0.9;
+  transform: scale(1.22);
+}
 
 .constellation-line {
   stroke: #9c742c;
@@ -1829,7 +1844,15 @@ body::before {
   .folio-rail-top { left: clamp(205px, 28vw, 275px); right: clamp(205px, 28vw, 275px); }
   .folio-rail-bottom { left: clamp(190px, 26vw, 255px); right: clamp(190px, 26vw, 255px); }
   .folio-rail-left, .folio-rail-right { top: clamp(215px, 28.5vw, 280px); bottom: clamp(200px, 26.5vw, 260px); }
-  .southern-cross-layer { display: none; }
+  .southern-cross-layer {
+    display: block;
+    top: 14px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    width: 92px;
+    height: 70px;
+  }
   .masthead { padding-top: clamp(82px, 11vw, 108px); }
   .tamdrin-footer { padding: 24px 20px clamp(72px, 10vw, 94px); }
 }
@@ -1877,7 +1900,15 @@ body::before {
   .tab-btn[aria-selected="true"]::after { display: none; }
   .tamdrin-footer { padding: 28px 20px clamp(118px, 32vw, 152px); }
   .plaque-finial { display: none; }
-  .southern-cross-layer { display: none; }
+  .southern-cross-layer {
+    display: block;
+    top: 26px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    width: 84px;
+    height: 64px;
+  }
   .wrap { width: calc(100% - 34px); }
   .breach-plaque { flex-direction: column; gap: 8px; text-align: center; }
   .plaque-label { text-align: center; }

@@ -650,13 +650,23 @@ function initEasterEggs() {
   // Easter Egg #4: Southern Cross Constellation Connect
   const scLayer = document.getElementById('southern-cross-layer');
   if (scLayer) {
+    const lightStar = (star) => {
+      if (star.classList.contains('is-lit')) return;
+      star.classList.add('is-lit');
+      state.litStars.add(star.dataset.star);
+      if (state.litStars.size === 1) {
+        showToast('1 of 5 Southern Cross stars lit. Click all five to align the constellation.', 2400);
+      } else if (state.litStars.size >= 5) {
+        scLayer.classList.add('is-complete');
+        showToast('Southern Cross aligned. Your passkeys are blessed.');
+      }
+    };
     scLayer.querySelectorAll('.star-btn').forEach((star) => {
-      star.addEventListener('click', () => {
-        star.classList.add('is-lit');
-        state.litStars.add(star.dataset.star);
-        if (state.litStars.size >= 5) {
-          scLayer.classList.add('is-complete');
-          showToast('Southern Cross aligned. Your passkeys are blessed.');
+      star.addEventListener('click', () => lightStar(star));
+      star.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          lightStar(star);
         }
       });
     });
