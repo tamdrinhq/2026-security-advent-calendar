@@ -58,6 +58,13 @@ else if (/placeholder=/i.test(searchMatch[0])) fail('#archive-search must NOT ha
 if (/Mark Ritual Done/i.test(appJs) || /Mark Ritual Done/i.test(indexHtml)) fail('Found forbidden "Mark Ritual Done" button text');
 if (/island-egg-btn|Simulate ‘Island Australia’/i.test(appJs) || /island-egg-btn/i.test(indexHtml)) fail('Retired Day 1 simulate button must stay removed');
 
+// 3b. Enforce zero em dashes across all user-facing text files
+for (const tf of ['index.html', '404.html', 'assets/app.js', 'data/incidents.json', 'data/media-2026.json']) {
+  const txt = readText(tf);
+  const emCount = (txt.match(/—/g) || []).length;
+  if (emCount > 0) fail(`${tf} contains ${emCount} em dash(es) (—)`);
+}
+
 // 4. Validate data/incidents.json (ALL 31 days of December 2026: 1-20 openable, 21-31 sealed)
 const artSrc = readText('assets/fairy-art.js');
 const cal = JSON.parse(readText('data/incidents.json'));

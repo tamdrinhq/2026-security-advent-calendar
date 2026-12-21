@@ -16,7 +16,7 @@ const GUIDE_PLATES = [
     id: 'credit-freeze',
     num: 'Plate I',
     title: 'The Velvet Credit Freeze',
-    body: 'Freeze new loans in your name—even if a lender kept your 2009 licence. Free 21-day ban at both Equifax and Experian (illion is incorporated with Experian).',
+    body: 'Freeze new loans in your name, even if a lender kept your 2009 licence. Request a free 21-day ban at both Equifax and Experian (illion is incorporated with Experian).',
     links: [
       { label: 'Equifax', url: 'https://www.equifax.com.au/' },
       { label: 'Experian (+ illion)', url: 'https://www.experian.com.au/' }
@@ -46,7 +46,7 @@ const GUIDE_PLATES = [
     id: 'unverified-texts',
     num: 'Plate IV',
     title: 'Quarantining ‘Unverified’ Texts',
-    body: 'Since 1 July 2026, ACMA’s SMS Sender ID Register stamps unregistered brand texts ‘Unverified’. Quarantine them—and agree on a family code word against AI voice clones.',
+    body: 'Since 1 July 2026, ACMA’s SMS Sender ID Register stamps unregistered brand texts ‘Unverified’. Quarantine them, and agree on a family code word against AI voice clones.',
     links: [
       { label: 'ACMA Register', url: 'https://www.acma.gov.au/sms-sender-id-register' },
       { label: 'Scamwatch', url: 'https://www.scamwatch.gov.au/' }
@@ -66,7 +66,7 @@ const GUIDE_PLATES = [
     id: 'helpdesk-bell',
     num: 'Plate VI',
     title: 'The Helpdesk Bell',
-    body: 'Free, official help when it matters: IDCARE 1800 595 160 · ReportCyber 1300 CYBER1 · Services Australia Scams 1800 941 126.',
+    body: 'Free, official help when it matters: call IDCARE on 1800 595 160, ReportCyber on 1300 CYBER1, or Services Australia Scams on 1800 941 126.',
     links: [
       { label: 'IDCARE', url: 'https://www.idcare.org/' },
       { label: 'ReportCyber', url: 'https://www.cyber.gov.au/report-and-recover/report' },
@@ -77,7 +77,7 @@ const GUIDE_PLATES = [
 
 const CATEGORY_LABELS = {
   breach: 'Data Breach',
-  outage: 'Outage · No Leak',
+  outage: 'Outage (No Leak)',
   privacy: 'Privacy & Law',
   scam: 'Scams & AI'
 };
@@ -85,7 +85,7 @@ const CATEGORY_LABELS = {
 const POSSUM_FORTUNES = [
   'Possum counsel: your gate PIN does not belong in pizza notes.',
   'Possum counsel: if Linkt texts about $2.95, decline politely.',
-  'Possum counsel: update your phone tonight—attackers skip Boxing Day.',
+  'Possum counsel: update your phone tonight. Attackers skip Boxing Day.',
   'Possum counsel: a password manager beats a sticky note every time.',
   'Possum counsel: it is fine to ask why a pub still scans your licence.'
 ];
@@ -228,10 +228,10 @@ function renderCalendar() {
     if (item.status === 'sealed') {
       return `
         <div class="door-slot is-sealed" data-slot="${item.day}">
-          <button type="button" class="door-btn" data-sealed="${item.day}" aria-label="Day ${item.day} December 2026 — sealed until ${esc(item.dateLabel)}">
+          <button type="button" class="door-btn" data-sealed="${item.day}" aria-label="Day ${item.day} December 2026, sealed until ${esc(item.dateLabel)}">
             <span class="seal-ribbon" aria-hidden="true"></span>
             <span class="wax-seal">${item.day}</span>
-            <span class="seal-date">Sealed · ${item.day} Dec</span>
+            <span class="seal-date">Sealed until ${item.day} Dec</span>
           </button>
         </div>
       `;
@@ -290,7 +290,7 @@ function openDossier(dayNum) {
 
   dialog.innerHTML = `
     <div class="dossier-inner">
-      <div class="dossier-ribbon">Day ${String(item.day).padStart(2, '0')} · ${esc(item.dateLabel)}</div>
+      <div class="dossier-ribbon">Day ${String(item.day).padStart(2, '0')}, ${esc(item.dateLabel)}</div>
       <button type="button" class="dossier-close" id="dossier-close" aria-label="Close dossier">×</button>
 
       <div class="dossier-grid">
@@ -299,13 +299,13 @@ function openDossier(dayNum) {
           <div class="dossier-learn">Lesson: ${esc(item.learningPoint)}</div>
         </div>
         <div class="dossier-content">
-          <span class="dossier-pill">${esc(catLabel)}${item.is2026Wave ? ' · 2026 Wave' : ''}</span>
+          <span class="dossier-pill">${esc(catLabel)}${item.is2026Wave ? ', 2026 Wave' : ''}</span>
           <h2 id="dossier-title">${esc(item.title)}</h2>
           <p class="dossier-wit">${esc(item.witHeadline)}</p>
           <p class="dossier-story">${esc(item.story)}</p>
 
           <div class="receipts-box">
-            <div class="receipts-heading">The Receipts · Verified ${esc(state.calendar.meta.lastAudited)}</div>
+            <div class="receipts-heading">The Receipts (Verified ${esc(state.calendar.meta.lastAudited)})</div>
             <div class="receipts-grid">
               <div class="receipt-item"><span>Scale</span><strong>${esc(item.scale)}</strong></div>
               <div class="receipt-item"><span>Date</span><strong>${esc(item.incidentDate)}</strong></div>
@@ -315,7 +315,7 @@ function openDossier(dayNum) {
           </div>
 
           <div class="countermeasure-box">
-            <span>60-Second Countermeasure · ${esc(item.countermeasureTitle)}</span>
+            <span>60-Second Countermeasure: ${esc(item.countermeasureTitle)}</span>
             <p>${esc(item.countermeasureBody)}</p>
           </div>
 
@@ -446,10 +446,10 @@ function initEasterEggs() {
       if (state.plaqueClicks >= 5) {
         state.plaqueClicks = 0;
         runSplitFlap('00', ['01', '01', '00']);
-        showToast('A fleeting glimpse of 01—checked the ASX again, still 00.');
+        showToast('A fleeting glimpse of 01. Checked the ASX again: still 00.');
       } else {
         runSplitFlap('00');
-        showToast('Checked again. Still 00 days—update your phone anyway.');
+        showToast('Checked again. Still 00 days. Update your phone anyway.');
       }
     });
   }
@@ -488,7 +488,7 @@ function initEasterEggs() {
 
   // Easter Egg #6: DevTools Console Secret
   console.log(
-    '%cThe 2026 Australian Security Advent Calendar\nZero trackers · Zero cookies · Verified public records.\nInspecting source earns one Honorary Magpie Hygiene Badge.',
+    '%cThe 2026 Australian Security Advent Calendar\nZero trackers, zero cookies, verified public records.\nInspecting source earns one Honorary Magpie Hygiene Badge.',
     'color:#2B1C12;background:#F6EFE0;padding:10px 14px;border:1.5px solid #8C6629;font-family:Georgia,serif;font-style:italic;font-size:12px;'
   );
 }
@@ -535,7 +535,7 @@ function wireEvents() {
       state.archiveQuery = e.target.value;
       const lower = state.archiveQuery.trim().toLowerCase();
       if (lower === 'password123' || lower === 'qwerty' || lower === 'admin') {
-        showToast('Ha ha ha—the kookaburra heard that password and wept.');
+        showToast('Ha ha ha. The kookaburra heard that password and wept.');
       }
       renderArchives();
     });
