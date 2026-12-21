@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="Architecture diagram of the 2026 Australian Security Advent Calendar">
   <rect x="0" y="0" width="920" height="340" rx="10" fill="#131917" stroke="#36463e" stroke-width="1.5"/>
   <text x="44" y="48" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#f6efe0">The 2026 Australian Security Advent Calendar</text>
-  <text x="44" y="72" font-family="system-ui, sans-serif" font-size="13" fill="#b4aa96">Static-first Book of Hours satire, zero trackers, audited citations, GitHub Pages</text>
+  <text x="44" y="72" font-family="system-ui, sans-serif" font-size="13" fill="#b4aa96">Static-first Book of Hours satire, cookieless analytics, audited citations, GitHub Pages</text>
 
   <rect x="44" y="108" width="188" height="148" rx="6" fill="#1d2622" stroke="#9b7838" stroke-width="1.8"/>
   <rect x="44" y="108" width="188" height="8" rx="2" fill="#c9464b"/>
@@ -29,7 +29,7 @@
   <text x="524" y="170" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#f6efe0">6 Defence Plates</text>
   <text x="524" y="196" font-family="system-ui, sans-serif" font-size="12" fill="#d8cfbd">Equifax &amp; Experian bans</text>
   <text x="524" y="216" font-family="system-ui, sans-serif" font-size="12" fill="#d8cfbd">Passkeys &amp; ACMA Register</text>
-  <text x="524" y="236" font-family="system-ui, sans-serif" font-size="12" fill="#a89e8b">localStorage only (0 sent)</text>
+  <text x="524" y="236" font-family="system-ui, sans-serif" font-size="12" fill="#a89e8b">No cookies or ad trackers</text>
 
   <path d="M696 182h34m-8-7l8 7-8 7" fill="none" stroke="#c99f50" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 

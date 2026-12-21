@@ -30,7 +30,7 @@
   5. Peeking *Book of Hours* ringtail possum sprite (`assets/medieval/eggs/possum-peek.png`) offering rotating Australian advice
   6. DevTools Console ASCII secret & hygiene badge
   - All Easter egg toasts render as warm illuminated parchment banners matching the manuscript theme.
-- **Privacy & Official Footer:** Zero trackers, cookies, or external submissions; exact official `tamdrin.com.au` inline SVG logo (light-theme `#161B22` wordmark + `#1F9E68` mint cursor).
+- **Privacy & Official Footer:** No cookies or ad trackers (uses cookieless Cloudflare Web Analytics; opened doors stay in localStorage); exact official `tamdrin.com.au` inline SVG logo (light-theme `#161B22` wordmark + `#1F9E68` mint cursor).
 
 ## Enabling Public GitHub Pages
 

@@ -488,7 +488,7 @@ function initEasterEggs() {
 
   // Easter Egg #6: DevTools Console Secret
   console.log(
-    '%cThe 2026 Australian Security Advent Calendar\nZero trackers, zero cookies, verified public records.\nInspecting source earns one Honorary Magpie Hygiene Badge.',
+    '%cThe 2026 Australian Security Advent Calendar\nNo cookies or ad trackers (cookieless Cloudflare Web Analytics). Verified public records.\nInspecting source earns one Honorary Magpie Hygiene Badge.',
     'color:#2B1C12;background:#F6EFE0;padding:10px 14px;border:1.5px solid #8C6629;font-family:Georgia,serif;font-style:italic;font-size:12px;'
   );
 }
