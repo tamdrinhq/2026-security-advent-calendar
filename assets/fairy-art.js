@@ -1,6 +1,6 @@
 // Unified 1480s Flemish Book of Hours Australian illuminated manuscript artwork.
-// Corners, all 20 openable doors, and all 6 Protect Yourself plates use bespoke
-// hand-inked pen-and-watercolor miniatures under assets/medieval/.
+// Corners, all December 2026 doors & postcards, The 2026 Wave cards, and all
+// 6 Protect Yourself plates use bespoke pen-and-watercolor miniatures under assets/medieval/.
 // Licensed under CC BY 4.0 (see LICENSE-CONTENT).
 
 export function renderStorybookCorners() {
@@ -33,7 +33,8 @@ const DOOR_ART_MAP = {
   'platypus-judge': 'assets/medieval/doors/day-18.jpg',
   'emu-cctv': 'assets/medieval/doors/day-19.jpg',
   'wreath-today': 'assets/medieval/doors/day-20.jpg',
-  'lyrebird-ministry': 'assets/medieval/doors/day-21.jpg'
+  'lyrebird-ministry': 'assets/medieval/doors/day-21.jpg',
+  'wombat-padlock': 'assets/medieval/doors/postcard-wombat.jpg'
 };
 
 const GUIDE_ART_MAP = {

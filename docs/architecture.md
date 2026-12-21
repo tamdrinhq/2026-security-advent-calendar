@@ -11,16 +11,16 @@
 
 ## Unified Design & Native Motion
 
-- **Single cohesive world across all 3 tabs:** Aged vellum (`#F6EFE0`), soft parchment (`#FBF6EA`), eucalyptus-ebony ink (`#1C2B24`), Waratah crimson (`#9E2126`), royal lapis (`#28477A`), and antique gold leaf (`#B88732`), paired with `Uncial Antiqua` (open illuminated crimson-and-gold drop-cap `T`), `Cormorant Garamond` Italic (Renaissance chancery fairy-tale title & ribbon tabs), `Cinzel` (tabular `0 0` counter & day medallions), `EB Garamond`, and `Plus Jakarta Sans`.
-- **Chancery Cursive Arch title:** Architectural inline-SVG royal-lapis & gold arched illuminated cartouche with gilded spandrel stars framing an open crimson-and-gold Uncial `T` (Easter Egg #1 trigger) flowing cleanly into `Cormorant Garamond` Italic calligraphy.
-- **Continuous SVG parchment scroll-ribbon tabs & stitched filter tags:** Single-path unfurled swallowtail parchment scroll ribbons topped by an embossed **crimson star wax seal** on the active tab, paired with stitched medieval parchment tags in `Media Archives` and matching warm-parchment dossier/guide controls.
+- **Single cohesive world across all 4 tabs:** Aged vellum (`#F6EFE0`), soft parchment (`#FBF6EA`), eucalyptus-ebony ink (`#1C2B24`), Waratah crimson (`#9E2126`), royal lapis (`#28477A`), and antique gold leaf (`#B88732`), paired with `Uncial Antiqua` (gilded historiated `[T]` initial square), `Cormorant Garamond` Italic (Renaissance chancery fairy-tale title & Gothic tabs), `Cinzel` (tabular `0 1` counter & day medallions), `EB Garamond`, and `Plus Jakarta Sans`.
+- **Concept 1 Illuminated Rubric header & 4 Gothic pointed-arch folio tabs:** Open ivory double-framed cartouche with crimson corner diamond buds, rubricated eyebrow (`ANNO MMXXVI | AN AUSTRALIAN CHRONICLE`), gilded `[T]` initial square (Easter Egg #1 trigger), and 4 pointed-arch folio ledger tabs (`I. Advent Calendar`, `II. The 2026 Wave`, `III. Media Archives`, `IV. Protect Yourself`) with zero phantom SVG spacing.
+- **Strictly 2026 exact-date doors & printable postcards:** 15 exact-date December 2026 incident doors, 6 breach-free **Style A** printable 6×4 dual-panel holiday postcards (`@media print` landscape layout with Padlock Wombat stamp and editable `To:` / `From:` lines), and 10 honestly wax-sealed future doors (`22–31 Dec`). Non-December 2026 milestones live in **The 2026 Wave** (`data/wave-2026.json`).
 - **Subtle animated craft (`prefers-reduced-motion` safe):**
   - Folio-anchored fading double gold edge rails (never cutting through corner animals)
   - Bespoke 1480s *Book of Hours* Australian native flora & fauna marginalia PNGs (`assets/medieval/corner-*.png`, anchored to the folio frame so they never collide with doors while scrolling): Kookaburra, Waratah, Sturt’s Desert Pea, Golden Wattle, scroll-bearing Magpie, Golden Banksia, Ringtail Possum, Echidna, Flannel Flowers, and crowned Platypus
-  - **27 bespoke medieval miniatures:** Hand-inked pen-and-watercolor scenes for all 21 openable Advent doors (`assets/medieval/doors/day-01.jpg`–`day-21.jpg`; Days `22–31` remain honestly wax-sealed) and all 6 `Protect Yourself` plates (`assets/medieval/guide/plate-1.jpg`–`plate-6.jpg`)
+  - **28 bespoke medieval miniatures:** Hand-inked pen-and-watercolor scenes including `assets/medieval/doors/day-01.jpg`–`day-21.jpg`, the Padlock Wombat postcard (`assets/medieval/doors/postcard-wombat.jpg`), and all 6 `Protect Yourself` plates (`assets/medieval/guide/plate-1.jpg`–`plate-6.jpg`)
   - Lightweight `<canvas>` drifting warm gold vellum motes
   - 3D brass-hinged arched doors (`rotateY(-108deg)`) & elastic crimson wax-seal rattle on Days `22–31`
-  - Animated vellum-and-brass split-flap `00` breach counter
+  - Animated vellum-and-brass split-flap `01` breach counter
   - Native **View Transitions API** & **CSS Scroll-Driven Animations**
 - **6 Unified Medieval Easter Eggs:**
   1. Swooping *Book of Hours* magpie sprite (`assets/medieval/eggs/magpie-swoop.png`, click the crimson Uncial `T` 3×)

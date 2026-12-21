@@ -7,7 +7,7 @@ import {
 } from './fairy-art.js';
 
 const STORAGE = {
-  opened: 'au-advent-2026-opened-v4'
+  opened: 'au-advent-2026-opened-v5'
 };
 
 // Purely visual & informational guide (no checkboxes or progress buttons)
@@ -16,7 +16,7 @@ const GUIDE_PLATES = [
     id: 'credit-freeze',
     num: 'Plate I',
     title: 'The Velvet Credit Freeze',
-    body: 'You cannot stop a lender archiving your 2009 driver’s licence, so make it useless to borrow against. Request a free 21-day credit ban at both Equifax and Experian (illion is incorporated with Experian).',
+    body: 'You cannot stop a lender archiving your old driver’s licence, so make it useless to borrow against. Request a free 21-day credit ban at both Equifax and Experian (illion is incorporated with Experian).',
     links: [
       { label: 'Equifax', url: 'https://www.equifax.com.au/' },
       { label: 'Experian (+ illion)', url: 'https://www.experian.com.au/' }
@@ -93,11 +93,14 @@ const POSSUM_FORTUNES = [
 const state = {
   tab: 'calendar',
   calendar: null,
+  wave: null,
   media: null,
   opened: loadSet(STORAGE.opened),
+  waveFilter: 'all',
   archiveFilter: 'all',
   archiveQuery: '',
   activeDay: null,
+  activeWaveId: null,
   lastFocused: null,
   plaqueClicks: 0,
   dropcapHits: 0,
@@ -181,8 +184,8 @@ function initMotes() {
   requestAnimationFrame(draw);
 }
 
-/* ---------- Split-Flap Counter ---------- */
-function runSplitFlap(target = '00', seq = ['31', '14', '07', '03', '01']) {
+/* ---------- Split-Flap Counter (Honest 01 on 21 Dec 2026) ---------- */
+function runSplitFlap(target = '01', seq = ['07', '04', '02', '00']) {
   const digits = document.querySelectorAll('.flap-digit');
   if (digits.length < 2) return;
   [...seq, target].forEach((val, idx) => {
@@ -200,7 +203,7 @@ function runSplitFlap(target = '00', seq = ['31', '14', '07', '03', '01']) {
 
 /* ---------- View Transitions Tab Switch ---------- */
 function switchTab(nextTab, pushHash = true) {
-  if (!['calendar', 'archives', 'protect'].includes(nextTab)) return;
+  if (!['calendar', 'wave', 'archives', 'protect'].includes(nextTab)) return;
   const apply = () => {
     state.tab = nextTab;
     document.querySelectorAll('.tab-btn').forEach((btn) => {
@@ -218,7 +221,7 @@ function switchTab(nextTab, pushHash = true) {
   }
 }
 
-/* ---------- Render Tab 1: 31-Day Advent Calendar ---------- */
+/* ---------- Render Tab 1: Strictly December 2026 Calendar ---------- */
 function renderCalendar() {
   const grid = document.getElementById('calendar-grid');
   if (!grid || !state.calendar) return;
@@ -239,16 +242,22 @@ function renderCalendar() {
 
     const isToday = item.day === todayNum;
     const isOpened = state.opened.has(item.day);
+    const isPostcard = item.status === 'postcard';
+    const badge = isPostcard
+      ? (isToday ? 'Today Postcard' : 'Postcard')
+      : (isToday ? 'Today' : isOpened ? 'Read' : '');
+    const slotClass = ['door-slot', isToday ? 'is-today' : '', isPostcard ? 'is-postcard' : ''].filter(Boolean).join(' ');
+    const actionLabel = isPostcard ? `Open Day ${item.day} holiday postcard` : `Open Day ${item.day}: ${item.title}`;
 
     return `
-      <div class="door-slot ${isToday ? 'is-today' : ''}" data-slot="${item.day}">
+      <div class="${slotClass}" data-slot="${item.day}">
         <div class="door-cavity" aria-hidden="true">
           <small>${esc(item.dateLabel)}</small>
           <strong>${esc(item.title)}</strong>
         </div>
-        <button type="button" class="door-btn" data-open="${item.day}" aria-label="Open Day ${item.day}: ${esc(item.title)}">
+        <button type="button" class="door-btn" data-open="${item.day}" aria-label="${esc(actionLabel)}">
           <span class="door-medallion">${item.day}</span>
-          ${isToday ? '<span class="door-state-dot">Today</span>' : isOpened ? '<span class="door-state-dot">Read</span>' : ''}
+          ${badge ? `<span class="door-state-dot">${esc(badge)}</span>` : ''}
           <div class="door-art-box">${getDoorArt(item.iconId)}</div>
           <div class="door-caption">${esc(item.tagline)}</div>
         </button>
@@ -271,9 +280,10 @@ function triggerDoorOpen(dayNum) {
   }
 }
 
+/* ---------- Render Incident Dossier or Style A Printable Postcard ---------- */
 function openDossier(dayNum) {
   if (!state.calendar) return;
-  const item = state.calendar.days.find((d) => d.day === dayNum && d.status === 'openable');
+  const item = state.calendar.days.find((d) => d.day === dayNum && (d.status === 'openable' || d.status === 'postcard'));
   if (!item) return;
 
   const dialog = document.getElementById('dossier-dialog');
@@ -281,16 +291,178 @@ function openDossier(dayNum) {
 
   if (!dialog.open) state.lastFocused = document.activeElement;
   state.activeDay = dayNum;
+  state.activeWaveId = null;
   state.opened.add(dayNum);
   saveSet(STORAGE.opened, state.opened);
   renderCalendar();
 
   const maxDay = state.calendar.meta.openThroughDay || 21;
-  const catLabel = CATEGORY_LABELS[item.category] || item.category;
 
+  if (item.status === 'postcard') {
+    dialog.classList.add('is-postcard-dialog');
+    dialog.innerHTML = `
+      <div class="dossier-inner">
+        <div class="dossier-ribbon">Breach-Free Postcard, ${esc(item.dateLabel)}</div>
+        <button type="button" class="dossier-close" id="dossier-close" aria-label="Close postcard">×</button>
+
+        <article class="postcard-sheet" id="printable-postcard">
+          <img class="pc-flora pc-flora-tl" src="assets/medieval/corner-tl.png" alt="" aria-hidden="true" />
+          <img class="pc-flora pc-flora-br" src="assets/medieval/corner-br.png" alt="" aria-hidden="true" />
+          <div class="pc-left">
+            <div class="pc-arch-frame">${getDoorArt(item.iconId)}</div>
+            <div class="pc-date">${esc(item.dateLabel)}</div>
+            <div class="pc-foot">${esc(item.footnote || 'A rare, breach-free Australian day.')}</div>
+          </div>
+          <div class="pc-right">
+            <div class="pc-postal-head">
+              <div class="pc-postmark">${esc(item.postmark || '0 LEAKS\nDEC 2026')}</div>
+              <div class="pc-stamp">
+                <img src="assets/apple-touch-icon.png" alt="Medieval padlock wombat postage stamp" width="60" height="60" />
+              </div>
+            </div>
+            <h2 class="pc-greeting" id="dossier-title">${esc(item.greeting || 'Merry Christmas & Happy New Year')}</h2>
+            <p class="pc-message">${esc(item.body)}</p>
+            <div class="pc-lines">
+              <label class="pc-line-row"><span>To</span><input type="text" aria-label="Postcard recipient" /></label>
+              <label class="pc-line-row"><span>From</span><input type="text" aria-label="Postcard sender" /></label>
+            </div>
+            <div class="pc-brand">The 2026 Australian Security Advent Calendar, Tamdrin</div>
+          </div>
+        </article>
+
+        <div class="dossier-footer">
+          <button type="button" class="dossier-nav-btn" id="prev-day" ${dayNum <= 1 ? 'disabled' : ''}>← Day ${String(dayNum - 1).padStart(2, '0')}</button>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
+            <button type="button" class="pc-print-btn" id="print-postcard">Print 6×4 Postcard</button>
+            <button type="button" class="dossier-nav-btn" id="copy-day">Copy link</button>
+          </div>
+          <button type="button" class="dossier-nav-btn" id="next-day" ${dayNum >= maxDay ? 'disabled' : ''}>Day ${String(dayNum + 1).padStart(2, '0')} →</button>
+        </div>
+      </div>
+    `;
+    document.getElementById('print-postcard').addEventListener('click', () => window.print());
+  } else {
+    dialog.classList.remove('is-postcard-dialog');
+    const catLabel = CATEGORY_LABELS[item.category] || item.category;
+    dialog.innerHTML = `
+      <div class="dossier-inner">
+        <div class="dossier-ribbon">Day ${String(item.day).padStart(2, '0')}, ${esc(item.dateLabel)}</div>
+        <button type="button" class="dossier-close" id="dossier-close" aria-label="Close dossier">×</button>
+
+        <div class="dossier-grid">
+          <div class="dossier-art-frame">
+            ${getDoorArt(item.iconId)}
+            <div class="dossier-learn">Lesson: ${esc(item.learningPoint)}</div>
+          </div>
+          <div class="dossier-content">
+            <span class="dossier-pill">${esc(catLabel)}</span>
+            <h2 id="dossier-title">${esc(item.title)}</h2>
+            <p class="dossier-wit">${esc(item.witHeadline)}</p>
+            <p class="dossier-story">${esc(item.story)}</p>
+
+            <div class="receipts-box">
+              <div class="receipts-heading">The Receipts (Verified ${esc(state.calendar.meta.lastAudited)})</div>
+              <div class="receipts-grid">
+                <div class="receipt-item"><span>Scale</span><strong>${esc(item.scale)}</strong></div>
+                <div class="receipt-item"><span>Date</span><strong>${esc(item.incidentDate)}</strong></div>
+                <div class="receipt-item"><span>Vector</span><strong>${esc(item.rootCause)}</strong></div>
+                <div class="receipt-item"><span>Status</span><strong>${esc(item.regulatorStatus)}</strong></div>
+              </div>
+            </div>
+
+            <div class="countermeasure-box">
+              <span>60-Second Countermeasure: ${esc(item.countermeasureTitle)}</span>
+              <p>${esc(item.countermeasureBody)}</p>
+            </div>
+
+            <div class="dossier-sources">
+              ${item.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.publisher)} ↗</a>`).join('')}
+            </div>
+          </div>
+        </div>
+
+        <div class="dossier-footer">
+          <button type="button" class="dossier-nav-btn" id="prev-day" ${dayNum <= 1 ? 'disabled' : ''}>← Day ${String(dayNum - 1).padStart(2, '0')}</button>
+          <button type="button" class="dossier-nav-btn" id="copy-day">Copy link</button>
+          <button type="button" class="dossier-nav-btn" id="next-day" ${dayNum >= maxDay ? 'disabled' : ''}>Day ${String(dayNum + 1).padStart(2, '0')} →</button>
+        </div>
+      </div>
+    `;
+  }
+
+  if (!dialog.open) dialog.showModal();
+  history.replaceState(null, '', `#day-${dayNum}`);
+
+  document.getElementById('dossier-close').addEventListener('click', closeDossier);
+  document.getElementById('prev-day').addEventListener('click', () => { if (dayNum > 1) openDossier(dayNum - 1); });
+  document.getElementById('next-day').addEventListener('click', () => { if (dayNum < maxDay) openDossier(dayNum + 1); });
+  document.getElementById('copy-day').addEventListener('click', async () => {
+    const url = `${window.location.origin}${window.location.pathname}#day-${dayNum}`;
+    try { await navigator.clipboard.writeText(url); showToast(`Copied Day ${String(dayNum).padStart(2, '0')}. Ideal conversation starter for Christmas lunch.`); }
+    catch { showToast(url); }
+  });
+}
+
+/* ---------- Render Tab 2: The 2026 Wave ---------- */
+function renderWave() {
+  const grid = document.getElementById('wave-grid');
+  if (!grid || !state.wave) return;
+
+  const items = state.wave.entries.filter((entry) => state.waveFilter === 'all' || entry.period === state.waveFilter);
+  if (items.length === 0) {
+    grid.innerHTML = `<div class="archive-empty" style="grid-column:1/-1">No 2026 wave items in this filter.</div>`;
+    return;
+  }
+
+  grid.innerHTML = items.map((e) => {
+    const catLabel = CATEGORY_LABELS[e.category] || e.category;
+    return `
+      <article class="wave-card">
+        <div class="wave-card-top">
+          <div class="wave-thumb">${getDoorArt(e.iconId)}</div>
+          <div class="wave-meta">
+            <span class="t-badge t-badge-${esc(e.category)}">${esc(catLabel)}</span>
+            <span class="wave-date">${esc(e.dateLabel)}</span>
+          </div>
+        </div>
+        <h3>${esc(e.title)}</h3>
+        <p class="wave-wit">${esc(e.witHeadline)}</p>
+        <div class="wave-card-actions">
+          <button type="button" class="open-door-chip" style="margin-left:0;" data-open-wave="${esc(e.id)}">Open Dossier →</button>
+          ${e.jumpToDay ? `<button type="button" class="media-chip" data-jump-day="${e.jumpToDay}">Day ${String(e.jumpToDay).padStart(2, '0')} ↗</button>` : ''}
+        </div>
+      </article>
+    `;
+  }).join('');
+
+  grid.querySelectorAll('[data-open-wave]').forEach((btn) => {
+    btn.addEventListener('click', () => openWaveDossier(btn.dataset.openWave));
+  });
+  grid.querySelectorAll('[data-jump-day]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      switchTab('calendar', false);
+      openDossier(Number(btn.dataset.jumpDay));
+    });
+  });
+}
+
+function openWaveDossier(waveId) {
+  if (!state.wave) return;
+  const item = state.wave.entries.find((e) => e.id === waveId);
+  if (!item) return;
+
+  const dialog = document.getElementById('dossier-dialog');
+  if (!dialog) return;
+
+  if (!dialog.open) state.lastFocused = document.activeElement;
+  state.activeDay = null;
+  state.activeWaveId = waveId;
+  dialog.classList.remove('is-postcard-dialog');
+
+  const catLabel = CATEGORY_LABELS[item.category] || item.category;
   dialog.innerHTML = `
     <div class="dossier-inner">
-      <div class="dossier-ribbon">Day ${String(item.day).padStart(2, '0')}, ${esc(item.dateLabel)}</div>
+      <div class="dossier-ribbon">The 2026 Wave, ${esc(item.dateLabel)}</div>
       <button type="button" class="dossier-close" id="dossier-close" aria-label="Close dossier">×</button>
 
       <div class="dossier-grid">
@@ -299,16 +471,16 @@ function openDossier(dayNum) {
           <div class="dossier-learn">Lesson: ${esc(item.learningPoint)}</div>
         </div>
         <div class="dossier-content">
-          <span class="dossier-pill">${esc(catLabel)}${item.is2026Wave ? ', 2026 Wave' : ''}</span>
+          <span class="dossier-pill">${esc(catLabel)}</span>
           <h2 id="dossier-title">${esc(item.title)}</h2>
           <p class="dossier-wit">${esc(item.witHeadline)}</p>
           <p class="dossier-story">${esc(item.story)}</p>
 
           <div class="receipts-box">
-            <div class="receipts-heading">The Receipts (Verified ${esc(state.calendar.meta.lastAudited)})</div>
+            <div class="receipts-heading">The Receipts (Verified ${esc(state.wave.meta.lastAudited)})</div>
             <div class="receipts-grid">
               <div class="receipt-item"><span>Scale</span><strong>${esc(item.scale)}</strong></div>
-              <div class="receipt-item"><span>Date</span><strong>${esc(item.incidentDate)}</strong></div>
+              <div class="receipt-item"><span>Date</span><strong>${esc(item.dateLabel)}</strong></div>
               <div class="receipt-item"><span>Vector</span><strong>${esc(item.rootCause)}</strong></div>
               <div class="receipt-item"><span>Status</span><strong>${esc(item.regulatorStatus)}</strong></div>
             </div>
@@ -326,22 +498,28 @@ function openDossier(dayNum) {
       </div>
 
       <div class="dossier-footer">
-        <button type="button" class="dossier-nav-btn" id="prev-day" ${dayNum <= 1 ? 'disabled' : ''}>← Day ${String(dayNum - 1).padStart(2, '0')}</button>
-        <button type="button" class="dossier-nav-btn" id="copy-day">Copy link</button>
-        <button type="button" class="dossier-nav-btn" id="next-day" ${dayNum >= maxDay ? 'disabled' : ''}>Day ${String(dayNum + 1).padStart(2, '0')} →</button>
+        <button type="button" class="dossier-nav-btn" id="close-wave">← Back to 2026 Wave</button>
+        <button type="button" class="dossier-nav-btn" id="copy-wave">Copy link</button>
+        ${item.jumpToDay ? `<button type="button" class="open-door-chip" style="margin-left:0;" id="jump-wave-day">Open Day ${String(item.jumpToDay).padStart(2, '0')} →</button>` : '<span></span>'}
       </div>
     </div>
   `;
 
   if (!dialog.open) dialog.showModal();
-  history.replaceState(null, '', `#day-${dayNum}`);
+  history.replaceState(null, '', `#wave-${waveId}`);
 
   document.getElementById('dossier-close').addEventListener('click', closeDossier);
-  document.getElementById('prev-day').addEventListener('click', () => { if (dayNum > 1) openDossier(dayNum - 1); });
-  document.getElementById('next-day').addEventListener('click', () => { if (dayNum < maxDay) openDossier(dayNum + 1); });
-  document.getElementById('copy-day').addEventListener('click', async () => {
-    const url = `${window.location.origin}${window.location.pathname}#day-${dayNum}`;
-    try { await navigator.clipboard.writeText(url); showToast(`Copied Day ${String(dayNum).padStart(2, '0')}. Ideal conversation starter for Christmas lunch.`); }
+  document.getElementById('close-wave').addEventListener('click', closeDossier);
+  const jumpBtn = document.getElementById('jump-wave-day');
+  if (jumpBtn) {
+    jumpBtn.addEventListener('click', () => {
+      switchTab('calendar', false);
+      openDossier(Number(item.jumpToDay));
+    });
+  }
+  document.getElementById('copy-wave').addEventListener('click', async () => {
+    const url = `${window.location.origin}${window.location.pathname}#wave-${waveId}`;
+    try { await navigator.clipboard.writeText(url); showToast('Copied 2026 Wave dossier link.'); }
     catch { showToast(url); }
   });
 }
@@ -350,11 +528,12 @@ function closeDossier() {
   const dialog = document.getElementById('dossier-dialog');
   if (dialog && dialog.open) dialog.close();
   state.activeDay = null;
+  state.activeWaveId = null;
   history.replaceState(null, '', `#${state.tab}`);
   if (state.lastFocused && typeof state.lastFocused.focus === 'function') state.lastFocused.focus();
 }
 
-/* ---------- Render Tab 2: Media Archives (Strictly 2026) ---------- */
+/* ---------- Render Tab 3: Media Archives (Strictly 2026) ---------- */
 function renderArchives() {
   const list = document.getElementById('timeline-list');
   if (!list || !state.media) return;
@@ -388,7 +567,7 @@ function renderArchives() {
         <p>${esc(e.summary)}</p>
         <div class="timeline-links">
           ${e.articles.map((a) => `<a class="media-chip" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.outlet)} ↗</a>`).join('')}
-          ${e.relatedDay ? `<button type="button" class="open-door-chip" data-jump-day="${e.relatedDay}">Open Door ${String(e.relatedDay).padStart(2, '0')} →</button>` : ''}
+          ${e.relatedDay ? `<button type="button" class="open-door-chip" data-jump-day="${e.relatedDay}">Open Door ${String(e.relatedDay).padStart(2, '0')} →</button>` : e.relatedWaveId ? `<button type="button" class="open-door-chip" data-jump-wave="${esc(e.relatedWaveId)}">Open in 2026 Wave →</button>` : ''}
         </div>
       </div>
     </article>
@@ -400,9 +579,15 @@ function renderArchives() {
       openDossier(Number(btn.dataset.jumpDay));
     });
   });
+  list.querySelectorAll('[data-jump-wave]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      switchTab('wave', false);
+      openWaveDossier(btn.dataset.jumpWave);
+    });
+  });
 }
 
-/* ---------- Render Tab 3: Protect Yourself (Informational Only) ---------- */
+/* ---------- Render Tab 4: Protect Yourself (Informational Only) ---------- */
 function renderGuide() {
   const grid = document.getElementById('guide-grid');
   if (!grid) return;
@@ -421,35 +606,44 @@ function renderGuide() {
 
 /* ---------- Easter Eggs Setup ---------- */
 function initEasterEggs() {
-  // Easter Egg #1: Swooping Magpie on 3 clicks of the illuminated 'T' drop-cap
+  // Easter Egg #1: Swooping Magpie on 3 clicks of the gilded [T] square (mobile-safe cleanup!)
   const magpie = document.getElementById('magpie-flyer');
-  if (magpie) magpie.innerHTML = renderSwoopingMagpie();
-  const dropcap = document.getElementById('dropcap-t');
-  if (dropcap && magpie) {
-    dropcap.addEventListener('click', () => {
-      state.dropcapHits += 1;
-      if (state.dropcapHits >= 3) {
-        state.dropcapHits = 0;
-        magpie.classList.remove('is-swooping');
-        void magpie.offsetWidth;
-        magpie.classList.add('is-swooping');
-        showToast('Swooped! Even the magpie refuses to keep PASSWORDS.TXT.');
-      }
-    });
+  if (magpie) {
+    magpie.innerHTML = renderSwoopingMagpie();
+    const resetMagpie = () => {
+      magpie.classList.remove('is-swooping');
+      clearTimeout(magpie._resetTimer);
+    };
+    magpie.addEventListener('animationend', resetMagpie);
+
+    const dropcap = document.getElementById('dropcap-t');
+    if (dropcap) {
+      dropcap.addEventListener('click', () => {
+        state.dropcapHits += 1;
+        if (state.dropcapHits >= 3) {
+          state.dropcapHits = 0;
+          resetMagpie();
+          void magpie.offsetWidth;
+          magpie.classList.add('is-swooping');
+          magpie._resetTimer = setTimeout(resetMagpie, 3100);
+          showToast('Swooped! Even the magpie refuses to keep PASSWORDS.TXT.');
+        }
+      });
+    }
   }
 
-  // Easter Egg #2: 5-Click Breach Counter Glitch ("01" -> "00")
+  // Easter Egg #2: 5-Click Breach Counter Glitch ("02" -> back to honest "01")
   const plaque = document.getElementById('breach-plaque');
   if (plaque) {
     plaque.addEventListener('click', () => {
       state.plaqueClicks += 1;
       if (state.plaqueClicks >= 5) {
         state.plaqueClicks = 0;
-        runSplitFlap('00', ['01', '01', '00']);
-        showToast('A fleeting glimpse of 01. Checked the ASX again: still 00.');
+        runSplitFlap('01', ['07', '05', '02', '00']);
+        showToast('Checked the ASX again. Still 01 quiet day. Touch wood.');
       } else {
-        runSplitFlap('00');
-        showToast('Checked again. Still 00 days. Update your phone anyway.');
+        runSplitFlap('01');
+        showToast('Checked again. Still 01 day since Home Affairs (20 Dec).');
       }
     });
   }
@@ -469,7 +663,7 @@ function initEasterEggs() {
     });
   }
 
-  // Easter Egg #6: Peeking Ringtail Possum
+  // Easter Egg #5: Peeking Ringtail Possum
   const possum = document.getElementById('peeking-possum');
   if (possum) {
     possum.innerHTML = renderPeekingPossum();
@@ -518,10 +712,20 @@ function wireEvents() {
     });
   }
 
-  document.querySelectorAll('.filter-pill').forEach((pill) => {
+  document.querySelectorAll('[data-wave-filter]').forEach((pill) => {
+    pill.addEventListener('click', () => {
+      state.waveFilter = pill.dataset.waveFilter;
+      document.querySelectorAll('[data-wave-filter]').forEach((p) => {
+        p.setAttribute('aria-pressed', p === pill ? 'true' : 'false');
+      });
+      renderWave();
+    });
+  });
+
+  document.querySelectorAll('[data-filter]').forEach((pill) => {
     pill.addEventListener('click', () => {
       state.archiveFilter = pill.dataset.filter;
-      document.querySelectorAll('.filter-pill').forEach((p) => {
+      document.querySelectorAll('[data-filter]').forEach((p) => {
         p.setAttribute('aria-pressed', p === pill ? 'true' : 'false');
       });
       renderArchives();
@@ -549,6 +753,7 @@ function wireEvents() {
 
   document.addEventListener('keydown', (e) => {
     if (!state.activeDay || !state.calendar) return;
+    if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
     const maxDay = state.calendar.meta.openThroughDay || 21;
     if (e.key === 'ArrowLeft' && state.activeDay > 1) openDossier(state.activeDay - 1);
     if (e.key === 'ArrowRight' && state.activeDay < maxDay) openDossier(state.activeDay + 1);
@@ -565,23 +770,30 @@ async function boot() {
   renderGuide();
 
   try {
-    const [calRes, medRes] = await Promise.all([
+    const [calRes, waveRes, medRes] = await Promise.all([
       fetch('data/incidents.json'),
+      fetch('data/wave-2026.json'),
       fetch('data/media-2026.json')
     ]);
-    if (!calRes.ok || !medRes.ok) throw new Error('Failed to load JSON data');
+    if (!calRes.ok || !waveRes.ok || !medRes.ok) throw new Error('Failed to load JSON data');
     state.calendar = await calRes.json();
+    state.wave = await waveRes.json();
     state.media = await medRes.json();
 
     renderCalendar();
+    renderWave();
     renderArchives();
 
     const hash = window.location.hash;
     const dayMatch = hash.match(/^#day-(\d+)$/);
+    const waveMatch = hash.match(/^#wave-(.+)$/);
     if (dayMatch) {
       switchTab('calendar', false);
       openDossier(Number(dayMatch[1]));
-    } else if (hash === '#archives' || hash === '#protect' || hash === '#calendar') {
+    } else if (waveMatch) {
+      switchTab('wave', false);
+      openWaveDossier(waveMatch[1]);
+    } else if (hash === '#wave' || hash === '#archives' || hash === '#protect' || hash === '#calendar') {
       switchTab(hash.slice(1), false);
     }
   } catch (err) {
