@@ -311,7 +311,7 @@ function openDossier(dayNum) {
           <div class="pc-left">
             <div class="pc-arch-frame">${getDoorArt(item.iconId)}</div>
             <div class="pc-date">${esc(item.dateLabel)}</div>
-            <div class="pc-foot">${esc(item.footnote || 'A rare, breach-free Australian day.')}</div>
+            <div class="pc-foot">The 2026 Australian Security Advent Calendar</div>
           </div>
           <div class="pc-right">
             <div class="pc-postal-head">
@@ -326,7 +326,6 @@ function openDossier(dayNum) {
               <label class="pc-line-row"><span>To</span><input type="text" aria-label="Postcard recipient" /></label>
               <label class="pc-line-row"><span>From</span><input type="text" aria-label="Postcard sender" /></label>
             </div>
-            <div class="pc-brand">The 2026 Australian Security Advent Calendar, Tamdrin</div>
           </div>
         </article>
 
@@ -742,6 +741,27 @@ function wireEvents() {
         showToast('Ha ha ha. The kookaburra heard that password and wept.');
       }
       renderArchives();
+    });
+  }
+
+  const shareCopyBtn = document.getElementById('share-copy-btn');
+  if (shareCopyBtn) {
+    shareCopyBtn.addEventListener('click', async () => {
+      const shareUrl = window.location.href;
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: document.title, url: shareUrl });
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+      try {
+        await navigator.clipboard.writeText(shareUrl);
+        showToast('Copied calendar link. Share responsibly.');
+      } catch {
+        showToast(shareUrl);
+      }
     });
   }
 

@@ -11,7 +11,7 @@ Thanks for helping keep Australia's unofficial December 2026 security advent cal
 ## Editorial & legal guardrails
 
 1. Stick to verified public disclosures, regulator releases, court judgments, and tier-1 reporting.
-2. Separate **data breaches** from **outages/DDoS** clearly (for example, #CensusFail and the December 2026 NAB DDoS outage did not expose customer data).
+2. Separate **data breaches** from **outages/DDoS** clearly (for example, the November 2026 Coles incident and the December 2026 NAB DDoS outage did not expose customer data).
 3. Never commit corporate logos, stolen data, personal information, or redirect wrapper links.
 4. Keep the tone dry, witty, and aimed at systemic cyber hygiene, never punching down at victims.
 

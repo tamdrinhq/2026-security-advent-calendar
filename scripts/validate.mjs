@@ -17,7 +17,7 @@ for (const req of ['LICENSE', 'LICENSE-CONTENT', '.gitattributes', '.editorconfi
   if (!exists(req)) fail(`Missing required file: ${req}`);
 }
 
-// 2b. Verify medieval corner marginalia PNGs (> 10 KB) and 26 miniature JPEGs (> 5 KB)
+// 2b. Verify medieval corner marginalia PNGs (> 10 KB) and 28 miniature JPEGs (> 5 KB)
 for (const png of ['assets/medieval/corner-tl.png', 'assets/medieval/corner-tr.png', 'assets/medieval/corner-bl.png', 'assets/medieval/corner-br.png']) {
   if (exists(png)) {
     const sz = fs.statSync(path.join(root, png)).size;
@@ -40,6 +40,10 @@ for (let i = 1; i <= 6; i++) {
     if (sz <= 5000) fail(`${rel} is too small (${sz} bytes, expected > 5000)`);
   }
 }
+if (exists('assets/medieval/doors/postcard-wombat.jpg')) {
+  const sz = fs.statSync(path.join(root, 'assets/medieval/doors/postcard-wombat.jpg')).size;
+  if (sz <= 5000) fail(`assets/medieval/doors/postcard-wombat.jpg is too small (${sz} bytes, expected > 5000)`);
+}
 for (const egg of ['assets/medieval/eggs/magpie-swoop.png', 'assets/medieval/eggs/possum-peek.png']) {
   if (!exists(egg)) fail(`Missing medieval Easter egg sprite: ${egg}`);
   else {
@@ -58,6 +62,9 @@ if (!searchMatch) fail('Missing #archive-search input in index.html');
 else if (/placeholder=/i.test(searchMatch[0])) fail('#archive-search must NOT have a placeholder attribute');
 if (/Mark Ritual Done/i.test(appJs) || /Mark Ritual Done/i.test(indexHtml)) fail('Found forbidden "Mark Ritual Done" button text');
 if (/island-egg-btn|Simulate ‘Island Australia’/i.test(appJs) || /island-egg-btn/i.test(indexHtml)) fail('Retired Day 1 simulate button must stay removed');
+if (/Today’s printable postcard|pc-brand/i.test(appJs) || /Today’s printable postcard/i.test(readText('data/incidents.json'))) fail('Removed postcard footnote/brand text must stay absent');
+if (!indexHtml.includes('class="share-bar"')) fail('index.html missing footer .share-bar');
+if (!readText('404.html').includes('class="share-bar"')) fail('404.html missing footer .share-bar');
 
 // 3b. Enforce zero em dashes across all user-facing text files
 for (const tf of ['index.html', '404.html', 'assets/app.js', 'data/incidents.json', 'data/wave-2026.json', 'data/media-2026.json']) {

@@ -7,8 +7,8 @@
   <rect x="44" y="108" width="188" height="8" rx="2" fill="#9e2126"/>
   <text x="64" y="144" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#9e2126">01 AUDITED DATA</text>
   <text x="64" y="170" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#2b1c12">31 December Days</text>
-  <text x="64" y="196" font-family="system-ui, sans-serif" font-size="12" fill="#3e3224">21 open, 10 sealed</text>
-  <text x="64" y="216" font-family="system-ui, sans-serif" font-size="12" fill="#3e3224">17 strictly-2026 articles</text>
+  <text x="64" y="196" font-family="system-ui, sans-serif" font-size="12" fill="#3e3224">15 incidents, 6 postcards</text>
+  <text x="64" y="216" font-family="system-ui, sans-serif" font-size="12" fill="#3e3224">10 sealed + 9 Wave items</text>
   <text x="64" y="236" font-family="system-ui, sans-serif" font-size="12" fill="#6b5b43">data/incidents.json</text>
 
   <path d="M236 182h34m-8-7l8 7-8 7" fill="none" stroke="#8c6629" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -17,7 +17,7 @@
   <rect x="274" y="108" width="188" height="8" rx="2" fill="#28477a"/>
   <text x="294" y="144" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#28477a">02 BOOK OF HOURS UI</text>
   <text x="294" y="170" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#2b1c12">Medieval Manuscript</text>
-  <text x="294" y="196" font-family="system-ui, sans-serif" font-size="12" fill="#3e3224">3 unified tabs, 27 miniatures</text>
+  <text x="294" y="196" font-family="system-ui, sans-serif" font-size="12" fill="#3e3224">4 Gothic tabs, 28 miniatures</text>
   <text x="294" y="216" font-family="system-ui, sans-serif" font-size="12" fill="#3e3224">4 marginalia corners</text>
   <text x="294" y="236" font-family="system-ui, sans-serif" font-size="12" fill="#6b5b43">6 themed Easter eggs</text>
 
