@@ -13,7 +13,7 @@ const readmeLines = readText('README.md').split(/\r?\n/).length;
 if (readmeLines > 90) fail(`README.md has ${readmeLines} lines (must be <= 90)`);
 
 // 2. Required hygiene & app files
-for (const req of ['LICENSE', 'LICENSE-CONTENT', '.gitattributes', '.editorconfig', '.nojekyll', 'CONTRIBUTING.md', 'index.html', '404.html', 'assets/fairy-art.js', 'assets/app.js', 'assets/styles.css', 'assets/medieval/corner-tl.png', 'assets/medieval/corner-tr.png', 'assets/medieval/corner-bl.png', 'assets/medieval/corner-br.png', 'data/incidents.json', 'data/media-2026.json']) {
+for (const req of ['LICENSE', 'LICENSE-CONTENT', '.gitattributes', '.editorconfig', '.nojekyll', 'CONTRIBUTING.md', 'index.html', '404.html', 'favicon.ico', 'assets/favicon-32x32.png', 'assets/favicon-16x16.png', 'assets/apple-touch-icon.png', 'assets/fairy-art.js', 'assets/app.js', 'assets/styles.css', 'assets/medieval/corner-tl.png', 'assets/medieval/corner-tr.png', 'assets/medieval/corner-bl.png', 'assets/medieval/corner-br.png', 'data/incidents.json', 'data/media-2026.json']) {
   if (!exists(req)) fail(`Missing required file: ${req}`);
 }
 
