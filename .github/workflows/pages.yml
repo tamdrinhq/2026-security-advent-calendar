@@ -28,7 +28,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html 404.html .nojekyll _site/
-          cp -r assets brand data _site/
+          cp -r assets data _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

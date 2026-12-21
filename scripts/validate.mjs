@@ -127,7 +127,7 @@ function checkSvg(relPath) {
   return vb ? vb[1] : null;
 }
 
-for (const dir of ['brand', 'docs/assets']) {
+for (const dir of ['docs/assets']) {
   const files = fs.readdirSync(path.join(root, dir)).filter((f) => f.endsWith('.svg'));
   const vbs = new Map();
   for (const f of files) vbs.set(f, checkSvg(path.join(dir, f)));

@@ -45,8 +45,6 @@ const GUIDE_ART_MAP = {
   'helpdesk-bell': 'assets/medieval/guide/plate-6.jpg'
 };
 
-const INK = '#26211B';
-
 export function getDoorArt(iconId) {
   const src = DOOR_ART_MAP[iconId] || DOOR_ART_MAP['kookaburra-sms'];
   return `<img class="door-vignette" src="${src}" alt="" width="420" height="420" loading="lazy" decoding="async" />`;
@@ -57,10 +55,10 @@ export function getGuideArt(plateId) {
   return `<img class="guide-miniature" src="${src}" alt="" width="420" height="420" loading="lazy" decoding="async" />`;
 }
 
-export function renderSwoopingMagpieSVG() {
+export function renderSwoopingMagpie() {
   return `<img class="egg-magpie-img" src="assets/medieval/eggs/magpie-swoop.png" alt="" width="170" height="170" decoding="async" />`;
 }
 
-export function renderPeekingPossumSVG() {
+export function renderPeekingPossum() {
   return `<img class="egg-possum-img" src="assets/medieval/eggs/possum-peek.png" alt="" width="112" height="112" decoding="async" />`;
 }

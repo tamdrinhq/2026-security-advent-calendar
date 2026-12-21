@@ -2,8 +2,8 @@ import {
   renderStorybookCorners,
   getDoorArt,
   getGuideArt,
-  renderSwoopingMagpieSVG,
-  renderPeekingPossumSVG
+  renderSwoopingMagpie,
+  renderPeekingPossum
 } from './fairy-art.js';
 
 const STORAGE = {
@@ -423,7 +423,7 @@ function renderGuide() {
 function initEasterEggs() {
   // Easter Egg #1: Swooping Magpie on 3 clicks of the illuminated 'T' drop-cap
   const magpie = document.getElementById('magpie-flyer');
-  if (magpie) magpie.innerHTML = renderSwoopingMagpieSVG();
+  if (magpie) magpie.innerHTML = renderSwoopingMagpie();
   const dropcap = document.getElementById('dropcap-t');
   if (dropcap && magpie) {
     dropcap.addEventListener('click', () => {
@@ -472,7 +472,7 @@ function initEasterEggs() {
   // Easter Egg #6: Peeking Ringtail Possum
   const possum = document.getElementById('peeking-possum');
   if (possum) {
-    possum.innerHTML = renderPeekingPossumSVG();
+    possum.innerHTML = renderPeekingPossum();
     possum.addEventListener('click', () => {
       showToast(POSSUM_FORTUNES[state.possumIndex % POSSUM_FORTUNES.length], 4200);
       state.possumIndex += 1;
