@@ -98,24 +98,31 @@ body::before {
 }
 .folio-rail-top,
 .folio-rail-bottom {
-  left: clamp(190px, 23vw, 315px);
-  right: clamp(190px, 23vw, 315px);
   height: 10px;
   background:
-    linear-gradient(90deg, rgba(184, 135, 50, 0) 0%, rgba(184, 135, 50, 0.72) 10%, rgba(184, 135, 50, 0.72) 90%, rgba(184, 135, 50, 0) 100%) top / 100% 1.4px no-repeat,
-    linear-gradient(90deg, rgba(38, 65, 109, 0) 0%, rgba(38, 65, 109, 0.34) 12%, rgba(38, 65, 109, 0.34) 88%, rgba(38, 65, 109, 0) 100%) bottom / 100% 1px no-repeat;
+    linear-gradient(90deg, rgba(184, 135, 50, 0) 0%, rgba(184, 135, 50, 0.78) 10%, rgba(184, 135, 50, 0.78) 90%, rgba(184, 135, 50, 0) 100%) top / 100% 1.8px no-repeat,
+    linear-gradient(90deg, rgba(38, 65, 109, 0) 0%, rgba(38, 65, 109, 0.36) 12%, rgba(38, 65, 109, 0.36) 88%, rgba(38, 65, 109, 0) 100%) bottom / 100% 1px no-repeat;
 }
-.folio-rail-top { top: 14px; }
-.folio-rail-bottom { bottom: 14px; transform: scaleY(-1); }
+.folio-rail-top {
+  top: 14px;
+  left: clamp(285px, 31vw, 455px);
+  right: clamp(285px, 31vw, 455px);
+}
+.folio-rail-bottom {
+  bottom: 14px;
+  left: clamp(255px, 28vw, 415px);
+  right: clamp(255px, 28vw, 415px);
+  transform: scaleY(-1);
+}
 
 .folio-rail-left,
 .folio-rail-right {
-  top: clamp(220px, 26vw, 310px);
-  bottom: clamp(210px, 24vw, 290px);
+  top: clamp(295px, 31.5vw, 455px);
+  bottom: clamp(265px, 28.5vw, 415px);
   width: 10px;
   background:
-    linear-gradient(180deg, rgba(184, 135, 50, 0) 0%, rgba(184, 135, 50, 0.68) 6%, rgba(184, 135, 50, 0.68) 94%, rgba(184, 135, 50, 0) 100%) left / 1.4px 100% no-repeat,
-    linear-gradient(180deg, rgba(38, 65, 109, 0) 0%, rgba(38, 65, 109, 0.3) 8%, rgba(38, 65, 109, 0.3) 92%, rgba(38, 65, 109, 0) 100%) right / 1px 100% no-repeat;
+    linear-gradient(180deg, rgba(184, 135, 50, 0) 0%, rgba(184, 135, 50, 0.74) 6%, rgba(184, 135, 50, 0.74) 94%, rgba(184, 135, 50, 0) 100%) left / 1.8px 100% no-repeat,
+    linear-gradient(180deg, rgba(38, 65, 109, 0) 0%, rgba(38, 65, 109, 0.32) 8%, rgba(38, 65, 109, 0.32) 92%, rgba(38, 65, 109, 0) 100%) right / 1px 100% no-repeat;
 }
 .folio-rail-left { left: 14px; }
 .folio-rail-right { right: 14px; transform: scaleX(-1); }
@@ -139,26 +146,26 @@ body::before {
 
 .corner-tl {
   top: 4px; left: 4px;
-  width: clamp(190px, 21vw, 290px);
+  width: clamp(290px, 31vw, 450px);
   transform-origin: top left;
   animation: sway-l 12s ease-in-out infinite alternate;
 }
 
 .corner-tr {
   top: 4px; right: 4px;
-  width: clamp(190px, 21vw, 290px);
+  width: clamp(290px, 31vw, 450px);
   transform-origin: top right;
   animation: sway-r 12.6s ease-in-out infinite alternate;
 }
 
 .corner-bl {
   bottom: 4px; left: 4px;
-  width: clamp(170px, 19vw, 260px);
+  width: clamp(260px, 28vw, 410px);
 }
 
 .corner-br {
   bottom: 4px; right: 4px;
-  width: clamp(170px, 19vw, 260px);
+  width: clamp(260px, 28vw, 410px);
 }
 
 @keyframes sway-l {
@@ -173,8 +180,8 @@ body::before {
 /* Easter Egg #4: Interactive Southern Cross constellation */
 .southern-cross-layer {
   position: absolute;
-  top: 26px;
-  right: clamp(200px, 22vw, 295px);
+  top: clamp(16px, 2.2vw, 30px);
+  right: clamp(295px, 31.5vw, 460px);
   width: 112px;
   height: 88px;
   z-index: 4;
@@ -231,7 +238,7 @@ body::before {
    ========================================================================== */
 .masthead {
   text-align: center;
-  padding: clamp(32px, 4.4vw, 52px) 16px 8px;
+  padding: clamp(68px, 6.8vw, 102px) 16px 8px;
 }
 
 .title-banner {
@@ -1345,7 +1352,7 @@ body::before {
    ========================================================================== */
 .tamdrin-footer {
   text-align: center;
-  padding: 24px 20px 38px;
+  padding: 28px 20px clamp(58px, 5.5vw, 84px);
 }
 
 .made-line {
@@ -1416,12 +1423,14 @@ body::before {
   .calendar-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
   .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dossier-grid { grid-template-columns: 1fr; }
-  .corner-tl, .corner-tr { width: 150px; opacity: 0.9; }
-  .corner-bl, .corner-br { width: 136px; opacity: 0.88; }
-  .folio-rail-top, .folio-rail-bottom { left: 150px; right: 150px; }
-  .folio-rail-left, .folio-rail-right { top: 180px; bottom: 165px; }
-  .southern-cross-layer { right: 158px; width: 92px; }
-  .masthead { padding-top: 42px; }
+  .corner-tl, .corner-tr { width: clamp(210px, 28vw, 275px); opacity: 0.96; }
+  .corner-bl, .corner-br { width: clamp(195px, 26vw, 255px); opacity: 0.94; }
+  .folio-rail-top { left: clamp(205px, 28vw, 275px); right: clamp(205px, 28vw, 275px); }
+  .folio-rail-bottom { left: clamp(190px, 26vw, 255px); right: clamp(190px, 26vw, 255px); }
+  .folio-rail-left, .folio-rail-right { top: clamp(215px, 28.5vw, 280px); bottom: clamp(200px, 26.5vw, 260px); }
+  .southern-cross-layer { display: none; }
+  .masthead { padding-top: clamp(82px, 11vw, 108px); }
+  .tamdrin-footer { padding: 24px 20px clamp(72px, 10vw, 94px); }
 }
 
 @media (max-width: 680px) {
@@ -1431,11 +1440,15 @@ body::before {
   .timeline::before { left: 5px; }
   .timeline-date { position: static; width: auto; text-align: left; margin-bottom: 4px; }
   .timeline-dot { left: -24px; top: 30px; }
-  .corner-tl, .corner-tr { width: 108px; opacity: 0.82; }
-  .corner-bl, .corner-br { width: 96px; opacity: 0.8; }
-  .folio-rail { display: none; }
-  .masthead { padding-top: 52px; }
-  .title-banner { min-height: 126px; padding: 38px 20px 18px; }
+  .corner-tl, .corner-tr { width: clamp(158px, 45vw, 235px); opacity: 0.96; }
+  .corner-bl, .corner-br { width: clamp(148px, 42vw, 215px); opacity: 0.94; }
+  .folio-rail-top, .folio-rail-bottom { display: none; }
+  .folio-rail-left, .folio-rail-right { display: block; top: clamp(164px, 46vw, 240px); bottom: clamp(154px, 43vw, 220px); opacity: 0.65; }
+  .folio-rail-left { left: 6px; }
+  .folio-rail-right { right: 6px; }
+  .masthead { padding-top: clamp(106px, 28vw, 138px); }
+  .title-banner { width: min(740px, calc(100% - 32px)); min-height: 126px; padding: 38px 20px 18px; }
+  .tamdrin-footer { padding: 28px 20px clamp(118px, 32vw, 152px); }
   .tab-nav { gap: 10px; }
   .tab-btn { width: 168px; height: 50px; padding: 0 22px 4px; }
   .plaque-finial { display: none; }
