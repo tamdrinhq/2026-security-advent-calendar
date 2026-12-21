@@ -1808,6 +1808,7 @@ body::before {
 
 @media (max-width: 680px) {
   .calendar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .door-state-dot { top: 24px; right: 50%; transform: translateX(50%); font-size: 0.54rem; padding: 1.5px 6px; white-space: nowrap; z-index: 4; }
   .wave-grid { grid-template-columns: 1fr; }
   .guide-grid { grid-template-columns: 1fr; }
   .postcard-sheet { grid-template-columns: 1fr; min-height: 0; }
