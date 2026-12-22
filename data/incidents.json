@@ -762,7 +762,7 @@
       "story": "On Monday 21 December 2026, Rolex Australia told customers that data had been exported from systems run by its Swiss parent. IKEA Australia confirmed reviewers’ data was downloaded from Yotpo, and GUESS Australia blamed a provider it uses for reviews and SMS. IT distributor Dicker Data said stolen credentials had been used against partners’ Microsoft environments. Canberra, meanwhile, delayed the Scams Prevention Framework to July 2027.",
       "rootCause": "Parent-company systems, shared suppliers, and stolen credentials",
       "regulatorStatus": "Customer notices sent; investigations active",
-      "iconId": "wombat-padlock",
+      "iconId": "wombat-decorative-lock",
       "learningPoint": "Luxury, flat-pack, or fashion, the weak point was rarely the shop itself. It was whoever the shop trusted.",
       "countermeasureTitle": "Assume the scammer knows your order",
       "countermeasureBody": "A message quoting a real purchase proves nothing. Go to the retailer’s own site and check your account there.",

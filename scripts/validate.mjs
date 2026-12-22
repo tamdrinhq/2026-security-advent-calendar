@@ -54,7 +54,8 @@ for (const customDoor of [
   'assets/medieval/doors/day-15-nsw-doors.jpg',
   'assets/medieval/doors/day-16-trolley-2027.jpg',
   'assets/medieval/doors/day-17-wardrobe.jpg',
-  'assets/medieval/doors/day-18-kmart-thongs.jpg'
+  'assets/medieval/doors/day-18-kmart-thongs.jpg',
+  'assets/medieval/doors/day-21-rolex-ikea.jpg'
 ]) {
   if (!exists(customDoor)) fail(`Missing bespoke door miniature: ${customDoor}`);
   else {

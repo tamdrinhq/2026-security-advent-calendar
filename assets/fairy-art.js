@@ -56,7 +56,8 @@ const DOOR_ART_MAP = {
   'nsw-three-doors': 'assets/medieval/doors/day-15-nsw-doors.jpg',
   'koala-trolley-2027': 'assets/medieval/doors/day-16-trolley-2027.jpg',
   'wardrobe-unions': 'assets/medieval/doors/day-17-wardrobe.jpg',
-  'lorikeet-thongs': 'assets/medieval/doors/day-18-kmart-thongs.jpg'
+  'lorikeet-thongs': 'assets/medieval/doors/day-18-kmart-thongs.jpg',
+  'wombat-decorative-lock': 'assets/medieval/doors/day-21-rolex-ikea.jpg'
 };
 
 const GUIDE_ART_MAP = {
