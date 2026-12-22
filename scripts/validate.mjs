@@ -44,6 +44,24 @@ if (exists('assets/medieval/doors/postcard-wombat.jpg')) {
   const sz = fs.statSync(path.join(root, 'assets/medieval/doors/postcard-wombat.jpg')).size;
   if (sz <= 5000) fail(`assets/medieval/doors/postcard-wombat.jpg is too small (${sz} bytes, expected > 5000)`);
 }
+for (const customDoor of [
+  'assets/medieval/doors/day-05-petsure.jpg',
+  'assets/medieval/doors/day-06-quiet-hearth.jpg',
+  'assets/medieval/doors/day-07-bendigo.jpg',
+  'assets/medieval/doors/day-08-shutdown.jpg',
+  'assets/medieval/doors/day-11-fake-it.jpg',
+  'assets/medieval/doors/day-14-yotpo.jpg',
+  'assets/medieval/doors/day-15-nsw-doors.jpg',
+  'assets/medieval/doors/day-16-trolley-2027.jpg',
+  'assets/medieval/doors/day-17-wardrobe.jpg',
+  'assets/medieval/doors/day-18-kmart-thongs.jpg'
+]) {
+  if (!exists(customDoor)) fail(`Missing bespoke door miniature: ${customDoor}`);
+  else {
+    const sz = fs.statSync(path.join(root, customDoor)).size;
+    if (sz <= 5000) fail(`${customDoor} is too small (${sz} bytes, expected > 5000)`);
+  }
+}
 for (const egg of ['assets/medieval/eggs/magpie-swoop.webp', 'assets/medieval/eggs/possum-peek.webp']) {
   if (!exists(egg)) fail(`Missing medieval Easter egg sprite: ${egg}`);
   else {

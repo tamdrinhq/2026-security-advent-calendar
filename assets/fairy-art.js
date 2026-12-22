@@ -46,7 +46,17 @@ const DOOR_ART_MAP = {
   'wave-napoleon-perdis': 'assets/medieval/wave/napoleon-perdis.jpg',
   'wave-doordash': 'assets/medieval/wave/doordash.jpg',
   'wave-health-aged-care': 'assets/medieval/wave/health-aged-care.jpg',
-  'wave-corrective-services-nsw': 'assets/medieval/wave/corrective-services-nsw.jpg'
+  'wave-corrective-services-nsw': 'assets/medieval/wave/corrective-services-nsw.jpg',
+  'petsure-coaster': 'assets/medieval/doors/day-05-petsure.jpg',
+  'quiet-firewall-hearth': 'assets/medieval/doors/day-06-quiet-hearth.jpg',
+  'bendigo-trumpet': 'assets/medieval/doors/day-07-bendigo.jpg',
+  'market-shutdown': 'assets/medieval/doors/day-08-shutdown.jpg',
+  'magpie-helpdesk': 'assets/medieval/doors/day-11-fake-it.jpg',
+  'five-star-scrolls': 'assets/medieval/doors/day-14-yotpo.jpg',
+  'nsw-three-doors': 'assets/medieval/doors/day-15-nsw-doors.jpg',
+  'koala-trolley-2027': 'assets/medieval/doors/day-16-trolley-2027.jpg',
+  'wardrobe-unions': 'assets/medieval/doors/day-17-wardrobe.jpg',
+  'lorikeet-thongs': 'assets/medieval/doors/day-18-kmart-thongs.jpg'
 };
 
 const GUIDE_ART_MAP = {
