@@ -205,6 +205,12 @@ function runSplitFlap(target, seq = ['07', '04', '02', '00']) {
   });
 }
 
+// Shows the count from the data as soon as it loads
+function renderCounter() {
+  const digits = String(state.calendar.meta.daysSinceLastMajorBreach).padStart(2, '0');
+  document.querySelectorAll('.flap-digit').forEach((el, i) => { el.textContent = digits[i]; });
+}
+
 /* ---------- View Transitions Tab Switch ---------- */
 function switchTab(nextTab, pushHash = true) {
   if (!['calendar', 'wave', 'archives', 'protect'].includes(nextTab)) return;
@@ -247,7 +253,7 @@ function renderCalendar() {
       const isDue = sydneyDay >= item.day;
       return `
         <div class="door-slot is-sealed" data-slot="${item.day}">
-          <button type="button" class="door-btn" data-sealed="${item.day}" aria-label="Day ${item.day} December 2026, ${isDue ? 'opening soon' : `sealed until ${esc(item.dateLabel)}`}">
+          <button type="button" class="door-btn" data-sealed="${item.day}">
             <span class="seal-ribbon" aria-hidden="true"></span>
             <span class="wax-seal">${item.day}</span>
             <span class="seal-date">${isDue ? 'Opening soon' : `Sealed until ${item.day} Dec`}</span>
@@ -264,7 +270,8 @@ function renderCalendar() {
       ? (isLatest ? `${latestLabel} Postcard` : 'Postcard')
       : (isLatest ? latestLabel : isOpened ? 'Read' : '');
     const slotClass = ['door-slot', isLatest ? 'is-today' : '', isPostcard ? 'is-postcard' : ''].filter(Boolean).join(' ');
-    const actionLabel = isPostcard ? `Open Day ${item.day} holiday postcard` : `Open Day ${item.day}: ${item.title}`;
+    // Starts with the visible text, so voice control users can say what they see
+    const actionLabel = `${[item.day, badge, item.tagline].filter(Boolean).join(' ')}. Open ${item.title}`;
 
     return `
       <div class="${slotClass}" data-slot="${item.day}">
@@ -367,8 +374,8 @@ function openDossier(dayNum) {
         </article>
 
         <div class="dossier-footer">
-          <button type="button" class="dossier-nav-btn" id="prev-day" ${dayNum <= 1 ? 'disabled' : ''}>← Day ${String(dayNum - 1).padStart(2, '0')}</button>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
+          <button type="button" class="dossier-nav-btn" id="prev-day" ${dayNum <= 1 ? 'disabled style="visibility:hidden"' : ''}>← Day ${String(Math.max(dayNum - 1, 1)).padStart(2, '0')}</button>
+          <div class="postcard-actions">
             <button type="button" class="pc-print-btn" id="print-postcard">Print 6×4 Postcard</button>
             <button type="button" class="dossier-nav-btn" id="copy-day">Copy link</button>
           </div>
@@ -418,7 +425,7 @@ function openDossier(dayNum) {
         </div>
 
         <div class="dossier-footer">
-          <button type="button" class="dossier-nav-btn" id="prev-day" ${dayNum <= 1 ? 'disabled' : ''}>← Day ${String(dayNum - 1).padStart(2, '0')}</button>
+          <button type="button" class="dossier-nav-btn" id="prev-day" ${dayNum <= 1 ? 'disabled style="visibility:hidden"' : ''}>← Day ${String(Math.max(dayNum - 1, 1)).padStart(2, '0')}</button>
           <button type="button" class="dossier-nav-btn" id="copy-day">Copy link</button>
           <button type="button" class="dossier-nav-btn" id="next-day" ${dayNum >= maxDay ? 'disabled' : ''}>Day ${String(dayNum + 1).padStart(2, '0')} →</button>
         </div>
@@ -861,8 +868,9 @@ function wireEvents() {
   if (dialog) {
     dialog.addEventListener('click', (e) => { if (e.target === dialog) closeDossier(); });
     dialog.addEventListener('cancel', (e) => { e.preventDefault(); closeDossier(); });
-    // Browsers may force a second Escape through without a cancel event
-    dialog.addEventListener('close', () => { if (state.activeDay || state.activeWaveId) closeDossier(); });
+    // Browsers may force a second Escape through without a cancel event. 'close' arrives late,
+    // so ignore it if another door has been opened in the meantime.
+    dialog.addEventListener('close', () => { if (!dialog.open && (state.activeDay || state.activeWaveId)) closeDossier(); });
   }
 
   document.addEventListener('keydown', (e) => {
@@ -911,6 +919,7 @@ async function boot() {
     state.wave = await waveRes.json();
     state.media = await medRes.json();
 
+    renderCounter();
     renderCalendar();
     renderWave();
     renderArchives();

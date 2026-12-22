@@ -228,7 +228,7 @@
       "scale": "Approx. 500,000 customer names, per its CEO",
       "tagline": "Boarding pass packed, supplier leaked",
       "witHeadline": "Your suitcase stayed locked; the overseas booking vendor did not.",
-      "story": "On 26 November 2026, Flight Centre disclosed a breach at a third-party accommodation booking system, with its CEO putting the toll at around half a million customer names. Another polite reminder, right before summer holidays, that your security perimeter ends at whichever vendor holds the API key.",
+      "story": "On 26 November 2026, Flight Centre disclosed a breach at a third-party accommodation booking system, with its CEO putting the toll at around half a million customer names. Its overseas branches use the same system, so not every name is Australian. Another polite reminder, right before summer holidays, that your security perimeter ends at whichever vendor holds the API key.",
       "rootCause": "Third-party accommodation booking system breach",
       "regulatorStatus": "Investigation and customer alerts under way",
       "iconId": "magpie-passwords",

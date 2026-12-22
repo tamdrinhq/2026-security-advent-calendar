@@ -10,6 +10,8 @@ Thanks for helping keep Australia's unofficial December 2026 security advent cal
 
 ## Editorial & legal guardrails
 
+Entries cover Australian organisations, or the Australian arm of an overseas one. Overseas suppliers appear only where Australians were affected.
+
 1. Stick to verified public disclosures, regulator releases, court judgments, and tier-1 reporting.
 2. Separate **data breaches** from **outages/DDoS** clearly (for example, neither the November 2026 Coles incident nor the 9 December 2026 NAB DDoS outage was reported to expose customer data).
 3. Cite the specific article or notice, never a homepage or news index. The validator rejects them.
@@ -22,11 +24,16 @@ Thanks for helping keep Australia's unofficial December 2026 security advent cal
 # Preview locally
 python -m http.server 8000
 
-# Run automated schema, URL, SVG, link, and README checks
+# Check data, dates, citations, links and documented counts (no install needed)
 node scripts/validate.mjs
+
+# Run every check, including the browser tests
+npm ci
+npx playwright install chromium webkit
+npm test
 ```
 
-All pull requests run `node scripts/validate.mjs` via GitHub Actions.
+Pull requests run all of these in GitHub Actions, and a push to `main` only deploys if they pass.
 
 ## Licensing
 

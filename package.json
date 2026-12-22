@@ -1,0 +1,19 @@
+{
+  "name": "2026-security-advent-calendar",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test:unit": "node --test tests/validate.test.mjs",
+    "test:browser": "playwright test",
+    "test": "npm run validate && npm run test:unit && npm run test:browser"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.63.0"
+  }
+}

@@ -22,6 +22,8 @@ node scripts/validate.mjs
 python -m http.server 8000
 ```
 
+The site itself needs no build or install. The browser tests do: see [Contributing](CONTRIBUTING.md).
+
 ## Documentation
 
 - [Architecture & GitHub Pages Deployment](docs/architecture.md)

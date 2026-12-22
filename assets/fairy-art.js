@@ -7,8 +7,8 @@ export function renderStorybookCorners() {
   return `
     <img class="corner-art corner-tl" src="assets/medieval/corner-tl.webp" alt="" width="720" height="720" decoding="async" />
     <img class="corner-art corner-tr" src="assets/medieval/corner-tr.webp" alt="" width="720" height="720" decoding="async" />
-    <img class="corner-art corner-bl" src="assets/medieval/corner-bl.webp" alt="" width="720" height="720" decoding="async" />
-    <img class="corner-art corner-br" src="assets/medieval/corner-br.webp" alt="" width="720" height="720" decoding="async" />
+    <img class="corner-art corner-bl" src="assets/medieval/corner-bl.webp" alt="" width="720" height="720" loading="lazy" decoding="async" />
+    <img class="corner-art corner-br" src="assets/medieval/corner-br.webp" alt="" width="720" height="720" loading="lazy" decoding="async" />
   `;
 }
 
@@ -57,9 +57,9 @@ export function getGuideArt(plateId) {
 }
 
 export function renderSwoopingMagpie() {
-  return `<img class="egg-magpie-img" src="assets/medieval/eggs/magpie-swoop.png" alt="" width="170" height="170" decoding="async" />`;
+  return `<img class="egg-magpie-img" src="assets/medieval/eggs/magpie-swoop.webp" alt="" width="170" height="170" decoding="async" />`;
 }
 
 export function renderPeekingPossum() {
-  return `<img class="egg-possum-img" src="assets/medieval/eggs/possum-peek.png" alt="" width="112" height="112" decoding="async" />`;
+  return `<img class="egg-possum-img" src="assets/medieval/eggs/possum-peek.webp" alt="" width="112" height="112" decoding="async" />`;
 }

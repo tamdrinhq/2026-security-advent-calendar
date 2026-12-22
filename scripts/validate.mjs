@@ -44,7 +44,7 @@ if (exists('assets/medieval/doors/postcard-wombat.jpg')) {
   const sz = fs.statSync(path.join(root, 'assets/medieval/doors/postcard-wombat.jpg')).size;
   if (sz <= 5000) fail(`assets/medieval/doors/postcard-wombat.jpg is too small (${sz} bytes, expected > 5000)`);
 }
-for (const egg of ['assets/medieval/eggs/magpie-swoop.png', 'assets/medieval/eggs/possum-peek.png']) {
+for (const egg of ['assets/medieval/eggs/magpie-swoop.webp', 'assets/medieval/eggs/possum-peek.webp']) {
   if (!exists(egg)) fail(`Missing medieval Easter egg sprite: ${egg}`);
   else {
     const sz = fs.statSync(path.join(root, egg)).size;

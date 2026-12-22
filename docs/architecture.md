@@ -23,11 +23,11 @@
   - Animated vellum-and-brass split-flap breach counter (`daysSinceLastMajorBreach` in `data/incidents.json`, updated by hand)
   - Native **View Transitions API** & **CSS Scroll-Driven Animations**
 - **6 Unified Medieval Easter Eggs:**
-  1. Swooping *Book of Hours* magpie sprite (`assets/medieval/eggs/magpie-swoop.png`, click the crimson Uncial `T` 3×)
+  1. Swooping *Book of Hours* magpie sprite (`assets/medieval/eggs/magpie-swoop.webp`, click the crimson Uncial `T` 3×)
   2. 5-click breach counter glitch (snaps back to the live count)
   3. `password123` / `qwerty` / `admin` trap in `Media Archives` search
   4. Interactive 5-star gilded medieval Southern Cross constellation connect
-  5. Peeking *Book of Hours* ringtail possum sprite (`assets/medieval/eggs/possum-peek.png`) offering rotating Australian advice
+  5. Peeking *Book of Hours* ringtail possum sprite (`assets/medieval/eggs/possum-peek.webp`) offering rotating Australian advice
   6. DevTools Console ASCII secret & hygiene badge
   - All Easter egg toasts render as warm illuminated parchment banners matching the manuscript theme.
 - **Privacy & Official Footer:** No cookies or ad trackers (uses cookieless Cloudflare Web Analytics; opened doors stay in localStorage; fonts are self-hosted from `assets/fonts/`); exact official `tamdrin.com.au` inline SVG logo (light-theme `#161B22` wordmark + `#1F9E68` mint cursor).
@@ -38,8 +38,16 @@
 2. Update `openThroughDay`, `daysSinceLastMajorBreach`, `lastMajorBreachNote` and `lastAudited` in the same file.
 3. Add the matching `data/media-2026.json` entry, then update the day counts in the docs. `node scripts/validate.mjs` lists anything missed.
 
+## Tests
+
+- `scripts/validate.mjs`: data, dates, sources, local links and the counts quoted in these docs. No install needed.
+- `tests/validate.test.mjs`: breaks a copy of the repository in different ways to prove the validator notices.
+- `tests/site.spec.mjs`: Playwright tests on iPhone (WebKit), Android and desktop (Chromium) for doors, links, keyboard use, printing, Easter eggs and accessibility (axe). They read the live data, so opening a door needs no test changes. Cloudflare analytics is blocked during tests.
+
+Playwright and axe are development tools only; nothing in `node_modules` is published.
+
 ## Enabling Public GitHub Pages
 
 1. Push to `main` on `github.com/tamdrinhq/2026-security-advent-calendar`.
 2. In GitHub, open **Settings → Pages → Source: GitHub Actions**.
-3. `.github/workflows/pages.yml` validates and publishes to `https://tamdrinhq.github.io/2026-security-advent-calendar/`.
+3. `.github/workflows/pages.yml` runs every check, then publishes to `https://tamdrinhq.github.io/2026-security-advent-calendar/`.

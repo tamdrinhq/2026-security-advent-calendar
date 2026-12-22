@@ -188,6 +188,8 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   background: var(--vellum);
 }
 
@@ -1444,6 +1446,8 @@ body::before {
 .dossier-dialog {
   width: min(850px, calc(100% - 24px));
   max-height: calc(100vh - 30px);
+  max-height: calc(100dvh - 30px); /* leaves room for phone browser toolbars */
+  overscroll-behavior: contain;
   padding: 0;
   border: 2px solid var(--gold);
   border-radius: 10px;
@@ -1454,6 +1458,7 @@ body::before {
 }
 .dossier-dialog::backdrop {
   background: rgba(28, 38, 32, 0.62);
+  -webkit-backdrop-filter: blur(5px);
   backdrop-filter: blur(5px);
 }
 
@@ -1623,6 +1628,8 @@ body::before {
   cursor: pointer;
   transition: transform 0.16s var(--spring), border-color 0.16s ease;
 }
+.dossier-nav-btn, .pc-print-btn { white-space: nowrap; }
+.postcard-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .dossier-nav-btn:hover:not(:disabled) {
   border-color: var(--crimson);
   transform: translateY(-1px);
@@ -1870,8 +1877,9 @@ body::before {
 .peeking-possum.is-peeking {
   transform: translateX(108px) rotate(8deg);
 }
-.peeking-possum:hover {
-  transform: translateX(116px) rotate(4deg);
+/* Touch screens keep :hover after a tap, which would leave the possum stuck out */
+@media (hover: hover) {
+  .peeking-possum:hover { transform: translateX(116px) rotate(4deg); }
 }
 
 /* ==========================================================================
@@ -2063,6 +2071,46 @@ body::before {
   .breach-plaque { flex-direction: column; gap: 8px; text-align: center; }
   .plaque-label { text-align: center; }
   .receipts-grid { grid-template-columns: 1fr; }
+  .door-state-dot { font-size: 0.64rem; letter-spacing: 0.04em; }
+  .receipt-item span, .receipts-heading, .countermeasure-box span { font-size: 0.7rem; }
+  /* Previous and next stay side by side, with the other buttons on their own row */
+  .dossier-footer { flex-wrap: wrap; }
+  #copy-day, #copy-wave, .postcard-actions { order: 1; margin: 0 auto; }
+  #copy-day, .postcard-actions { flex-basis: 100%; }
+  .postcard-actions #copy-day { flex-basis: auto; margin: 0; }
+}
+
+/* Phones and tablets */
+@media (max-width: 960px) {
+  html:has(.dossier-dialog[open]) { overflow: hidden; }
+  /* Keeps the close button in reach while a long door scrolls; the margins cancel its height */
+  .dossier-close {
+    position: sticky;
+    float: right;
+    right: auto;
+    margin: -20px -16px -16px 0;
+  }
+  .is-postcard-dialog .dossier-close { margin: -46px -16px 10px 0; }
+}
+
+/* Phones held sideways: art beside the story instead of filling the screen */
+@media (min-width: 560px) and (max-width: 960px) and (max-height: 500px) {
+  .dossier-grid { grid-template-columns: 0.7fr 1.3fr; }
+}
+
+/* Comfortable targets for fingers */
+@media (pointer: coarse) {
+  .filter-pill, .media-chip, .open-door-chip, .guide-links a, .dossier-nav-btn, .pc-print-btn { min-height: 40px; }
+  .guide-links a { display: inline-flex; align-items: center; }
+  .share-btn, .dossier-close { width: 40px; height: 40px; }
+  .dossier-close { margin-bottom: -20px; }
+  .is-postcard-dialog .dossier-close { margin-bottom: 6px; }
+  .dossier-sources { gap: 2px 14px; }
+  .dossier-sources a { padding: 9px 0; }
+  .made-line, .whisper-audit summary { padding-block: 10px; }
+  .whisper-audit a { display: inline-block; padding-block: 4px; }
+  /* iPhones zoom the whole page into any field with text under 16px */
+  .archive-search, .pc-line-row input { font-size: 16px; min-height: 40px; }
 }
 
 /* Print: setPostcardPage() in app.js sets the 6x4 sheet while a postcard is open;

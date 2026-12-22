@@ -1,0 +1,80 @@
+// Proves that the validator catches the mistakes it exists to catch: each case breaks
+// a copy of the repository in one way and expects a matching complaint.
+import { test, before, after } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const skip = new Set(['.git', 'node_modules', 'test-results', 'playwright-report', '_site']);
+let copy;
+
+before(() => {
+  copy = fs.mkdtempSync(path.join(os.tmpdir(), 'advent-'));
+  fs.cpSync(root, copy, { recursive: true, filter: (src) => !skip.has(path.relative(root, src)) });
+});
+after(() => fs.rmSync(copy, { recursive: true, force: true }));
+
+const validate = () => {
+  const { status, stdout, stderr } = spawnSync(process.execPath, ['scripts/validate.mjs'], { cwd: copy, encoding: 'utf8' });
+  return { status, output: stdout + stderr };
+};
+
+function rejects(name, file, change, complaint) {
+  test(`rejects ${name}`, () => {
+    const target = path.join(copy, file);
+    const original = fs.readFileSync(target);
+    try {
+      const text = original.toString('utf8');
+      let changed;
+      if (file.endsWith('.json')) {
+        const data = JSON.parse(text);
+        change(data);
+        changed = JSON.stringify(data);
+      } else {
+        changed = change(text);
+      }
+      assert.notEqual(changed, text, 'the test did not change anything');
+      fs.writeFileSync(target, changed);
+      const { status, output } = validate();
+      assert.equal(status, 1);
+      assert.match(output, complaint);
+    } finally {
+      fs.writeFileSync(target, original);
+    }
+  });
+}
+
+const openDoor = (cal) => cal.days.find((d) => d.status === 'openable');
+const cal = 'data/incidents.json';
+const med = 'data/media-2026.json';
+const linked = (m) => m.entries.find((e) => e.relatedDay);
+
+test('accepts the repository as it stands', () => {
+  const { status, output } = validate();
+  assert.equal(status, 0, output);
+});
+
+rejects('a homepage as a source', cal, (c) => { openDoor(c).sources[0].url = 'https://www.oaic.gov.au/'; }, /cites a homepage/);
+rejects('a news index as a source', med, (m) => { m.entries[0].articles[0].url = 'https://www.abc.net.au/news'; }, /cites a homepage/);
+rejects('an insecure source link', cal, (c) => { openDoor(c).sources[0].url = 'http://example.com/story'; }, /invalid source URL/);
+rejects('a door whose story is about another date', cal, (c) => { const d = openDoor(c); d.story = d.story.replace(`${d.day} December 2026`, '31 December 2026'); }, /story does not mention its own date/);
+rejects('a door with a mismatched incident date', cal, (c) => { openDoor(c).incidentDate = '30 Dec 2026'; }, /incidentDate is/);
+rejects('a missing day', cal, (c) => { c.days.pop(); }, /Expected 31 days/);
+rejects('a forgotten openThroughDay', cal, (c) => { c.meta.openThroughDay -= 1; }, /openThroughDay is/);
+rejects('a media entry linked to the wrong door', med, (m) => { const e = linked(m); e.relatedDay = e.relatedDay === 2 ? 3 : 2; }, /but links to Day/);
+rejects('a breach reported on a quiet-day postcard', cal, (c) => {
+  const day = c.days.find((d) => d.day === 4);
+  Object.assign(day, { status: 'postcard', greeting: 'x', body: 'x', postmark: 'x' });
+}, /on a postcard day/);
+rejects('an entry from another year', med, (m) => { m.entries[0].dateISO = '2025-12-22'; }, /outside 2026/);
+rejects('a stale audit date', cal, (c) => { c.meta.lastAudited = '2026-12-31'; }, /out of date/);
+rejects('a stale door count in the README', 'README.md', (t) => t.replace(/`\d+` incident days/, '`99` incident days'), /README\.md is out of date/);
+rejects('a missing door picture', 'assets/fairy-art.js', (t) => t.replace('day-05.jpg', 'day-99.jpg'), /broken image/);
+rejects('a missing font file', 'assets/styles.css', (t) => t.replace('fonts/cinzel-latin-700', 'fonts/missing'), /broken url/);
+rejects('fonts loaded from Google', 'index.html', (t) => t.replace('</head>', '<link rel="stylesheet" href="https://fonts.googleapis.com/css2"></head>'), /self-hosted/);
+rejects('a broken local link', 'index.html', (t) => t.replace('assets/og-image.jpg', 'x').replace('href="favicon.ico"', 'href="gone.ico"'), /broken local ref/);
+rejects('an em dash in the copy', cal, (c) => { openDoor(c).tagline += ' \u2014 oops'; }, /em dash/);
