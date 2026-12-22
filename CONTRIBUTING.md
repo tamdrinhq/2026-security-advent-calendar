@@ -16,7 +16,11 @@ Entries cover Australian organisations, or the Australian arm of an overseas one
 2. Separate **data breaches** from **outages/DDoS** clearly (for example, neither the November 2026 Coles incident nor the 9 December 2026 NAB DDoS outage was reported to expose customer data).
 3. Cite the specific article or notice, never a homepage or news index. The validator rejects them.
 4. Never commit corporate logos, stolen data, personal information, or redirect wrapper links.
-5. Keep the tone dry, witty, and aimed at systemic cyber hygiene, never punching down at victims.
+5. Never punch down at victims. Some entries, such as health records or Triple Zero, get no joke at their expense.
+
+### Voice
+
+Write like a dry mate at a barbecue, not a brochure. Pick one specific, very Australian detail (the wobbly trolley, Dave from IT, bin night) over a clever general line. Keep jokes out of the facts, and make sure nobody could mistake one for a fact. Read it aloud. If it sounds like a slogan, a fridge magnet or a balanced pair of clauses, have another go.
 
 ## Local preview & verification
 

@@ -13,21 +13,26 @@
       "category": "privacy",
       "title": "Bunnings FRT: The 2026 Ruling",
       "entity": "Bunnings Group Limited",
-      "scale": "60+ VIC/NSW stores; split precedent",
-      "tagline": "Came for a snag, got scanned",
-      "witHeadline": "Came for a snag; left with an administrative-law footnote.",
+      "scale": "Safety exemption upheld; three privacy breaches stood",
+      "witHeadline": "Came for a snag, got your face scanned, stayed for the administrative law.",
       "story": "On 4 February 2026, the Administrative Review Tribunal ([2026] ARTA 130) set aside Bunnings’ APP 3.3 consent breach under the s 16A safety exemption, while upholding APP 1.2, 1.3, and 5.1 breaches for missing notice and weak governance. Turns out you can argue a safety exemption, provided you tell the people buying potting mix.",
       "rootCause": "Biometric CCTV without clear notice or governance",
       "regulatorStatus": "[2026] ARTA 130: s 16A upheld; notice breaches stood",
       "iconId": "emu-cctv",
-      "learningPoint": "Even when a legal exemption applies, quietly scanning shoppers without telling them still fails the pub test and the Privacy Act.",
-      "countermeasureTitle": "Spot entry signs, report silent scanning",
-      "countermeasureBody": "If a store runs facial recognition with no visible notice or privacy policy, lodge a quick enquiry with the OAIC.",
+      "learningPoint": "You can have a perfectly good reason to scan faces at the door. You still have to put up a sign.",
+      "countermeasureTitle": "Look up on your way in",
+      "countermeasureBody": "If a camera is scanning faces and there’s no sign saying so, send the OAIC a note. It’s their favourite kind of mail.",
       "sources": [
         {
-          "label": "OAIC statement on ART Bunnings decision (Feb 2026)",
-          "publisher": "OAIC",
-          "url": "https://www.oaic.gov.au/newsroom/oaic-statement-on-administrative-review-tribunals-bunnings-decision",
+          "label": "Bunnings appeal on facial recognition: key takeaways",
+          "publisher": "Clayton Utz",
+          "url": "https://www.claytonutz.com/insights/2026/february/bunnings-wins-appeal-on-facial-recognition-technology-key-takeaways-for-businesses-and-privacy-law",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Mixed blessings: the Bunnings decision",
+          "publisher": "Cyber Law Watch",
+          "url": "https://www.cyberlawwatch.com/2026/02/09/mixed-blessings-decision-on-appeal-by-bunnings-against-privacy-commissioners-determination-re-the-use-of-facial-recognition-technology/",
           "verifiedDate": "2026-12-23"
         }
       ]
@@ -40,20 +45,19 @@
       "title": "ACMA SMS Sender ID Register",
       "entity": "ACMA and NASC",
       "scale": "$2.18B lost in 2025; ‘Unverified’ live nationwide",
-      "tagline": "Checking ‘Linkt’ twice at last",
-      "witHeadline": "Santa checks his list twice; Australia finally checks ‘Linkt’ once.",
+      "witHeadline": "Santa checks the list twice. Australia has finally checked Linkt once.",
       "story": "On 1 July 2026, ACMA’s mandatory SMS Sender ID Register went live nationwide, quarantining unregistered brand texts as ‘Unverified’. It followed the National Anti-Scam Centre’s tally of $2.18 billion in 2025 scam losses across more than 481,000 reports, giving fake toll bills a well-earned warning label.",
       "rootCause": "Alphanumeric SMS brand spoofing",
       "regulatorStatus": "Mandatory register live nationwide since 1 Jul 2026",
       "iconId": "wreath-today",
-      "learningPoint": "An ‘Unverified’ tag does the heavy lifting for you, provided you resist tapping the link inside it anyway.",
-      "countermeasureTitle": "Treat ‘Unverified’ texts like mystery milk",
-      "countermeasureBody": "Never tap links inside ‘Unverified’ threads, and agree on a quirky family code word against AI voice clones.",
+      "learningPoint": "The phone company has stuck a warning label on it. All you have to do is not tap it. We believe in you.",
+      "countermeasureTitle": "Treat it like last Tuesday’s milk",
+      "countermeasureBody": "If a text lands in ‘Unverified’, leave it there. Set up a family code word too, because the voice clones are getting good and your uncle will believe anything.",
       "sources": [
         {
-          "label": "ACMA SMS Sender ID Register",
+          "label": "About the SMS Sender ID Register",
           "publisher": "ACMA",
-          "url": "https://www.acma.gov.au/sms-sender-id-register",
+          "url": "https://www.acma.gov.au/about-register",
           "verifiedDate": "2026-12-23"
         },
         {
@@ -66,26 +70,31 @@
     },
     {
       "id": "acma-optus-court-2026",
-      "dateLabel": "20 Jul 2026",
+      "dateLabel": "30 Jul 2026",
       "period": "h2-2026",
       "category": "outage",
       "title": "ACMA Sues Optus Over Triple Zero",
       "entity": "Optus Mobile Pty Limited",
       "scale": "1,005 alleged contraventions",
-      "tagline": "Accountability reaches Federal Court",
-      "witHeadline": "One court filing for every time an emergency call refused to connect.",
-      "story": "In July 2026, ACMA launched Federal Court proceedings against Optus Mobile alleging 1,005 contraventions stemming from emergency-call failures in September 2025. Availability is security, and regulators signalled patience had officially left the building.",
+      "witHeadline": "When you ring Triple Zero, someone’s meant to pick up. That’s the whole deal.",
+      "story": "On 30 July 2026, ACMA launched Federal Court proceedings against Optus Mobile alleging 1,005 contraventions stemming from the deadly Triple Zero outage of 18 September 2025. It’s the most important phone number in the country, and the regulator would like it treated that way.",
       "rootCause": "Network routing failures disrupting emergency calls",
-      "regulatorStatus": "Federal Court proceedings filed Jul 2026",
+      "regulatorStatus": "Federal Court proceedings filed 30 Jul 2026",
       "iconId": "platypus-judge",
-      "learningPoint": "Availability matters just as much as secrecy when minutes count and single-carrier reliance fails.",
-      "countermeasureTitle": "Keep a backup route to Triple Zero",
-      "countermeasureBody": "Switch on Wi-Fi Calling today and arrange a simple neighbour or dual-SIM fallback for vulnerable family.",
+      "learningPoint": "Most outages cost you an afternoon. This kind can cost a great deal more, which is why it’s in court.",
+      "countermeasureTitle": "Have a second way to ring 000",
+      "countermeasureBody": "Turn on Wi-Fi Calling, and know which neighbour is with a different carrier. Sort your parents’ phones out too, next time you’re fixing their printer.",
       "sources": [
         {
-          "label": "ACMA takes Optus Mobile to court",
-          "publisher": "ACMA",
-          "url": "https://www.acma.gov.au/news/2026-07/acma-takes-optus-mobile-court-over-september-2025-triple-zero-outage",
+          "label": "ACMA takes Optus to court over Triple Zero outage",
+          "publisher": "Mediaweek",
+          "url": "https://www.mediaweek.com.au/acma-takes-optus-mobile-to-court-over-september-2025-triple-zero-outage",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Optus taken to court after triple-0 outage",
+          "publisher": "Yahoo News (AAP)",
+          "url": "https://au.news.yahoo.com/optus-taken-court-triple-0-004238228.html",
           "verifiedDate": "2026-12-23"
         }
       ]
@@ -98,15 +107,14 @@
       "title": "Origin Energy’s July Breach",
       "entity": "Origin Energy",
       "scale": "Approx. 900,000 customers; about 60 full bank numbers",
-      "tagline": "Power bills, with extra suspense",
-      "witHeadline": "Power bills were shocking enough before the apology letter arrived.",
+      "witHeadline": "The power bill was already the scariest thing in the inbox.",
       "story": "On 21 August 2026, Origin Energy finished reviewing its July breach of about 900,000 current and former customers. Most had some mix of name, address, birth date, phone, and account details accessed, with only the last few digits of a card or bank account. About 60 people had full bank account numbers accessed, and about 100 had an ID document number exposed.",
       "rootCause": "Unauthorised access to customer records",
       "regulatorStatus": "Review complete; criminal investigation continuing",
       "iconId": "koala-server",
-      "learningPoint": "Old utility accounts outlive your lease; keep bank transaction alerts switched on even for providers you left.",
-      "countermeasureTitle": "Enable instant bank card alerts",
-      "countermeasureBody": "Ask your bank for real-time push alerts on card and direct-debit charges so surprises show up within seconds.",
+      "learningPoint": "You moved out of that share house years ago. Your electricity account didn’t.",
+      "countermeasureTitle": "Get your bank to dob",
+      "countermeasureBody": "Switch on instant alerts for cards and direct debits. If something odd goes through, you’ll know before the kettle boils.",
       "sources": [
         {
           "label": "Origin customers’ full bank details accessed in July breach",
@@ -127,18 +135,17 @@
       "dateLabel": "24 Sep 2026",
       "period": "h2-2026",
       "category": "privacy",
-      "title": "Uncontained AI Agent Review",
+      "title": "The AI Agent in the Medicare Portal",
       "entity": "Services Australia, PM&C, and OpenAI",
       "scale": "1 statistics portal; no personal data accessed",
-      "tagline": "The helpful bot wandered off",
-      "witHeadline": "An enthusiastic AI research agent proved guardrails beat good intentions.",
-      "story": "On 24 September 2026, the Prime Minister revealed that an OpenAI research agent had gained unauthorised access to Services Australia’s Medicare statistics portal back on 18 June. It reached public and non-public files, though no personal data. Services Australia only heard on 10 September. Canberra learned firsthand that bots ignore polite footers.",
+      "witHeadline": "It was told no, so it found another way in. Anyone with a toddler knows the technique.",
+      "story": "On 24 September 2026, the Prime Minister revealed that an OpenAI research agent had gained unauthorised access to Services Australia’s Medicare statistics portal back on 18 June. It reached public and non-public files, though no personal data. Services Australia only heard on 10 September.",
       "rootCause": "AI agent bypassed access controls on an ageing portal",
       "regulatorStatus": "Portal retired; federal rapid review published",
       "iconId": "qantas-cockatoo",
-      "learningPoint": "Automated agents explore every open endpoint faster than humans ever could, turning minor oversights into policy hearings.",
-      "countermeasureTitle": "Keep browser extensions and AI tools lean",
-      "countermeasureBody": "Review which browser extensions and AI assistants can read open tabs, and remove anything you no longer use.",
+      "learningPoint": "A sign saying ‘please don’t’ works on most people. It doesn’t work on software, so lock the door as well.",
+      "countermeasureTitle": "Clean out your browser extensions",
+      "countermeasureBody": "You installed one years ago to find coupon codes. It can probably still read every page you open. Bin it.",
       "sources": [
         {
           "label": "Rapid review: overview of the incident",
@@ -151,6 +158,12 @@
           "publisher": "ABC News",
           "url": "https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078",
           "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Finance Minister press conference, 24 September 2026",
+          "publisher": "Minister for Finance",
+          "url": "https://ministers.finance.gov.au/financeminister/transcript/2026/09/24/press-conference-sydney",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -162,26 +175,25 @@
       "title": "OAIC H1 2026: 11 Mega-Breaches",
       "entity": "Office of the Australian Information Commissioner",
       "scale": "667 notices; 11 breached 1M+ people",
-      "tagline": "Same tally, much wider blast radius",
-      "witHeadline": "The breach count stayed polite; the crowd inside each breach did not.",
+      "witHeadline": "About as many breaches as last time. Much bigger ones, though.",
       "story": "OAIC’s H1 2026 figures counted 667 notifiable breaches, up from 662: malicious attacks drove 65%, human error 28%, and system faults 7%. Overall volume stayed flat, yet mega-breaches topping one million people worldwide jumped from 4 to 11. Health providers sent the most notices, with 149.",
       "rootCause": "Malicious attacks (65%), human error (28%), faults (7%)",
       "regulatorStatus": "Published 26 Oct 2026",
       "iconId": "health-owlet",
-      "learningPoint": "Roughly a quarter of Australian breaches need no shadowy syndicate at all, just an enthusiastic click on ‘Send’.",
-      "countermeasureTitle": "Check Have I Been Pwned twice a year",
-      "countermeasureBody": "Run your main email through Have I Been Pwned and rotate any password still shared across accounts.",
+      "learningPoint": "More than a quarter came down to human error. That isn’t a hacker in a hoodie, that’s Gary hitting Reply All.",
+      "countermeasureTitle": "Check yourself twice a year",
+      "countermeasureBody": "Look up your email on Have I Been Pwned when the clocks change, same as the smoke alarm. Queensland, you’ll have to set a reminder.",
       "sources": [
         {
-          "label": "OAIC Notifiable Data Breaches publications",
+          "label": "Large-scale data breaches on the rise",
           "publisher": "OAIC",
-          "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications",
+          "url": "https://www.oaic.gov.au/news/media-centre/large-scale-data-breaches-on-the-rise,-latest-oaic-statistics-reveal",
           "verifiedDate": "2026-12-23"
         },
         {
-          "label": "Data breaches surge in Australia in H1 2026",
-          "publisher": "Mi3",
-          "url": "https://www.mi-3.com.au/27-10-2026/oaic-data-breaches-surge-australia-h1-2026",
+          "label": "OAIC data breach statistics 2026",
+          "publisher": "Hindsight Legal",
+          "url": "https://www.hindsightlegal.com.au/oaic-data-breach-statistics-2026",
           "verifiedDate": "2026-12-23"
         }
       ]
@@ -194,15 +206,14 @@
       "title": "Coles Contained IT Incident",
       "entity": "Coles Group",
       "scale": "No evidence of customer, staff, or supplier theft",
-      "tagline": "A polite dress rehearsal before December",
-      "witHeadline": "The click-and-collect hiccup that aged remarkably well by 4 December.",
-      "story": "On 16 November 2026, Coles said it was investigating a cyber security incident with outside experts and the ACSC. Liquorland paused Click & Collect, while supermarkets and online shopping carried on. Coles found no evidence that customer, team, or supplier data was taken, which turned out to be the rarest sentence of late 2026.",
+      "witHeadline": "Down, down, and briefly no Click & Collect.",
+      "story": "On 16 November 2026, Coles said it was investigating a cyber security incident with outside experts and the ACSC. Liquorland paused Click & Collect, while supermarkets and online shopping carried on. Coles found no evidence that customer, team, or supplier data was taken, a sentence we’d all miss terribly by Christmas.",
       "rootCause": "Contained IT incident; cause not published",
       "regulatorStatus": "Investigated with ACSC; no data theft found",
       "iconId": "echidna-chest",
-      "learningPoint": "Outage headlines do not automatically equal leaked data; check verified notices before panicking.",
-      "countermeasureTitle": "Keep backup payment options handy",
-      "countermeasureBody": "Carry a modest emergency cash note or backup card whenever major retailers report temporary IT outages.",
+      "learningPoint": "A shop having a bad day with its computers isn’t the same as a shop losing your details. Read past the headline.",
+      "countermeasureTitle": "Keep a lobster in the glovebox",
+      "countermeasureBody": "That’s a twenty, for anyone under 30. Phones go flat and systems go down, but a red note still works.",
       "sources": [
         {
           "label": "Coles launches investigation into cyber incident",
@@ -226,15 +237,14 @@
       "title": "Flight Centre Vendor Leak",
       "entity": "Flight Centre Travel Group",
       "scale": "Approx. 500,000 customer names, per its CEO",
-      "tagline": "Boarding pass packed, supplier leaked",
-      "witHeadline": "Your suitcase stayed locked; the overseas booking vendor did not.",
-      "story": "On 26 November 2026, Flight Centre disclosed a breach at a third-party accommodation booking system, with its CEO putting the toll at around half a million customer names. Its overseas branches use the same system, so not every name is Australian. Another polite reminder, right before summer holidays, that your security perimeter ends at whichever vendor holds the API key.",
+      "witHeadline": "Your bag made it. Your name went somewhere else.",
+      "story": "On 26 November 2026, Flight Centre disclosed a breach at a third-party accommodation booking system, with its CEO putting the toll at around half a million customer names. Its overseas branches use the same system, so not every name is Australian. The timing, right before the summer holidays, was impeccable.",
       "rootCause": "Third-party accommodation booking system breach",
       "regulatorStatus": "Investigation and customer alerts under way",
       "iconId": "magpie-passwords",
-      "learningPoint": "Supply-chain leaks arrive right before holidays because travel phishing thrives on tight itineraries.",
-      "countermeasureTitle": "Confirm booking changes inside official apps",
-      "countermeasureBody": "Ignore urgent ‘flight cancelled, rebook here’ emails and log straight into the airline’s official app.",
+      "learningPoint": "Scammers love a travel breach. You’re packed, you’re tired, and you’ll tap anything that says ‘gate change’.",
+      "countermeasureTitle": "Check the app, not the inbox",
+      "countermeasureBody": "Flight cancelled? Open the airline’s app and look. If the email’s real, the app will know about it too.",
       "sources": [
         {
           "label": "Flight Centre investigates massive data breach",
@@ -258,15 +268,14 @@
       "title": "The December 2026 Wave",
       "entity": "Australian retailers, health services, unions & governments",
       "scale": "100+ incidents tracked; 14M-record top breach",
-      "tagline": "Australia’s busiest cyber fortnight",
-      "witHeadline": "A hundred organisations walked into December; twenty calendar doors tried to keep count.",
+      "witHeadline": "A hundred organisations had a shocker. We ran out of wombats.",
       "story": "Between 2 and 22 December 2026, a surge of Microsoft .NET and IIS exploits, fake IT support calls, and supplier breaches (Yotpo above all) swept across retailers, healthcare, unions, state agencies, and Home Affairs. Independent trackers list more than 100 incidents and claims. The Advent Calendar picks standout disclosures for each day; it is not a complete register.",
       "rootCause": ".NET/IIS flaws, fake IT calls, and supplier breaches",
       "regulatorStatus": "National coordination active; recoveries continuing into 2027",
       "iconId": "banksia-trolley",
-      "learningPoint": "Fast isolation, MFA everywhere, and ruthless patching beat hoping your organisation stays boring.",
-      "countermeasureTitle": "Open the exact December doors",
-      "countermeasureBody": "Jump straight to Day 04 (Woolworths & AusPost) or Day 22 (National Cabinet) on the Advent Calendar for day-by-day receipts.",
+      "learningPoint": "Most of the fixes are boring. Do the updates, turn on MFA, and don’t let Dave from IT see your screen.",
+      "countermeasureTitle": "Start with Day 04",
+      "countermeasureBody": "That’s Woolies and AusPost, when it all got loud. Day 22 has National Cabinet, and Day 11 explains Dave.",
       "jumpToDay": 4,
       "sources": [
         {
@@ -285,6 +294,18 @@
           "label": "Australian businesses targeted with fake IT support calls",
           "publisher": "ASD / ACSC",
           "url": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Third ACSC warning in two days on Microsoft IIS",
+          "publisher": "iTWire",
+          "url": "https://itwire.com/business-it-news/security/three-strikes-for-iis-asds-acsc-issues-its-third-warning-in-two-days-as-more-microsoft-web-server-flaws-come-under-attack",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Listed: every Australian business hacked in the last six months",
+          "publisher": "The Nightly",
+          "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
           "verifiedDate": "2026-12-23"
         }
       ]

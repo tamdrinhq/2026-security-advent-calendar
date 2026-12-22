@@ -16,7 +16,7 @@ const GUIDE_PLATES = [
     id: 'credit-freeze',
     num: 'Plate I',
     title: 'The Velvet Credit Freeze',
-    body: 'You cannot stop a lender archiving your old driver’s licence, so make it useless to borrow against. Request a free 21-day credit ban at both Equifax and Experian (illion is incorporated with Experian).',
+    body: 'Some mob still has a scan of the licence you had in 2011. You can’t get it back, but you can make it useless. Ask Equifax and Experian for a free 21-day credit ban (Experian looks after illion now too).',
     links: [
       { label: 'Equifax', url: 'https://www.equifax.com.au/' },
       { label: 'Experian (+ illion)', url: 'https://www.experian.com.au/' }
@@ -26,7 +26,7 @@ const GUIDE_PLATES = [
     id: 'golden-passkey',
     num: 'Plate II',
     title: 'The Golden Passkey',
-    body: 'Your retirement deserves better than a password retired from a 2014 forum. Pair a password manager with passkeys or authenticator-app MFA across email, banking, and super.',
+    body: 'Your super is worth more than your password, which is probably a footy team and a 1. Get a password manager, then turn on passkeys or an authenticator app for email, banking and super.',
     links: [
       { label: 'ASD / ACSC MFA', url: 'https://www.cyber.gov.au/' },
       { label: 'Have I Been Pwned', url: 'https://haveibeenpwned.com/' }
@@ -36,7 +36,7 @@ const GUIDE_PLATES = [
     id: 'mygov-hearth',
     num: 'Plate III',
     title: 'Guarding the myGov Hearth',
-    body: 'Put tax, Medicare, and Centrelink behind myID or passkeys. Despite what your inbox insists, the ATO has never once texted you a friendly sign-in link.',
+    body: 'Put tax, Medicare and Centrelink behind myID or a passkey. The ATO will never text you a friendly link to sign in. The ATO isn’t friendly.',
     links: [
       { label: 'myGov Security', url: 'https://my.gov.au/' },
       { label: 'Services Australia', url: 'https://www.servicesaustralia.gov.au/' }
@@ -46,7 +46,7 @@ const GUIDE_PLATES = [
     id: 'unverified-texts',
     num: 'Plate IV',
     title: 'Quarantining ‘Unverified’ Texts',
-    body: 'Since 1 July 2026, ACMA’s SMS Sender ID Register labels unregistered brand texts ‘Unverified’. Leave them unread, and pick a quirky family code word that no AI voice clone can guess.',
+    body: 'Since 1 July 2026, texts from brands that haven’t registered turn up as ‘Unverified’. Leave them there. Then pick a family code word that an AI doing your nephew’s voice won’t guess.',
     links: [
       { label: 'ACMA Register', url: 'https://www.acma.gov.au/sms-sender-id-register' },
       { label: 'Scamwatch', url: 'https://www.scamwatch.gov.au/' }
@@ -56,7 +56,7 @@ const GUIDE_PLATES = [
     id: 'burner-alias',
     num: 'Plate V',
     title: 'The Burner Alias',
-    body: 'Buying a toaster should not earn you a lifetime of targeted refund scams. Use guest checkout and a spare shopping email alias so retail leaks never reach your real inbox.',
+    body: 'You bought one toaster. You shouldn’t still be hearing about it in 2031. Use guest checkout and a spare email for shopping, so when a shop gets done over, your real inbox doesn’t.',
     links: [
       { label: 'ACSC Phishing Guide', url: 'https://www.cyber.gov.au/' },
       { label: 'OAIC Privacy Rights', url: 'https://www.oaic.gov.au/' }
@@ -66,7 +66,7 @@ const GUIDE_PLATES = [
     id: 'helpdesk-bell',
     num: 'Plate VI',
     title: 'The Helpdesk Bell',
-    body: 'Free, official human help when something actually goes sideways: call IDCARE on 1800 595 160, ReportCyber on 1300 CYBER1, or Services Australia Scams on 1800 941 126.',
+    body: 'When it’s already gone wrong, ring a human. IDCARE is 1800 595 160, ReportCyber is 1300 CYBER1, and the Services Australia scams line is 1800 941 126. It’s free, and it happens to everyone.',
     links: [
       { label: 'IDCARE', url: 'https://www.idcare.org/' },
       { label: 'ReportCyber', url: 'https://www.cyber.gov.au/report-and-recover/report' },
@@ -83,11 +83,11 @@ const CATEGORY_LABELS = {
 };
 
 const POSSUM_FORTUNES = [
-  'Possum counsel: your gate PIN does not belong in pizza notes.',
-  'Possum counsel: if Linkt texts about $2.95, decline politely.',
-  'Possum counsel: update your phone tonight. Attackers skip Boxing Day.',
-  'Possum counsel: a password manager beats a sticky note every time.',
-  'Possum counsel: it is fine to ask why a pub still scans your licence.'
+  'Possum counsel: your gate code does not belong in the pizza delivery notes.',
+  'Possum counsel: if Linkt texts you about $2.95, let them miss you.',
+  'Possum counsel: update your phone tonight. Hackers don’t knock off for Boxing Day.',
+  'Possum counsel: there’s a sticky note under your keyboard. Everyone looks there.',
+  'Possum counsel: you’re allowed to ask why the pub needs to scan your licence.'
 ];
 
 const state = {

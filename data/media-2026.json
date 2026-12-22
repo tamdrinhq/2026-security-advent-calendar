@@ -320,8 +320,8 @@
       "relatedDay": null,
       "relatedWaveId": "oaic-h1-2026",
       "articles": [
-        { "outlet": "OAIC", "title": "OAIC Notifiable Data Breaches publications", "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications" },
-        { "outlet": "Mi3", "title": "Data breaches surge in Australia in H1 2026", "url": "https://www.mi-3.com.au/27-10-2026/oaic-data-breaches-surge-australia-h1-2026" }
+        { "outlet": "OAIC", "title": "Large-scale data breaches on the rise", "url": "https://www.oaic.gov.au/news/media-centre/large-scale-data-breaches-on-the-rise,-latest-oaic-statistics-reveal" },
+        { "outlet": "Hindsight Legal", "title": "OAIC data breach statistics 2026", "url": "https://www.hindsightlegal.com.au/oaic-data-breach-statistics-2026" }
       ]
     },
     {
@@ -358,9 +358,9 @@
       ]
     },
     {
-      "id": "2026-07-acma-optus-court",
-      "dateISO": "2026-07-20",
-      "dateDisplay": "JUL 2026",
+      "id": "2026-07-30-acma-optus-court",
+      "dateISO": "2026-07-30",
+      "dateDisplay": "30 JUL 2026",
       "period": "h2-2026",
       "category": "regulator",
       "badgeLabel": "Federal Court",
@@ -370,7 +370,8 @@
       "relatedDay": null,
       "relatedWaveId": "acma-optus-court-2026",
       "articles": [
-        { "outlet": "ACMA", "title": "ACMA takes Optus Mobile to court", "url": "https://www.acma.gov.au/news/2026-07/acma-takes-optus-mobile-court-over-september-2025-triple-zero-outage" }
+        { "outlet": "Mediaweek", "title": "ACMA takes Optus to court over Triple Zero outage", "url": "https://www.mediaweek.com.au/acma-takes-optus-mobile-to-court-over-september-2025-triple-zero-outage" },
+        { "outlet": "Yahoo News (AAP)", "title": "Optus taken to court after triple-0 outage", "url": "https://au.news.yahoo.com/optus-taken-court-triple-0-004238228.html" }
       ]
     },
     {
@@ -386,7 +387,7 @@
       "relatedDay": null,
       "relatedWaveId": "acma-sms-register-2026",
       "articles": [
-        { "outlet": "ACMA", "title": "ACMA SMS Sender ID Register", "url": "https://www.acma.gov.au/sms-sender-id-register" },
+        { "outlet": "ACMA", "title": "About the SMS Sender ID Register", "url": "https://www.acma.gov.au/about-register" },
         { "outlet": "NASC", "title": "Targeting Scams report, March 2026", "url": "https://www.nasc.gov.au/system/files/targeting-scams-report-2025.pdf" }
       ]
     },
@@ -403,7 +404,8 @@
       "relatedDay": null,
       "relatedWaveId": "bunnings-art-2026",
       "articles": [
-        { "outlet": "OAIC", "title": "OAIC statement on ART Bunnings decision", "url": "https://www.oaic.gov.au/newsroom/oaic-statement-on-administrative-review-tribunals-bunnings-decision" }
+        { "outlet": "Clayton Utz", "title": "Bunnings appeal on facial recognition: key takeaways", "url": "https://www.claytonutz.com/insights/2026/february/bunnings-wins-appeal-on-facial-recognition-technology-key-takeaways-for-businesses-and-privacy-law" },
+        { "outlet": "Cyber Law Watch", "title": "Mixed blessings: the Bunnings decision", "url": "https://www.cyberlawwatch.com/2026/02/09/mixed-blessings-decision-on-appeal-by-bunnings-against-privacy-commissioners-determination-re-the-use-of-facial-recognition-technology/" }
       ]
     }
   ]
