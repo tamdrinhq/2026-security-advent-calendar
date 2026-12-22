@@ -8,7 +8,7 @@
   <text x="64" y="144" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#eb8a8e">01 AUDITED DATA</text>
   <text x="64" y="170" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#f6efe0">31 December Days</text>
   <text x="64" y="196" font-family="system-ui, sans-serif" font-size="12" fill="#d8cfbd">20 incidents, 2 postcards</text>
-  <text x="64" y="216" font-family="system-ui, sans-serif" font-size="12" fill="#d8cfbd">9 sealed + 9 Wave items</text>
+  <text x="64" y="216" font-family="system-ui, sans-serif" font-size="12" fill="#d8cfbd">9 sealed + 21 Wave items</text>
   <text x="64" y="236" font-family="system-ui, sans-serif" font-size="12" fill="#a89e8b">data/incidents.json</text>
 
   <path d="M236 182h34m-8-7l8 7-8 7" fill="none" stroke="#c99f50" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>

@@ -34,7 +34,19 @@ const DOOR_ART_MAP = {
   'emu-cctv': 'assets/medieval/doors/day-19.jpg',
   'wreath-today': 'assets/medieval/doors/day-20.jpg',
   'lyrebird-ministry': 'assets/medieval/doors/day-21.jpg',
-  'wombat-padlock': 'assets/medieval/doors/postcard-wombat.jpg'
+  'wombat-padlock': 'assets/medieval/doors/postcard-wombat.jpg',
+  'wave-vic-education': 'assets/medieval/wave/vic-education.jpg',
+  'wave-youx': 'assets/medieval/wave/youx.jpg',
+  'wave-viq-courts': 'assets/medieval/wave/viq-courts.jpg',
+  'wave-nsw-treasury': 'assets/medieval/wave/nsw-treasury.jpg',
+  'wave-canvas-qlearn': 'assets/medieval/wave/canvas-qlearn.jpg',
+  'wave-mackay-sugar': 'assets/medieval/wave/mackay-sugar.jpg',
+  'wave-lifeline': 'assets/medieval/wave/lifeline.jpg',
+  'wave-partnered-health': 'assets/medieval/wave/partnered-health.jpg',
+  'wave-napoleon-perdis': 'assets/medieval/wave/napoleon-perdis.jpg',
+  'wave-doordash': 'assets/medieval/wave/doordash.jpg',
+  'wave-health-aged-care': 'assets/medieval/wave/health-aged-care.jpg',
+  'wave-corrective-services-nsw': 'assets/medieval/wave/corrective-services-nsw.jpg'
 };
 
 const GUIDE_ART_MAP = {

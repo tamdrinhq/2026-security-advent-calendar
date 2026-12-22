@@ -175,12 +175,19 @@ for (const d of cal.days) {
 }
 for (const e of media.entries) {
   if (e.relatedDay && !openDays.has(e.relatedDay)) fail(`Media "${e.id}" links to unopened Day ${e.relatedDay}`);
-  if (e.relatedDay && Number(e.dateISO.slice(8)) !== e.relatedDay) fail(`Media "${e.id}" is dated ${e.dateISO} but links to Day ${e.relatedDay}`);
+  // A follow-up reports later news about an earlier door; everything else links to its own date
+  const day = Number(e.dateISO.slice(8));
+  if (e.relatedDay && (!e.dateISO.startsWith('2026-12-') || (e.followUp ? day <= e.relatedDay : day !== e.relatedDay))) fail(`Media "${e.id}" is dated ${e.dateISO} but links to Day ${e.relatedDay}`);
+  // The December filter reads the period, so it has to agree with the date
+  if (e.dateISO.startsWith('2026-12-') !== (e.period === 'dec2026')) fail(`Media "${e.id}" has period "${e.period}" but is dated ${e.dateISO}`);
   if (e.relatedWaveId && !wave.entries.some((w) => w.id === e.relatedWaveId)) fail(`Media "${e.id}" links to unknown Wave item ${e.relatedWaveId}`);
   // A quiet-day postcard cannot sit beside a breach reported for the same date
   if (e.dateISO.startsWith('2026-12-') && openDays.get(Number(e.dateISO.slice(8)))?.status === 'postcard') {
     fail(`Media "${e.id}" reports an incident on a postcard day`);
   }
+}
+for (const [day, door] of openDays) {
+  if (door.status === 'openable' && !media.entries.some((e) => e.relatedDay === day && !e.followUp)) fail(`Day ${day} has no Media Archives entry`);
 }
 for (const w of wave.entries) {
   if (w.jumpToDay && !openDays.has(w.jumpToDay)) fail(`Wave "${w.id}" links to unopened Day ${w.jumpToDay}`);

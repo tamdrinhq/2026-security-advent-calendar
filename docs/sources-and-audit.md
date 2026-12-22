@@ -4,8 +4,8 @@
 **Scope:** Strictly **2026** across the entire application.
 
 1. **Tab I (Advent Calendar, `data/incidents.json`):** Exact-date December 2026 doors (`20` incident days, `2` printable breach-free Style A holiday postcards, `9` wax-sealed future days from `23–31 Dec`).
-2. **Tab II (The 2026 Wave, `data/wave-2026.json`):** `9` major 2026 incidents, court rulings, and regulator milestones outside individual December doors.
-3. **Tab III (Media Archives, `data/media-2026.json`):** `24` strictly 2026 public reporting, ASX, and regulator entries.
+2. **Tab II (The 2026 Wave, `data/wave-2026.json`):** `21` major 2026 incidents, court rulings, and regulator milestones outside individual December doors.
+3. **Tab III (Media Archives, `data/media-2026.json`):** `55` strictly 2026 public reporting, ASX, and regulator entries.
 
 ## Editorial & Legal Guardrails
 

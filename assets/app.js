@@ -460,7 +460,7 @@ function renderWave() {
   }
 
   grid.innerHTML = items.map((e) => {
-    const catLabel = CATEGORY_LABELS[e.category] || e.category;
+    const catLabel = e.categoryLabel || CATEGORY_LABELS[e.category] || e.category;
     return `
       <article class="wave-card">
         <div class="wave-card-top">
@@ -507,7 +507,7 @@ function openWaveDossier(waveId) {
   dialog.classList.remove('is-postcard-dialog');
   setPostcardPage(false);
 
-  const catLabel = CATEGORY_LABELS[item.category] || item.category;
+  const catLabel = item.categoryLabel || CATEGORY_LABELS[item.category] || item.category;
   body.innerHTML = `
     <div class="dossier-inner">
       <div class="dossier-ribbon">The 2026 Wave, ${esc(item.dateLabel)}</div>

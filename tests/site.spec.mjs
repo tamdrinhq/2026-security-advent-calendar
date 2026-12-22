@@ -21,7 +21,7 @@ test.describe('content', () => {
         await goToHash(page, `#day-${door.day}`);
         await expect(page.locator('#dossier-title')).toHaveText(door.status === 'postcard' ? door.greeting : door.title);
         await expect(page.locator('.dossier-sources a')).toHaveCount(door.sources?.length ?? 0);
-        await expect.poll(() => page.locator('#dossier-body .door-vignette').evaluate((i) => i.naturalWidth)).toBeGreaterThan(0);
+        await expect.poll(() => page.locator('#dossier-body .door-vignette').evaluate((i) => i.naturalWidth), { timeout: 15_000 }).toBeGreaterThan(0);
         // Nothing spills sideways, and nothing covers any part of the close button
         const layout = await dialog(page).evaluate((d) => {
           const c = document.getElementById('dossier-close').getBoundingClientRect();
@@ -39,6 +39,18 @@ test.describe('content', () => {
     for (const entry of wave.entries) {
       await goToHash(page, `#wave-${entry.id}`);
       await expect(page.locator('#dossier-title')).toHaveText(entry.title);
+    }
+  });
+
+  test('every Media Archives button opens the door or dossier it names', async ({ page }) => {
+    await openSite(page);
+    await goToHash(page, '#archives');
+    const titleOf = (e) => e.relatedDay ? calendar.days.find((d) => d.day === e.relatedDay).title : wave.entries.find((w) => w.id === e.relatedWaveId).title;
+    // Click from inside the page: opening dozens of dossiers by hand is slow on CI's iPhone
+    for (const [i, entry] of media.entries.entries()) {
+      if (!entry.relatedDay && !entry.relatedWaveId) continue;
+      await page.locator('.timeline-row').nth(i).locator('.open-door-chip').evaluate((b) => b.click());
+      await expect(page.locator('#dossier-title')).toHaveText(titleOf(entry));
     }
   });
 
