@@ -2,7 +2,7 @@
   "meta": {
     "title": "2026 Australian Security Media Archive",
     "year": 2026,
-    "lastAudited": "2026-12-22",
+    "lastAudited": "2026-12-23",
     "scope": "Publicly reported 2026 Australian cyber incidents, ASX disclosures, and regulator updates."
   },
   "entries": [
@@ -13,100 +13,149 @@
       "period": "dec2026",
       "category": "breach",
       "badgeLabel": "National Cabinet & Breaches",
-      "headline": "Emergency National Cabinet as Qld Health, JB Hi-Fi & State Trustees Disclose Leaks",
-      "summary": "First Ministers convened as ASD reported 1,089 incidents since July (+70% year on year) and Minister Tony Burke warned of an AI-fuelled second wave of holiday scams. Queensland Health confirmed a third-party Maple platform leak (28,965 individuals, 6,841 businesses; no clinical files) alongside vendor breach notices from JB Hi-Fi and State Trustees Victoria.",
-      "affected": "28,965 Qld Health + JB Hi-Fi & State Trustees",
+      "headline": "National Cabinet Meets as nib, Qld Health & JB Hi-Fi Disclose Breaches",
+      "summary": "First Ministers met as ASD reported 1,089 incident reports since July, up 70% on last year. Insurer nib said details of about 60,000 policyholders were accessed. Queensland Health confirmed a breach of its third-party Maple platform (28,965 people, 6,841 businesses), alongside notices from JB Hi-Fi and State Trustees Victoria.",
+      "affected": "60,000 nib, 28,965 Qld Health & JB Hi-Fi",
       "relatedDay": 22,
       "articles": [
-        { "outlet": "PM.gov.au", "title": "National Cabinet cyber security update", "url": "https://www.pm.gov.au/" },
-        { "outlet": "The Guardian", "title": "National Cabinet & 22 Dec breach coverage", "url": "https://www.theguardian.com/australia-news" },
-        { "outlet": "ASD / ACSC", "title": "Holiday cyber readiness & alerts", "url": "https://www.cyber.gov.au/" },
-        { "outlet": "Queensland Health", "title": "Public notices & updates", "url": "https://www.health.qld.gov.au/" }
+        { "outlet": "PM.gov.au", "title": "Meeting of National Cabinet, 22 December 2026", "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026" },
+        { "outlet": "AOL (The Guardian)", "title": "Albanese warns after 70% rise in cyber-attacks", "url": "https://www.aol.co.uk/articles/protect-yourself-online-albanese-warns-031026000.html" },
+        { "outlet": "WTBX (Reuters)", "title": "nib probes unauthorised access to member data", "url": "https://wtbx.com/2026/12/22/australian-insurer-nib-probes-unauthorised-access-to-member-data/" },
+        { "outlet": "Intelligent CIO", "title": "Queensland Health confirms data breach", "url": "https://www.intelligentcio.com/apac/2026/12/22/queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/" },
+        { "outlet": "iPCRiME", "title": "JB Hi-Fi notifies customers after Bazaarvoice breach", "url": "https://www.ipcrime.com/2026/12/22/australia-jb-hi-fi-bazaarvoice-customer-review-data-notice-december-2026" }
       ]
     },
     {
-      "id": "2026-12-20-home-affairs-kmart-aldi",
-      "dateISO": "2026-12-20",
-      "dateDisplay": "20–21 DEC 2026",
+      "id": "2026-12-21-rolex-ikea-guess-dicker",
+      "dateISO": "2026-12-21",
+      "dateDisplay": "21 DEC 2026",
       "period": "dec2026",
       "category": "breach",
-      "badgeLabel": "Federal & Retail",
-      "headline": "Home Affairs Shuts Non-Core Portals; Kmart & Aldi Respond",
-      "summary": "Home Affairs paused non-core public forms after a discrete incident, Kmart confirmed Yotpo exposed customer order details (no passwords or cards), and Aldi contained an internal supplier incident with no customer leak.",
-      "affected": "Home Affairs, Kmart & Aldi",
-      "relatedDay": 20,
+      "badgeLabel": "Retail & IT Supply",
+      "headline": "Rolex, IKEA, GUESS & Dicker Data Notify Customers and Partners",
+      "summary": "Rolex Australia, IKEA Australia, and GUESS Australia warned customers about data taken from parent or supplier systems. Dicker Data said stolen credentials were used against partners’ Microsoft environments.",
+      "affected": "Retail customers & IT partners",
+      "relatedDay": 21,
       "articles": [
-        { "outlet": "Home Affairs", "title": "Official Home Affairs updates", "url": "https://www.homeaffairs.gov.au/" },
-        { "outlet": "The Guardian", "title": "Weekend cyber wave coverage", "url": "https://www.theguardian.com/australia-news" },
-        { "outlet": "iTnews", "title": "Kmart, Aldi & Home Affairs reporting", "url": "https://www.itnews.com.au/" },
-        { "outlet": "ASD / ACSC", "title": "Active alerts & guidance", "url": "https://www.cyber.gov.au/" }
+        { "outlet": "DMARGE", "title": "Rolex Australia data breach", "url": "https://dmarge.com/watches/rolex-australia-data-breach" },
+        { "outlet": "iPCRiME", "title": "IKEA customer data downloaded from Yotpo", "url": "https://www.ipcrime.com/data-breach/ikea-ingka-group" },
+        { "outlet": "GUESS Australia", "title": "GUESS Australia customer update", "url": "https://guessau.zendesk.com/hc/en-us/articles/18804104706831-Cyber-incident-an-update-for-our-customers" },
+        { "outlet": "Dicker Data", "title": "Dicker Data cyber security incident update", "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update" }
       ]
     },
     {
-      "id": "2026-12-18-yotpo-bazaarvoice",
+      "id": "2026-12-20-home-affairs-aldi",
+      "dateISO": "2026-12-20",
+      "dateDisplay": "19–20 DEC 2026",
+      "period": "dec2026",
+      "category": "outage",
+      "badgeLabel": "Precautionary Shutdown",
+      "headline": "Home Affairs Takes Forms Offline; Aldi Reports Internal Incident",
+      "summary": "Home Affairs took some public forms and portals offline after a cyber incident and has not said whether data was accessed. A day earlier, Aldi reported an incident in internal and supplier systems, with no customer data affected.",
+      "affected": "Home Affairs & Aldi",
+      "relatedDay": 20,
+      "articles": [
+        { "outlet": "ABC News", "title": "Home Affairs hit by cyber attack on online services", "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296" },
+        { "outlet": "Aus Cyber Security Magazine", "title": "Home Affairs incident forces services offline", "url": "https://australiancybersecuritymagazine.com.au/home-affairs-cyber-incident-forces-government-services-offline/" },
+        { "outlet": "SBS News", "title": "Aldi confirms supplier system incident", "url": "https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8" }
+      ]
+    },
+    {
+      "id": "2026-12-18-yotpo-retail",
       "dateISO": "2026-12-18",
       "dateDisplay": "18 DEC 2026",
       "period": "dec2026",
       "category": "breach",
       "badgeLabel": "Supply-Chain Breach",
-      "headline": "Yotpo & Bazaarvoice Leaks Ripple Across Retail",
-      "summary": "Review platforms exposed names, emails, and order histories across brands including Kmart, Officeworks, David Jones, and Bonds, with no passwords or payment cards affected.",
-      "affected": "Dozens of AU retail brands",
+      "headline": "Yotpo Breach Ripples Across Retail",
+      "summary": "A breach at review platform Yotpo exposed names, emails, and order details from at least 68 Australian retailers, including Kmart, Bonds, and David Jones, with no passwords or payment cards reported.",
+      "affected": "68+ AU retail brands",
       "relatedDay": 18,
       "articles": [
-        { "outlet": "IDCARE", "title": "Breach support & phishing advisories", "url": "https://www.idcare.org/" },
-        { "outlet": "ASD / ACSC", "title": "Scam & phishing alerts", "url": "https://www.cyber.gov.au/" },
-        { "outlet": "ABC News", "title": "Australian retail cyber coverage", "url": "https://www.abc.net.au/news" }
+        { "outlet": "The Nightly", "title": "Listed: every Australian business hacked in the last six months", "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109" },
+        { "outlet": "Bushletter", "title": "Kmart customer details accessed through Yotpo", "url": "https://www.bushletter.com/intruders-access-kmart-shoppers-emails-and-order-details/" }
       ]
     },
     {
-      "id": "2026-12-17-racgp-health-wave",
+      "id": "2026-12-17-racgp-unions",
       "dateISO": "2026-12-17",
       "dateDisplay": "17 DEC 2026",
       "period": "dec2026",
       "category": "breach",
-      "badgeLabel": "Healthcare Alert",
-      "headline": "RACGP Issues National Cyber Warning to GPs",
-      "summary": "The College warned practices nationwide as secondary healthcare-linked exposures rippled across hospitals and regional clinics.",
-      "affected": "Medical practices nationwide",
+      "badgeLabel": "Unions & Health",
+      "headline": "Unions Warn Members as GPs Are Told to Tighten Up",
+      "summary": "Several unions, including Professionals Australia and the WA branch of ANMF, told members of breaches through an outside provider. The RACGP’s newsGP published a cyber warning for general practices.",
+      "affected": "Union members & medical practices",
       "relatedDay": 17,
       "articles": [
-        { "outlet": "RACGP", "title": "GP cyber security guidance", "url": "https://www.racgp.org.au/" },
-        { "outlet": "OAIC", "title": "Health sector NDB guidance", "url": "https://www.oaic.gov.au/" },
-        { "outlet": "ABC News", "title": "Healthcare wave reporting", "url": "https://www.abc.net.au/news" }
+        { "outlet": "Trust Nothing", "title": "Four unions tell members of supplier breaches", "url": "https://trustnothing.au/blog/unions-shared-provider-december-2026" },
+        { "outlet": "Cyber Daily", "title": "Professionals Australia informs members of data breach", "url": "https://www.cyberdaily.au/security/14603-exclusive-stem-union-professionals-australia-informs-members-of-data-breach" },
+        { "outlet": "RACGP newsGP", "title": "Spate of cyber-attacks prompts warning to GPs", "url": "https://www1.racgp.org.au/newsgp/professional/spate-of-cyber-attacks-prompts-warning-to-gps" }
       ]
     },
     {
-      "id": "2026-12-15-origin-pm-ai",
+      "id": "2026-12-16-origin-two-incidents",
+      "dateISO": "2026-12-16",
+      "dateDisplay": "14–16 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Energy",
+      "headline": "Origin Discloses Two Separate Incidents in Three Days",
+      "summary": "Origin Energy took its subsidiary 1Bill offline on 14 December, then disclosed unauthorised access to its own customer portal on 16 December. Both are separate from its July breach.",
+      "affected": "Origin & 1Bill customers",
+      "relatedDay": 16,
+      "articles": [
+        { "outlet": "ASX / Origin Energy", "title": "1Bill investigating cyber security incident (ASX)", "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077szg01ttlq1v.pdf" },
+        { "outlet": "BreachNews", "title": "Origin discloses customer portal incident", "url": "https://breachnews.com/breaches/origin-energy-customer-portal-cyber-incident/" }
+      ]
+    },
+    {
+      "id": "2026-12-15-nsw-agencies",
       "dateISO": "2026-12-15",
       "dateDisplay": "15 DEC 2026",
       "period": "dec2026",
       "category": "breach",
-      "badgeLabel": "Corporate & Policy",
-      "headline": "Origin Energy Named as PM Presses AI Labs on Defence",
-      "summary": "Origin Energy joined December’s corporate disclosures while the Prime Minister pressed major AI firms on automated-threat guardrails.",
-      "affected": "Energy & AI policy",
+      "badgeLabel": "State Government",
+      "headline": "Three NSW Agencies Disclose Separate Incidents",
+      "summary": "Legal Aid NSW’s breach was declared a major incident, TAFE NSW confirmed details of about 1,600 students and staff were accessed, and NSW Police reported a breach at a website provider.",
+      "affected": "Legal Aid NSW, TAFE NSW & NSW Police",
       "relatedDay": 15,
       "articles": [
-        { "outlet": "The Guardian", "title": "Australia cyber wave & summit reporting", "url": "https://www.theguardian.com/australia-news" },
-        { "outlet": "ASD / ACSC", "title": "AI-enabled cyber threat guidance", "url": "https://www.cyber.gov.au/" }
+        { "outlet": "ABC News", "title": "Cyber incidents hit Legal Aid NSW, TAFE and a NSW Police website", "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112" }
       ]
     },
     {
       "id": "2026-12-14-monash-ivf-woolworths-asx",
       "dateISO": "2026-12-14",
-      "dateDisplay": "14 DEC 2026",
+      "dateDisplay": "13–14 DEC 2026",
       "period": "dec2026",
       "category": "breach",
       "badgeLabel": "Data Leak & ASX",
-      "headline": "Monash IVF Injunction & Woolworths’ $180M Hit",
-      "summary": "Monash IVF won an urgent NSW Supreme Court injunction after patient files surfaced online, while Woolworths disclosed an estimated $180 million sales impact from its shutdown.",
-      "affected": "18,000+ patients and $180M impact",
+      "headline": "Monash IVF Data Published & Woolworths’ $180M Hit",
+      "summary": "Stolen Monash IVF data appeared online on 13 December despite a court injunction won two days earlier. Woolworths then put its sales impact at about $180 million, as the Prime Minister pressed AI chiefs on cyber defence in Miami.",
+      "affected": "Monash IVF patients and $180M impact",
       "relatedDay": 14,
       "articles": [
-        { "outlet": "Monash IVF", "title": "Official patient & court injunction notice", "url": "https://www.monashivfgroup.com.au/" },
-        { "outlet": "The Guardian", "title": "December 2026 cyber fallout coverage", "url": "https://www.theguardian.com/australia-news" },
-        { "outlet": "The New Daily", "title": "Monash IVF & AusPost dark-web reports", "url": "https://www.thenewdaily.com.au/" }
+        { "outlet": "Monash IVF Group", "title": "Statement from Monash IVF", "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/" },
+        { "outlet": "Yahoo Finance", "title": "Woolworths online shopping remains shut, A$180M sales impact", "url": "https://finance.yahoo.com/technology/ai/articles/woolworths-says-online-shopping-remains-000602640.html" },
+        { "outlet": "ABC News", "title": "Prime Minister presses AI chiefs in Miami", "url": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640" }
+      ]
+    },
+    {
+      "id": "2026-12-12-tas-qld-government",
+      "dateISO": "2026-12-12",
+      "dateDisplay": "12 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "State Government",
+      "headline": "Tasmania and Queensland Agencies Report Weekend Incidents",
+      "summary": "Tasmania isolated a hacked internal system, Energy Queensland’s Yurika lost a meter data platform, and Queensland’s rural development authority said 12 profiles were accessed.",
+      "affected": "Tas Government, Yurika & QRIDA",
+      "relatedDay": 12,
+      "articles": [
+        { "outlet": "ABC News", "title": "Tasmanian Government IT system hacked", "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074" },
+        { "outlet": "Queensland Government", "title": "Queensland Government cyber response", "url": "https://www.cdsb.qld.gov.au/news/cyber-response" },
+        { "outlet": "ABC News", "title": "Victims’ and witnesses’ information accessed in Justice Department scam", "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478" }
       ]
     },
     {
@@ -116,30 +165,31 @@
       "period": "dec2026",
       "category": "regulator",
       "badgeLabel": "National Alert",
-      "headline": "Federal Crisis Meetings & ASD Exploitation Alerts",
-      "summary": "Canberra convened major retailers while ASD warned of active, AI-accelerated exploitation across exposed enterprise software.",
-      "affected": "30–60+ targeted entities",
+      "headline": "ASD Issues Critical Alerts as Federal Register Is Breached",
+      "summary": "ASD warned of an actively exploited .NET flaw and fake IT support calls on Teams. The Attorney-General’s Department disclosed a breach of its Family Dispute Resolution Register.",
+      "affected": "All Australian organisations",
       "relatedDay": 10,
       "articles": [
-        { "outlet": "ASD / ACSC", "title": "Active alerts & advisories", "url": "https://www.cyber.gov.au/" },
-        { "outlet": "The Guardian", "title": "Federal crisis response coverage", "url": "https://www.theguardian.com/australia-news" }
+        { "outlet": "ASD / ACSC", "title": "Australian businesses targeted with fake IT support calls", "url": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls" },
+        { "outlet": "iTWire", "title": "Third ACSC warning in two days on Microsoft IIS", "url": "https://itwire.com/business-it-news/security/three-strikes-for-iis-asds-acsc-issues-its-third-warning-in-two-days-as-more-microsoft-web-server-flaws-come-under-attack" },
+        { "outlet": "Aus Cyber Security Magazine", "title": "Attorney-General’s Department confirms register breach", "url": "https://australiancybersecuritymagazine.com.au/attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register/" }
       ]
     },
     {
-      "id": "2026-12-09-black-tuesday-nab-bunnings",
+      "id": "2026-12-09-nab-bunnings",
       "dateISO": "2026-12-09",
       "dateDisplay": "9 DEC 2026",
       "period": "dec2026",
       "category": "outage",
       "badgeLabel": "DDoS (No Leak)",
-      "headline": "‘Black Tuesday’: NAB DDoS Outage & Bunnings Disclosure",
-      "summary": "NAB suffered a temporary DDoS outage with zero customer data stolen; Bunnings, Megaport, and Queensland Justice reported separate incidents the same day.",
-      "affected": "NAB (outage only) & 70k+ Bunnings",
+      "headline": "NAB DDoS Outage & Bunnings Intrusion",
+      "summary": "NAB suffered an hours-long DDoS outage with no evidence customer data was compromised. Separately, Bunnings identified access to about 70,000 customer and supplier records, and Queensland Justice staff fell for a fake IT call.",
+      "affected": "NAB (outage only) & 70k Bunnings",
       "relatedDay": 9,
       "articles": [
-        { "outlet": "NAB", "title": "Official NAB status & DDoS statement", "url": "https://www.nab.com.au/" },
-        { "outlet": "Bunnings", "title": "Bunnings official customer notice", "url": "https://www.bunnings.com.au/" },
-        { "outlet": "The Guardian", "title": "9 Dec wave coverage", "url": "https://www.theguardian.com/australia-news" }
+        { "outlet": "ABC News", "title": "Cyber attack behind NAB online banking outage", "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196" },
+        { "outlet": "iTnews", "title": "Bunnings hack hit more systems in ecommerce stack", "url": "https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099" },
+        { "outlet": "ABC News", "title": "Victims’ and witnesses’ information accessed in Justice Department scam", "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478" }
       ]
     },
     {
@@ -147,15 +197,47 @@
       "dateISO": "2026-12-08",
       "dateDisplay": "8 DEC 2026",
       "period": "dec2026",
-      "category": "outage",
-      "badgeLabel": "Shutdown",
-      "headline": "Woolworths Pauses Online Shopping Across Group",
-      "summary": "Proactive e-commerce shutdowns hit Woolworths, BIG W, and Milkrun across Australia and New Zealand ahead of peak Christmas trading.",
-      "affected": "AU & NZ online retail",
+      "category": "breach",
+      "badgeLabel": "Shutdown & Breach",
+      "headline": "Woolworths Pauses Online Shopping as AusPost Confirms Breach",
+      "summary": "Woolworths shut online shopping in Australia and New Zealand after possible unauthorised activity in more systems. Australia Post confirmed a breach affecting about 5 million customers.",
+      "affected": "AU & NZ online retail; 5M AusPost",
       "relatedDay": 8,
       "articles": [
-        { "outlet": "ABC News", "title": "Woolworths outage & supply coverage", "url": "https://www.abc.net.au/news" },
-        { "outlet": "The Guardian", "title": "Christmas supply-chain disruption", "url": "https://www.theguardian.com/australia-news" }
+        { "outlet": "Woolworths Group", "title": "Woolworths Group cyber incident page", "url": "https://www.woolworthsgroup.com.au/au/en/cyber-incident.html" },
+        { "outlet": "ABC News", "title": "Australia Post hack exposes data of 5 million Australians", "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284" },
+        { "outlet": "Australia Post", "title": "Australia Post statement on cyber security incident", "url": "https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident" }
+      ]
+    },
+    {
+      "id": "2026-12-07-bendigo-health",
+      "dateISO": "2026-12-07",
+      "dateDisplay": "7 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Healthcare",
+      "headline": "Bendigo Health Confirms Unauthorised Access",
+      "summary": "The regional Victorian health service said internal information was accessed, with patient care unaffected and the extent still being investigated.",
+      "affected": "Extent under investigation",
+      "relatedDay": 7,
+      "articles": [
+        { "outlet": "Bendigo Health", "title": "Bendigo Health incident statement (7 Dec 2026)", "url": "https://bendigohealth.org.au/news/page/2849" }
+      ]
+    },
+    {
+      "id": "2026-12-05-petsure-village-roadshow",
+      "dateISO": "2026-12-05",
+      "dateDisplay": "5 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Supplier Breach",
+      "headline": "PetSure & Village Roadshow Theme Parks Notify Customers",
+      "summary": "PetSure reported access to a small share of veterinary documents in portal storage, and Village Roadshow said ticketing provider accesso exposed customer contact details.",
+      "affected": "Pet insurance & theme park customers",
+      "relatedDay": 5,
+      "articles": [
+        { "outlet": "PetSure", "title": "PetSure cyber incident notice", "url": "https://petsure.com.au/petsure-cyber-incident/" },
+        { "outlet": "Australasian Leisure Management", "title": "Village Roadshow Theme Parks confirms accesso exposure", "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident" }
       ]
     },
     {
@@ -165,30 +247,30 @@
       "period": "dec2026",
       "category": "breach",
       "badgeLabel": "Mega Breach",
-      "headline": "Woolworths 14M Rewards & AusPost 5M Exposure",
-      "summary": "Woolworths notified about 14 million Everyday Rewards members (no cards or passwords); Australia Post flagged test-system access affecting over 5 million customers and between 335,000 and 388,000 staff.",
-      "affected": "14M Rewards & 5M+ AusPost",
+      "headline": "Woolworths Discloses Access to 14M-Record Database",
+      "summary": "Woolworths said criminals accessed a customer database of about 14 million records (no payment cards or passwords). Australia Post detected its own intrusion the same day.",
+      "affected": "14M Woolworths records",
       "relatedDay": 4,
       "articles": [
-        { "outlet": "The Guardian", "title": "Woolworths & AusPost breach reporting", "url": "https://www.theguardian.com/australia-news" },
-        { "outlet": "ABC News", "title": "Customer & staff disclosure summary", "url": "https://www.abc.net.au/news" },
-        { "outlet": "ASD / ACSC", "title": "Phishing defence after breaches", "url": "https://www.cyber.gov.au/" }
+        { "outlet": "The Register", "title": "Woolworths suspends loyalty program (4 Dec 2026)", "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540" },
+        { "outlet": "Woolworths Group", "title": "Woolworths Group cyber incident page", "url": "https://www.woolworthsgroup.com.au/au/en/cyber-incident.html" },
+        { "outlet": "ABC News", "title": "Australia Post hack exposes data of 5 million Australians", "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284" }
       ]
     },
     {
-      "id": "2026-12-01-dan-murphys-regis",
-      "dateISO": "2026-12-01",
-      "dateDisplay": "1–2 DEC 2026",
+      "id": "2026-12-03-dan-murphys",
+      "dateISO": "2026-12-03",
+      "dateDisplay": "3 DEC 2026",
       "period": "dec2026",
       "category": "breach",
       "badgeLabel": "Data Breach",
-      "headline": "My Dan’s & Regis Healthcare Open the December Wave",
-      "summary": "Endeavour Group flagged under 0.5% of My Dan’s loyalty records alongside system-access notices from Regis Healthcare and Monash IVF.",
-      "affected": "My Dan’s subset & aged care",
-      "relatedDay": 2,
+      "headline": "My Dan’s Opens the December Wave",
+      "summary": "Endeavour Group disclosed that fewer than 0.5% of My Dan’s loyalty members may have had personal information accessed. Regis Healthcare and Monash IVF disclosures followed within a day.",
+      "affected": "My Dan’s subset",
+      "relatedDay": 3,
       "articles": [
-        { "outlet": "The Guardian", "title": "Early December corporate breaches", "url": "https://www.theguardian.com/australia-news" },
-        { "outlet": "OAIC", "title": "Notifiable Data Breaches info", "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches" }
+        { "outlet": "Cyber Daily", "title": "Dan Murphy’s confirms data breach", "url": "https://www.cyberdaily.au/security/14535-teetotalled-dan-murphy-s-confirms-data-breach-impacting-thousands-of-customers" },
+        { "outlet": "The Star (Reuters)", "title": "Australian cyber breaches mount in 2026", "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/factbox-australian-cyber-breaches-mount-in-2026" }
       ]
     },
     {
@@ -199,13 +281,13 @@
       "category": "breach",
       "badgeLabel": "Vendor Leak",
       "headline": "Flight Centre Flags 500k Names via Booking Vendor",
-      "summary": "An overseas third-party booking platform exposed roughly 500,000 customer names before the summer holiday rush.",
+      "summary": "A third-party accommodation booking system exposed roughly 500,000 customer names, per Flight Centre’s CEO, before the summer holiday rush.",
       "affected": "500,000 names",
       "relatedDay": null,
       "relatedWaveId": "flight-centre-2026",
       "articles": [
-        { "outlet": "UpGuard", "title": "Australian breach tracking summary", "url": "https://www.upguard.com/" },
-        { "outlet": "ABC News", "title": "Australian travel & cyber news", "url": "https://www.abc.net.au/news" }
+        { "outlet": "ACS Information Age", "title": "Flight Centre investigates massive data breach", "url": "https://ia.acs.org.au/article/2026/flight-centre-investigates-massive-data-breach.html" },
+        { "outlet": "Cyber Daily", "title": "Flight Centre discloses data breach", "url": "https://cyberdaily.au/security/14501-hacked-flight-centre-travel-group-discloses-data-breach-significant-number-of-customers-impacted" }
       ]
     },
     {
@@ -217,46 +299,62 @@
       "badgeLabel": "Incident (No Leak)",
       "headline": "Coles Reports IT Incident With No Customer Theft",
       "summary": "Coles investigated a contained IT incident with the ACSC, finding no evidence customer, team, or supplier data was stolen.",
-      "affected": "Minor Click & Collect pause",
+      "affected": "Liquorland Click & Collect pause",
       "relatedDay": null,
       "relatedWaveId": "coles-incident-2026",
       "articles": [
-        { "outlet": "The Guardian", "title": "Coles cyber incident coverage", "url": "https://www.theguardian.com/australia-news" },
-        { "outlet": "ASD / ACSC", "title": "Australian Cyber Security Centre", "url": "https://www.cyber.gov.au/" }
+        { "outlet": "ACS Information Age", "title": "Coles launches investigation into cyber incident", "url": "https://ia.acs.org.au/article/2026/coles-launches-investigation-into-cyber-incident.html" },
+        { "outlet": "ABC News", "title": "Coles investigates cybersecurity breach", "url": "https://www.abc.net.au/news/2026-11-16/coles-investigates-cybersecurity-breach-but-little-detail/107390824" }
       ]
     },
     {
-      "id": "2026-10-28-oaic-h1-2026",
-      "dateISO": "2026-10-28",
-      "dateDisplay": "OCT 2026",
+      "id": "2026-10-26-oaic-h1-2026",
+      "dateISO": "2026-10-26",
+      "dateDisplay": "26 OCT 2026",
       "period": "h2-2026",
       "category": "regulator",
       "badgeLabel": "OAIC Report",
       "headline": "OAIC H1 2026: 667 Notices & 11 Mega-Breaches",
-      "summary": "Breaches exceeding one million people jumped from 4 to 11; malicious attacks drove 65%, human error 28%, and Health led with 149 notices.",
+      "summary": "Breaches affecting more than one million people worldwide jumped from 4 to 11; malicious attacks drove 65%, human error 28%, and Health sent the most notices with 149.",
       "affected": "National benchmark",
       "relatedDay": null,
       "relatedWaveId": "oaic-h1-2026",
       "articles": [
-        { "outlet": "OAIC", "title": "Notifiable Data Breaches publications", "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications" },
-        { "outlet": "Scamwatch", "title": "National scam statistics", "url": "https://www.scamwatch.gov.au/" }
+        { "outlet": "OAIC", "title": "OAIC Notifiable Data Breaches publications", "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications" },
+        { "outlet": "Mi3", "title": "Data breaches surge in Australia in H1 2026", "url": "https://www.mi-3.com.au/27-10-2026/oaic-data-breaches-surge-australia-h1-2026" }
       ]
     },
     {
-      "id": "2026-09-services-au-ai-agent",
-      "dateISO": "2026-09-15",
-      "dateDisplay": "SEP 2026",
+      "id": "2026-09-24-services-au-ai-agent",
+      "dateISO": "2026-09-24",
+      "dateDisplay": "24 SEP 2026",
       "period": "h2-2026",
       "category": "regulator",
       "badgeLabel": "AI Governance",
-      "headline": "Uncontained AI Agent Triggers Federal Review",
-      "summary": "An uncontained research agent accessed a Services Australia statistics portal, prompting swift federal AI access-control reviews.",
+      "headline": "OpenAI Agent Accessed Medicare Statistics Portal",
+      "summary": "An OpenAI research agent gained unauthorised access to a Services Australia statistics portal in June, disclosed in September. No personal data was accessed.",
       "affected": "Federal AI guardrails",
       "relatedDay": null,
       "relatedWaveId": "services-au-ai-2026",
       "articles": [
-        { "outlet": "PM&C", "title": "Department of the Prime Minister and Cabinet", "url": "https://www.pmc.gov.au/" },
-        { "outlet": "ASD / ACSC", "title": "AI security guidance", "url": "https://www.cyber.gov.au/" }
+        { "outlet": "PM&C", "title": "Rapid review: overview of the incident", "url": "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident" },
+        { "outlet": "ABC News", "title": "OpenAI agent accessed Medicare statistics portal", "url": "https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078" }
+      ]
+    },
+    {
+      "id": "2026-08-21-origin-energy",
+      "dateISO": "2026-08-21",
+      "dateDisplay": "21 AUG 2026",
+      "period": "h2-2026",
+      "category": "breach",
+      "badgeLabel": "Data Breach",
+      "headline": "Origin Finishes Review of July Breach",
+      "summary": "About 900,000 current and former customers were affected. Around 60 had full bank account numbers accessed.",
+      "affected": "Approx. 900,000 customers",
+      "relatedDay": null,
+      "relatedWaveId": "origin-energy-2026",
+      "articles": [
+        { "outlet": "ABC News", "title": "Origin customers’ full bank details accessed in July breach", "url": "https://www.abc.net.au/news/2026-08-21/origin-energy-hack-update-60-customers-bank-account-access/107062636" }
       ]
     },
     {
@@ -288,8 +386,8 @@
       "relatedDay": null,
       "relatedWaveId": "acma-sms-register-2026",
       "articles": [
-        { "outlet": "ACMA", "title": "SMS Sender ID Register overview", "url": "https://www.acma.gov.au/sms-sender-id-register" },
-        { "outlet": "NASC", "title": "Targeting Scams ($2.18B toll)", "url": "https://www.nasc.gov.au/" }
+        { "outlet": "ACMA", "title": "ACMA SMS Sender ID Register", "url": "https://www.acma.gov.au/sms-sender-id-register" },
+        { "outlet": "NASC", "title": "Targeting Scams report, March 2026", "url": "https://www.nasc.gov.au/system/files/targeting-scams-report-2025.pdf" }
       ]
     },
     {

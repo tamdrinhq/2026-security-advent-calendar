@@ -7,9 +7,10 @@
     "totalDays": 31,
     "openThroughDay": 22,
     "daysSinceLastMajorBreach": 0,
-    "lastAudited": "2026-12-22",
+    "lastAudited": "2026-12-23",
     "copyright": "© 2026 Tamdrin. All rights reserved.",
-    "disclaimer": "Strictly 2026 public-interest satire grounded in regulator findings, ASX disclosures, and Australian reporting."
+    "disclaimer": "Strictly 2026 public-interest satire grounded in regulator findings, ASX disclosures, and Australian reporting.",
+    "lastMajorBreachNote": "after nib, Qld Health & JB Hi-Fi (22 Dec)"
   },
   "days": [
     {
@@ -34,28 +35,28 @@
       "incidentDate": "2 Dec 2026",
       "category": "breach",
       "is2026Wave": true,
-      "scale": "Under 0.5% of My Dan’s (20k to 27.5k)",
+      "scale": "Under 0.5% of about 5.5M My Dan’s members",
       "tagline": "Christmas drinks, with an intrusion alert",
       "witHeadline": "December opened at the bottle shop, just to set the festive mood.",
-      "story": "On 2 December 2026, Endeavour Group detected unauthorised access to a My Dan’s loyalty database covering under 0.5% of members (roughly 20,000 to 27,500 records: names, emails, phone numbers, and birth dates, with no passwords or cards). Christmas lunch survived; inbox hygiene did not.",
-      "rootCause": "Unauthorised access to loyalty database",
-      "regulatorStatus": "Detected 2 Dec; disclosed 3 Dec; OAIC engaged",
+      "story": "On 2 December 2026, Endeavour Group detected unauthorised access to its My Dan’s loyalty platform. It said fewer than 0.5% of members (under about 27,500 people) may have had personal information accessed, with no passwords or payment details involved. Christmas lunch survived; inbox hygiene did not.",
+      "rootCause": "Unauthorised access to loyalty platform",
+      "regulatorStatus": "Detected 2 Dec; disclosed 3 Dec",
       "iconId": "drinks-banksia",
       "learningPoint": "A loyalty profile rarely holds your card, just the exact name, phone number, and birthday scammers need to sound like an old friend.",
       "countermeasureTitle": "Keep loyalty profiles on a strict diet",
       "countermeasureBody": "Use a spare shopping email alias and leave optional birth dates and street addresses blank wherever a store allows.",
       "sources": [
         {
-          "label": "December 2026 Australian cyber wave reporting",
-          "publisher": "The Guardian Australia",
-          "url": "https://www.theguardian.com/australia-news",
-          "verifiedDate": "2026-12-21"
+          "label": "Dan Murphy’s confirms data breach",
+          "publisher": "Cyber Daily",
+          "url": "https://www.cyberdaily.au/security/14535-teetotalled-dan-murphy-s-confirms-data-breach-impacting-thousands-of-customers",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "Office of the Australian Information Commissioner",
-          "publisher": "OAIC",
-          "url": "https://www.oaic.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "One week, 18 businesses: Australia’s cyber breach crisis",
+          "publisher": "SmartCompany",
+          "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -72,7 +73,7 @@
       "scale": "My Dan’s public notice; Woolworths detected",
       "tagline": "The warm-up act ends quietly",
       "witHeadline": "One retailer sent the apology email while a bigger one spotted the footprints.",
-      "story": "On 3 December 2026, Endeavour Group publicly disclosed the My Dan’s breach. The same day, Woolworths Group first detected suspicious database activity inside systems linked to Everyday Rewards, setting up the loudest Friday in Australian retail history.",
+      "story": "On 3 December 2026, Endeavour Group publicly disclosed the My Dan’s breach. That evening, Woolworths Group first detected the intruder behind its Everyday Rewards database breach, setting up the loudest Friday in Australian retail history.",
       "rootCause": "Unauthorised database access and detection window",
       "regulatorStatus": "Public disclosure (My Dan’s); containment begun (Woolworths)",
       "iconId": "inbox-possum",
@@ -81,16 +82,22 @@
       "countermeasureBody": "Ignore urgent ‘confirm your account’ texts after breach headlines. Check notifications only inside official apps.",
       "sources": [
         {
-          "label": "Inside Retail Australia news",
-          "publisher": "Inside Retail",
-          "url": "https://insideretail.com.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Dan Murphy’s confirms data breach",
+          "publisher": "Cyber Daily",
+          "url": "https://www.cyberdaily.au/security/14535-teetotalled-dan-murphy-s-confirms-data-breach-impacting-thousands-of-customers",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "OAIC Notifiable Data Breaches guidance",
-          "publisher": "OAIC",
-          "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches",
-          "verifiedDate": "2026-12-21"
+          "label": "Woolworths suspends loyalty program (4 Dec 2026)",
+          "publisher": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Woolworths Group cyber incident page",
+          "publisher": "Woolworths Group",
+          "url": "https://www.woolworthsgroup.com.au/au/en/cyber-incident.html",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -104,48 +111,71 @@
       "incidentDate": "4 Dec 2026",
       "category": "breach",
       "is2026Wave": true,
-      "scale": "14M Rewards; 5M+ AusPost & 335k staff",
+      "scale": "14M Woolworths records; 5M+ AusPost customers",
       "tagline": "Your parcel is late, your postcode popular",
       "witHeadline": "Your parcel is late, the lettuce is missing, and your postcode is suddenly popular.",
-      "story": "On Friday 4 December 2026, Woolworths disclosed an Everyday Rewards breach affecting roughly 14 million records (names, addresses, phone numbers, birth dates, and loyalty numbers; no cards or passwords). The same day, Australia Post detected unauthorised access touching over 5 million customer records and more than 335,000 staff records.",
-      "rootCause": "Unauthorised core database and customer data access",
-      "regulatorStatus": "ASX disclosure; OAIC and ASD engaged",
+      "story": "On Friday 4 December 2026, Woolworths disclosed unauthorised access to a customer database holding about 14 million records (names, addresses, emails, phone numbers, birth dates, and Everyday Rewards card numbers; no payment cards or passwords). The same day, Australia Post detected its own intrusion, later confirmed to touch about 5 million customers and 335,000 current and former staff.",
+      "rootCause": "Unauthorised customer database access",
+      "regulatorStatus": "Woolworths disclosed 4 Dec; Australia Post followed 8 Dec",
       "iconId": "banksia-trolley",
       "learningPoint": "Even without card numbers, a fresh list of names and postcodes is rocket fuel for ‘$2.95 redelivery’ texts.",
       "countermeasureTitle": "Track deliveries inside the actual app",
       "countermeasureBody": "Treat every ‘missed parcel’ or ‘bonus points’ SMS as fiction. Open AusPost or Everyday Rewards directly.",
       "sources": [
         {
-          "label": "ABC News Australia",
+          "label": "Woolworths suspends loyalty program (4 Dec 2026)",
+          "publisher": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Woolworths Group cyber incident page",
+          "publisher": "Woolworths Group",
+          "url": "https://www.woolworthsgroup.com.au/au/en/cyber-incident.html",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Australia Post hack exposes data of 5 million Australians",
           "publisher": "ABC News",
-          "url": "https://www.abc.net.au/news",
-          "verifiedDate": "2026-12-21"
-        },
-        {
-          "label": "The Guardian Australia",
-          "publisher": "The Guardian Australia",
-          "url": "https://www.theguardian.com/australia-news",
-          "verifiedDate": "2026-12-21"
-        },
-        {
-          "label": "ASD / ACSC active cyber alerts",
-          "publisher": "ASD / ACSC",
-          "url": "https://www.cyber.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
     {
       "day": 5,
       "dateLabel": "5 Dec 2026",
-      "status": "postcard",
-      "slug": "dec-05-quiet-postcard",
-      "title": "Even Threat Actors Pack an Esky",
-      "tagline": "Quiet Saturday, print postcard",
+      "status": "openable",
+      "slug": "petsure-village-roadshow-dec-05",
+      "title": "PetSure & Village Roadshow",
+      "entity": "PetSure and Village Roadshow Theme Parks",
+      "incidentDate": "5 Dec 2026",
+      "category": "breach",
+      "is2026Wave": true,
+      "scale": "Limited PetSure customers; theme park ticket orders",
+      "tagline": "Pet claims and roller coasters, both exposed",
+      "witHeadline": "The dog’s insurance and your log flume tickets walked into the same Saturday.",
+      "story": "On Saturday 5 December 2026, PetSure’s notice explained that cloud storage behind its customer portal had been accessed, exposing contact details from a very small share of veterinary documents. It was also reported that day that Village Roadshow Theme Parks had told customers late on Friday that ticketing provider accesso had exposed names, contact details, and birth dates.",
+      "rootCause": "Portal cloud storage (PetSure); ticketing supplier (Village Roadshow)",
+      "regulatorStatus": "Affected customers contacted; investigations continuing",
       "iconId": "passkey-glider",
-      "postmark": "0 LEAKS\n5 DEC 2026",
-      "greeting": "Merry Christmas & Happy New Year",
-      "body": "Zero new Australian breaches disclosed on Saturday 5 December. Enjoy the sunshine, pass the prawns, and quietly swap one reused password for a passkey before the cricket resumes."
+      "learningPoint": "The company you bought from is rarely the only one holding your details. Its storage and its suppliers hold them too.",
+      "countermeasureTitle": "Upload the minimum, then tidy up",
+      "countermeasureBody": "Send only the pages a claim or booking needs, and ask companies to delete old documents once the job is done.",
+      "sources": [
+        {
+          "label": "PetSure cyber incident notice",
+          "publisher": "PetSure",
+          "url": "https://petsure.com.au/petsure-cyber-incident/",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Village Roadshow Theme Parks confirms accesso exposure",
+          "publisher": "Australasian Leisure Management",
+          "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident",
+          "verifiedDate": "2026-12-23"
+        }
+      ]
     },
     {
       "day": 6,
@@ -162,14 +192,31 @@
     {
       "day": 7,
       "dateLabel": "7 Dec 2026",
-      "status": "postcard",
-      "slug": "dec-07-quiet-postcard",
-      "title": "A Rare Breach-Free Monday",
-      "tagline": "Calm Monday, print postcard",
+      "status": "openable",
+      "slug": "bendigo-health-dec-07",
+      "title": "Bendigo Health",
+      "entity": "Bendigo Health",
+      "incidentDate": "7 Dec 2026",
+      "category": "breach",
+      "is2026Wave": true,
+      "scale": "Internal information; extent under investigation",
+      "tagline": "A trumpet nobody wanted to hear",
+      "witHeadline": "The wards stayed calm; the incident team did not get a lunch break.",
+      "story": "On Monday 7 December 2026, Bendigo Health announced unauthorised access to internal information, first noticed on Thursday 3 December. Investigators were still working out what was involved and who was affected. Patient care and appointments carried on without disruption.",
+      "rootCause": "Unauthorised access to internal information",
+      "regulatorStatus": "Investigation active; patient care unaffected",
       "iconId": "qantas-cockatoo",
-      "postmark": "0 LEAKS\n7 DEC 2026",
-      "greeting": "Merry Christmas & Happy New Year",
-      "body": "No new standalone Australian entity disclosed a breach on Monday 7 December. A minor miracle before Tuesday arrived with a clipboard. May your inbox stay this boring all summer."
+      "learningPoint": "An early, honest ‘we do not know yet’ beats a confident statement that needs correcting by Wednesday.",
+      "countermeasureTitle": "Keep the appointment, question the caller",
+      "countermeasureBody": "Attend health appointments as normal. If someone rings about a breach, hang up and call the hospital’s published number.",
+      "sources": [
+        {
+          "label": "Bendigo Health incident statement (7 Dec 2026)",
+          "publisher": "Bendigo Health",
+          "url": "https://bendigohealth.org.au/news/page/2849",
+          "verifiedDate": "2026-12-23"
+        }
+      ]
     },
     {
       "day": 8,
@@ -177,32 +224,44 @@
       "status": "openable",
       "slug": "woolworths-shutdown-auspost-monash-dec-08",
       "title": "Woolworths Shutdown, AusPost & Monash IVF",
-      "entity": "Woolworths, Australia Post, Monash IVF, and Microsoft Patch Tuesday",
+      "entity": "Woolworths, Australia Post, and Monash IVF",
       "incidentDate": "8 Dec 2026",
       "category": "breach",
       "is2026Wave": true,
-      "scale": "Online retail offline; 53 IVF bank accounts",
+      "scale": "Online retail offline; 5M AusPost customers; 53 IVF patients",
       "tagline": "The Tuesday everything went offline",
-      "witHeadline": "Half the country’s Christmas trolley paused while Patch Tuesday dropped.",
-      "story": "On Tuesday 8 December 2026, Woolworths suspended online shopping across Woolworths, BIG W, and Milkrun after spotting further suspicious activity. The same day, Australia Post formally disclosed its 5M+ breach, Monash IVF confirmed 53 patients had bank details affected, and Microsoft shipped critical .NET and web-server patches.",
-      "rootCause": "Secondary intrusion containment and critical .NET flaws",
-      "regulatorStatus": "Formal disclosures; active ASD patching push",
+      "witHeadline": "Half the country’s Christmas trolley paused while the bad news queued politely.",
+      "story": "On Tuesday 8 December 2026, Woolworths suspended online shopping across Woolworths, BIG W, and Milkrun after spotting possible unauthorised activity in more systems. The same day, Australia Post disclosed a breach affecting about 5 million customers, and Monash IVF confirmed 53 patients had financial information accessed. Microsoft’s fixes for actively attacked web-server flaws landed as it all unfolded.",
+      "rootCause": "Second suspected intrusion (Woolworths); separate breaches elsewhere",
+      "regulatorStatus": "Formal disclosures; urgent patching advice followed",
       "iconId": "possum-000",
       "learningPoint": "When a major retailer pulls the plug before peak Christmas trade, attackers are usually trying to move sideways.",
       "countermeasureTitle": "Patch tonight, not after Boxing Day",
       "countermeasureBody": "Turn on automatic updates across every phone, laptop, and router, and call IDCARE on 1800 595 160 if affected by health leaks.",
       "sources": [
         {
-          "label": "Australia Post official website",
-          "publisher": "Australia Post",
-          "url": "https://auspost.com.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Woolworths Group cyber incident page",
+          "publisher": "Woolworths Group",
+          "url": "https://www.woolworthsgroup.com.au/au/en/cyber-incident.html",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "ASD / ACSC alerts and advisories",
-          "publisher": "ASD / ACSC",
-          "url": "https://www.cyber.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Australia Post hack exposes data of 5 million Australians",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Clinic gets court order to stop data dump",
+          "publisher": "BankInfoSecurity",
+          "url": "https://www.bankinfosecurity.com/aussie-fertility-clinic-gets-court-order-to-stop-data-dump-a-33702",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Third ACSC warning in two days on Microsoft IIS",
+          "publisher": "iTWire",
+          "url": "https://itwire.com/business-it-news/security/three-strikes-for-iis-asds-acsc-issues-its-third-warning-in-two-days-as-more-microsoft-web-server-flaws-come-under-attack",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -210,34 +269,40 @@
       "day": 9,
       "dateLabel": "9 Dec 2026",
       "status": "openable",
-      "slug": "bunnings-qld-justice-dec-09",
-      "title": "Bunnings & Queensland Justice",
-      "entity": "Bunnings Warehouse and Qld Dept of Justice / Legal Aid Qld",
+      "slug": "nab-ddos-bunnings-qld-justice-dec-09",
+      "title": "NAB DDoS, Bunnings & Qld Justice",
+      "entity": "NAB, Bunnings Warehouse, and Queensland Department of Justice",
       "incidentDate": "9 Dec 2026",
       "category": "breach",
       "is2026Wave": true,
-      "scale": "70k+ Bunnings; 800 Legal Aid Qld docs",
-      "tagline": "Hardware records meet phishing mail",
+      "scale": "NAB: 0 leaked; 70k Bunnings; 11,300 Qld Justice docs",
+      "tagline": "Bots at the bank, burglars at the hardware shop",
       "witHeadline": "A sausage sizzle survived; 70,000 customer and supplier records did not.",
-      "story": "On Wednesday 9 December 2026, Bunnings identified unauthorised access across digital platforms exposing names, emails, and phone numbers for roughly 70,000 customers and suppliers. The same day, a phishing incident hit Queensland’s Department of Justice, exposing documents including about 800 from Legal Aid Queensland.",
-      "rootCause": "Web platform vulnerability and targeted phishing",
-      "regulatorStatus": "OAIC notified; Bunnings patching completed",
+      "story": "On Wednesday 9 December 2026, a DDoS flood knocked NAB’s internet and app banking offline for hours from about 4:45pm, with no evidence customer data was compromised. Bunnings identified unauthorised access to a database of about 70,000 customer and supplier records. In Queensland, a caller posing as IT support on Microsoft Teams tricked a Department of Justice worker, and about 11,300 documents were accessed, 800 of them relating to Legal Aid.",
+      "rootCause": "DDoS (NAB); database access (Bunnings); fake IT call (Qld Justice)",
+      "regulatorStatus": "NAB restored that night; Bunnings and Queensland disclosed in the days after",
       "iconId": "wrench-ddos",
-      "learningPoint": "Outages and breaches often travel in the same headline cycle, making fake ‘refund’ emails arrive faster than legitimate notices.",
-      "countermeasureTitle": "Verify unexpected retail emails directly",
-      "countermeasureBody": "Skip links in surprise ‘order update’ or ‘refund’ emails. Open Bunnings or Trade accounts via your own bookmark.",
+      "learningPoint": "A DDoS outage is loud yet leaves your data untouched. The quiet phone call from ‘IT’ is the one that empties the filing cabinet.",
+      "countermeasureTitle": "Wait out the outage, ignore the texts",
+      "countermeasureBody": "Never follow SMS links during a banking outage or a surprise ‘refund’ email. Open the bank’s app or the store’s site yourself.",
       "sources": [
         {
-          "label": "Bunnings official security notices",
-          "publisher": "Bunnings Warehouse",
-          "url": "https://www.bunnings.com.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Cyber attack behind NAB online banking outage",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "The Guardian Australia",
-          "publisher": "The Guardian Australia",
-          "url": "https://www.theguardian.com/australia-news",
-          "verifiedDate": "2026-12-21"
+          "label": "Bunnings hack hit more systems in ecommerce stack",
+          "publisher": "iTnews",
+          "url": "https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Victims’ and witnesses’ information accessed in Justice Department scam",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -245,34 +310,46 @@
       "day": 10,
       "dateLabel": "10 Dec 2026",
       "status": "openable",
-      "slug": "nab-ddos-ag-dept-asd-dec-10",
-      "title": "NAB DDoS, AG Dept & Regis Health",
-      "entity": "NAB, Attorney-General’s Dept, Regis Healthcare, and ASD",
+      "slug": "ag-dept-bunnings-jb-hifi-asd-dec-10",
+      "title": "AG Dept, Bunnings Notice & JB Hi-Fi",
+      "entity": "Attorney-General’s Department, Bunnings, JB Hi-Fi, and ASD",
       "incidentDate": "10 Dec 2026",
-      "category": "outage",
+      "category": "breach",
       "is2026Wave": true,
-      "scale": "NAB: 0 leaked; FDR register; urgent .NET alert",
-      "tagline": "Bots at the bank, crisis meetings in Canberra",
-      "witHeadline": "The banking app took a beating from bots while Canberra opened the war room.",
-      "story": "On Thursday 10 December 2026, a DDoS flood knocked NAB online banking offline for hours with zero customer data stolen. The same day, the Federal Attorney-General’s Department disclosed a Family Dispute Resolution register breach, aged-care notices surfaced around Regis Healthcare, and ASD issued critical alerts on active .NET exploitation.",
-      "rootCause": "Volumetric DDoS (NAB) and active .NET exploits",
-      "regulatorStatus": "NAB restored cleanly; federal emergency response active",
+      "scale": "2,500 practitioners; JB Hi-Fi business portal; ASD alerts",
+      "tagline": "A shield raised, a register spilled",
+      "witHeadline": "Canberra issued the warnings and one of the breach notices on the same Thursday.",
+      "story": "On Thursday 10 December 2026, the Attorney-General’s Department disclosed a breach of its Family Dispute Resolution Register, which lists about 2,500 practitioners. Bunnings went public about the previous day’s intrusion, and JB Hi-Fi told business customers that the outside host of its Commercial and Education Portal had been accessed. ASD issued critical alerts on an actively exploited .NET flaw and fake IT support calls.",
+      "rootCause": "Public register breach; third-party portal host; active .NET exploits",
+      "regulatorStatus": "Disclosures made; ASD critical alerts active",
       "iconId": "kangaroo-shield",
-      "learningPoint": "A DDoS outage is loud yet leaves your data untouched. Fake ‘re-verify your banking’ texts remain the real hazard.",
-      "countermeasureTitle": "Wait on official bank status pages",
-      "countermeasureBody": "Never follow SMS links during a banking outage. Check nab.com.au directly or wait for the app to return.",
+      "learningPoint": "Business and government portals hold real people’s details too, and they are often the last systems anyone remembers to check.",
+      "countermeasureTitle": "Give your work details the same care",
+      "countermeasureBody": "Treat emails quoting your business account or practitioner listing as unverified until you have checked through the official site.",
       "sources": [
         {
-          "label": "NAB official website and status updates",
-          "publisher": "NAB",
-          "url": "https://www.nab.com.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Attorney-General’s Department confirms register breach",
+          "publisher": "Aus Cyber Security Magazine",
+          "url": "https://australiancybersecuritymagazine.com.au/attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register/",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "ASD / ACSC active cyber alerts",
+          "label": "Bunnings hack hit more systems in ecommerce stack",
+          "publisher": "iTnews",
+          "url": "https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "One week, 18 businesses: Australia’s cyber breach crisis",
+          "publisher": "SmartCompany",
+          "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Australian businesses targeted with fake IT support calls",
           "publisher": "ASD / ACSC",
-          "url": "https://www.cyber.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "url": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -281,16 +358,16 @@
       "dateLabel": "11 Dec 2026",
       "status": "openable",
       "slug": "national-coord-iis-alert-dec-11",
-      "title": "National Coordination & IIS Alert",
-      "entity": "Federal Government, ASD / ACSC, and Professionals Australia",
+      "title": "National Coordination, IIS Alert & IVF Injunction",
+      "entity": "Federal Government, ASD / ACSC, Monash IVF, and Professionals Australia",
       "incidentDate": "11 Dec 2026",
       "category": "scam",
       "is2026Wave": true,
-      "scale": "20 to 25+ entities; fake Teams IT calls",
+      "scale": "25+ organisations hit; fake Teams IT calls",
       "tagline": "Fake IT support calls in Teams",
       "witHeadline": "National coordination went live the moment fake IT support started ringing on Teams.",
-      "story": "On Friday 11 December 2026, Canberra activated the national coordination mechanism as confirmed victims climbed past 20 organisations. The ACSC issued urgent out-of-band alerts on Microsoft IIS flaws and warned of attackers posing as IT support in Microsoft Teams, coinciding with the window affecting Professionals Australia’s M365 environment.",
-      "rootCause": "IIS server exploits and AI-assisted Teams vishing",
+      "story": "On Friday 11 December 2026, the Prime Minister said the National Coordination Mechanism had been convened, bringing agencies and affected companies together. ASD’s ACSC issued its third critical alert in two days, this one on Microsoft IIS flaws, after warning about callers posing as IT support on Teams. Monash IVF won an interim NSW Supreme Court injunction over its stolen patient data, on the last day of an intrusion into Professionals Australia’s Microsoft 365 documents.",
+      "rootCause": "IIS server exploits and fake IT support calls on Teams",
       "regulatorStatus": "National coordination mechanism active",
       "iconId": "magpie-passwords",
       "learningPoint": "Real IT support rarely cold-calls you on Teams demanding you install remote-access software before the weekend.",
@@ -298,63 +375,110 @@
       "countermeasureBody": "Hang up on unscheduled ‘helpdesk’ video calls and ring your actual office IT number from your intranet.",
       "sources": [
         {
-          "label": "ASD / ACSC threat advisories",
+          "label": "Australian businesses targeted with fake IT support calls",
           "publisher": "ASD / ACSC",
-          "url": "https://www.cyber.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "url": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "ABC News Australia",
+          "label": "Third ACSC warning in two days on Microsoft IIS",
+          "publisher": "iTWire",
+          "url": "https://itwire.com/business-it-news/security/three-strikes-for-iis-asds-acsc-issues-its-third-warning-in-two-days-as-more-microsoft-web-server-flaws-come-under-attack",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Statement from Monash IVF",
+          "publisher": "Monash IVF Group",
+          "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Professionals Australia informs members of data breach",
+          "publisher": "Cyber Daily",
+          "url": "https://www.cyberdaily.au/security/14603-exclusive-stem-union-professionals-australia-informs-members-of-data-breach",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Prime Minister to meet AI bosses over cyber attacks",
           "publisher": "ABC News",
-          "url": "https://www.abc.net.au/news",
-          "verifiedDate": "2026-12-21"
+          "url": "https://www.abc.net.au/news/2026-12-11/albanese-to-meet-with-ai-top-bosses/107490202",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
     {
       "day": 12,
       "dateLabel": "12 Dec 2026",
-      "status": "postcard",
-      "slug": "dec-12-quiet-postcard",
-      "title": "Twelve Days of Patching",
-      "tagline": "Calm Saturday, print postcard",
+      "status": "openable",
+      "slug": "tas-gov-energy-qld-qrida-dec-12",
+      "title": "Tasmania, Energy Queensland & QRIDA",
+      "entity": "Tasmanian Government, Energy Queensland (Yurika), and QRIDA",
+      "incidentDate": "12 Dec 2026",
+      "category": "breach",
+      "is2026Wave": true,
+      "scale": "1 internal system; 1 meter platform; 12 QRIDA profiles",
+      "tagline": "Court adjourned, three more matters listed",
+      "witHeadline": "The crowned platypus had barely put down the gavel when three governments rang.",
+      "story": "On Saturday 12 December 2026, the Tasmanian Government announced that an internal IT system had been hacked overnight; it was isolated, with no personal data reported compromised. In Queensland, a meter data platform used by Energy Queensland’s Yurika was taken offline after unauthorised access, and an attack on the rural development authority’s grant portal reached 12 individual profiles.",
+      "rootCause": "Separate intrusions: internal system, hosted platform, grant portal",
+      "regulatorStatus": "Systems isolated; investigations active",
       "iconId": "platypus-judge",
-      "postmark": "0 LEAKS\n12 DEC 2026",
-      "greeting": "Merry Christmas & Happy New Year",
-      "body": "Saturday 12 December arrived without a single new major Australian breach disclosure. Even the crowned platypus put down the gavel and ordered a cold lemon squash."
+      "learningPoint": "Small, quickly contained incidents still deserve a public notice. Twelve people are twelve people.",
+      "countermeasureTitle": "Check old grant and rebate accounts",
+      "countermeasureBody": "Log into government grant portals directly, update any reused password, and turn on multi-factor sign-in where it is offered.",
+      "sources": [
+        {
+          "label": "Tasmanian Government IT system hacked",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Queensland Government cyber response",
+          "publisher": "Queensland Government",
+          "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Victims’ and witnesses’ information accessed in Justice Department scam",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+          "verifiedDate": "2026-12-23"
+        }
+      ]
     },
     {
       "day": 13,
       "dateLabel": "13 Dec 2026",
       "status": "openable",
-      "slug": "monash-ivf-injunction-nsw-dec-13",
-      "title": "Monash IVF Injunction & NSW Intrusion",
-      "entity": "Monash IVF Group and NSW Public Sector Agencies",
+      "slug": "monash-ivf-data-published-dec-13",
+      "title": "Monash IVF Data Published",
+      "entity": "Monash IVF Group",
       "incidentDate": "13 Dec 2026",
-      "category": "privacy",
+      "category": "breach",
       "is2026Wave": true,
-      "scale": "18,000+ patients; NSW intrusion begins",
-      "tagline": "Extortionists meet a Supreme Court order",
+      "scale": "No patient total confirmed; 53 with financial data",
+      "tagline": "A court order the thieves ignored",
       "witHeadline": "Attackers found rock bottom in healthcare, then requested a shovel.",
-      "story": "On Sunday 13 December 2026, Monash IVF secured an urgent NSW Supreme Court injunction after stolen patient records surfaced online (stored genetic material remained safe and unaffected). The same day, investigators later traced the intrusion affecting NSW Police, Legal Aid NSW, and TAFE NSW.",
-      "rootCause": "Extortion targeting health data and state web systems",
-      "regulatorStatus": "NSW Supreme Court injunction; IDCARE support active",
+      "story": "On Sunday 13 December 2026, Monash IVF confirmed that stolen patient data had been published online, two days after it won an interim NSW Supreme Court injunction against sharing it. The clinic called it a deeply personal violation of its patients’ privacy. Sharing the material risks contempt of court; looking for it helps nobody.",
+      "rootCause": "Data theft and extortion targeting health records",
+      "regulatorStatus": "Interim NSW Supreme Court injunction in force since 11 Dec",
       "iconId": "clinic-hearth",
-      "learningPoint": "Court injunctions keep stolen records out of legitimate channels, while practical identity care does the real heavy lifting for patients.",
+      "learningPoint": "An injunction cannot stop criminals, but it keeps stolen records away from everyone who follows the law, including search engines and media.",
       "countermeasureTitle": "Call IDCARE for free, confidential help",
       "countermeasureBody": "Dial 1800 595 160 for free Medicare and identity recovery guidance after any health breach.",
       "sources": [
         {
-          "label": "Monash IVF Group official updates",
+          "label": "Statement from Monash IVF",
           "publisher": "Monash IVF Group",
-          "url": "https://www.monashivfgroup.com.au/",
-          "verifiedDate": "2026-12-21"
+          "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "IDCARE national identity and cyber support",
-          "publisher": "IDCARE",
-          "url": "https://www.idcare.org/",
-          "verifiedDate": "2026-12-21"
+          "label": "Clinic gets court order to stop data dump",
+          "publisher": "BankInfoSecurity",
+          "url": "https://www.bankinfosecurity.com/aussie-fertility-clinic-gets-court-order-to-stop-data-dump-a-33702",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -363,33 +487,39 @@
       "dateLabel": "14 Dec 2026",
       "status": "openable",
       "slug": "woolworths-180m-yotpo-wave-dec-14",
-      "title": "$180M Retail Hit & Yotpo Cascade",
-      "entity": "Woolworths Group and Yotpo retail ecosystem",
+      "title": "$180M Retail Hit, 1Bill & Yotpo",
+      "entity": "Woolworths Group, Origin Energy’s 1Bill, and Yotpo retailers",
       "incidentDate": "14 Dec 2026",
       "category": "breach",
       "is2026Wave": true,
-      "scale": "$180M sales impact; union & retail cascade",
+      "scale": "$180M sales impact; 1Bill offline; 68+ Yotpo retailers",
       "tagline": "One review widget, dozens of apologies",
       "witHeadline": "Turns out a star-rating plugin knows an awful lot about your shopping list.",
-      "story": "On Monday 14 December 2026, Woolworths quantified an estimated $180 million sales hit from keeping online shopping offline. Meanwhile, disclosures widened across Australian organisations tied to third-party platforms including Yotpo, turning one e-commerce review vendor into a nationwide apology template.",
+      "story": "On Monday 14 December 2026, Woolworths estimated its cyber incident had cost about $180 million in group sales between 8 and 13 December. Origin Energy told the ASX its subsidiary 1Bill was offline after unauthorised access to customer systems. Meanwhile review platform Yotpo said its own breach was contained, just as Australian retailers began turning it into a nationwide apology template.",
       "rootCause": "Extended containment and third-party vendor compromise",
-      "regulatorStatus": "ASX updates and downstream notifications active",
+      "regulatorStatus": "ASX updates and retailer notifications active",
       "iconId": "parmy-rx",
       "learningPoint": "Leaked purchase history turns boring review platforms into eerily convincing phishing bait.",
       "countermeasureTitle": "Use guest checkout where you can",
       "countermeasureBody": "Skip optional review emails and use a spare shopping alias so third-party marketing leaks stay fenced off.",
       "sources": [
         {
-          "label": "The Guardian Australia",
-          "publisher": "The Guardian Australia",
-          "url": "https://www.theguardian.com/australia-news",
-          "verifiedDate": "2026-12-21"
+          "label": "Woolworths online shopping remains shut, A$180M sales impact",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/woolworths-says-online-shopping-remains-000602640.html",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "iTnews Australia",
-          "publisher": "iTnews",
-          "url": "https://www.itnews.com.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "1Bill investigating cyber security incident (ASX)",
+          "publisher": "ASX / Origin Energy",
+          "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077szg01ttlq1v.pdf",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Listed: every Australian business hacked in the last six months",
+          "publisher": "The Nightly",
+          "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -403,28 +533,28 @@
       "incidentDate": "15 Dec 2026",
       "category": "breach",
       "is2026Wave": true,
-      "scale": "3 major NSW agencies disclosed",
-      "tagline": "Shared state doors, one noisy Tuesday",
+      "scale": "3 separate incidents; 1,600 TAFE users",
+      "tagline": "Three state doors, one noisy Tuesday",
       "witHeadline": "Police, legal aid, and TAFE all walked into the same Tuesday briefing.",
-      "story": "On Tuesday 15 December 2026, the NSW government publicly addressed the 13 December intrusion affecting NSW Police Force, Legal Aid NSW, and TAFE NSW websites and portals. The same day, the Prime Minister pressed major AI firms on automated cyber-defence guardrails.",
-      "rootCause": "Public-sector web intrusion under investigation",
-      "regulatorStatus": "Disclosed 15 Dec; Cyber Security NSW responding",
+      "story": "On Tuesday 15 December 2026, three separate NSW incidents came to light. Unauthorised access at Legal Aid NSW was declared a major incident by the state’s Chief Cyber Security Officer. TAFE NSW said email addresses and user IDs of about 1,600 students and staff were accessed. NSW Police said a third-party provider linked to its website had been breached.",
+      "rootCause": "Three separate incidents, one at an outside provider",
+      "regulatorStatus": "Police and Cyber Security NSW investigating",
       "iconId": "wombat-container",
-      "learningPoint": "Even public agencies built to uphold rules and catch thieves still need relentless patching on public web portals.",
+      "learningPoint": "Incidents that share a headline do not always share a cause. Check what each agency actually says before joining the dots.",
       "countermeasureTitle": "Use direct .gov.au bookmarks only",
       "countermeasureBody": "Never sign into state portals from search ads or SMS alerts during active agency incident notices.",
       "sources": [
         {
-          "label": "NSW Government official updates",
-          "publisher": "NSW Government",
-          "url": "https://www.nsw.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Cyber incidents hit Legal Aid NSW, TAFE and a NSW Police website",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "The Guardian Australia",
-          "publisher": "The Guardian Australia",
-          "url": "https://www.theguardian.com/australia-news",
-          "verifiedDate": "2026-12-21"
+          "label": "NSW Police, Legal Aid and TAFE incidents",
+          "publisher": "Cyber Security News",
+          "url": "https://cybersecuritynews.com/cyberattacks-hit-australian-police/",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -432,34 +562,34 @@
       "day": 16,
       "dateLabel": "16 Dec 2026",
       "status": "openable",
-      "slug": "woolworths-2027-notice-dec-16",
-      "title": "Woolworths Offline Until 2027",
-      "entity": "Woolworths Group",
+      "slug": "woolworths-2027-origin-portal-dec-16",
+      "title": "Woolworths Offline Until 2027 & Origin Portal",
+      "entity": "Woolworths Group and Origin Energy",
       "incidentDate": "16 Dec 2026",
-      "category": "outage",
+      "category": "breach",
       "is2026Wave": true,
-      "scale": "Online shopping paused into 2027",
+      "scale": "Online shopping out until 2027; Origin portal accessed",
       "tagline": "Back to pushing an actual trolley",
       "witHeadline": "Christmas grocery delivery officially rescheduled for next year.",
-      "story": "On Wednesday 16 December 2026, Woolworths confirmed its suspended online shopping infrastructure would remain offline until at least 2027 while rebuilds and security checks continued. Physical stores kept trading, politely reminding Australia how aisles and paper lists used to work.",
-      "rootCause": "Extended security rebuild following 4 and 8 Dec incidents",
-      "regulatorStatus": "Phased recovery scheduled for 2027",
+      "story": "On Wednesday 16 December 2026, Woolworths told customers its online services would not return until the new year, and then only in stages once they were safe. Physical stores kept trading, politely reminding Australia how aisles and paper lists used to work. The same day, Origin Energy disclosed unauthorised access to its online customer portal, separate from 1Bill, with names, addresses, and phone numbers believed accessed.",
+      "rootCause": "Extended security rebuild (Woolworths); portal access (Origin)",
+      "regulatorStatus": "Staged Woolworths return in 2027; Origin investigating",
       "iconId": "koala-server",
       "learningPoint": "Rebuilding clean beats rushing back online and letting the same intruder walk straight back in.",
       "countermeasureTitle": "Watch out for fake grocery voucher texts",
       "countermeasureBody": "Ignore ‘$100 outage compensation’ links. Legitimate retailers never ask for card numbers to refund goodwill credits.",
       "sources": [
         {
-          "label": "ABC News Australia",
-          "publisher": "ABC News",
-          "url": "https://www.abc.net.au/news",
-          "verifiedDate": "2026-12-21"
+          "label": "Woolworths won’t reopen online shopping until 2027",
+          "publisher": "ABC News (US) / AP",
+          "url": "https://abcnews.com/Business/wireStory/australian-grocery-chain-woolworths-reopen-online-shopping-2027-138992342",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "Scamwatch official advisories",
-          "publisher": "Scamwatch",
-          "url": "https://www.scamwatch.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Origin discloses customer portal incident",
+          "publisher": "BreachNews",
+          "url": "https://breachnews.com/breaches/origin-energy-customer-portal-cyber-incident/",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -468,33 +598,45 @@
       "dateLabel": "17 Dec 2026",
       "status": "openable",
       "slug": "bonds-pushys-anmf-racgp-dec-17",
-      "title": "Bonds, Pushys, ANMF & RACGP Alert",
-      "entity": "Bonds, Pushys, ANMF (WA), and RACGP",
+      "title": "Bonds, Pushys, Unions & RACGP Alert",
+      "entity": "Bonds, Pushys, ANMF (WA), Professionals Australia, and RACGP",
       "incidentDate": "17 Dec 2026",
       "category": "breach",
       "is2026Wave": true,
-      "scale": "Yotpo retailers; WA nurses; national GP alert",
+      "scale": "Yotpo retailers; union members; GP warning",
       "tagline": "Undies, bikes, nurses, and GPs",
-      "witHeadline": "Yotpo turned one review glitch into a festive sweep across Australian wardrobes.",
-      "story": "On Thursday 17 December 2026, Bonds and Pushys disclosed customer name, email, and phone exposures via review vendor Yotpo (with Bonds disabling product reviews). The WA branch of ANMF warned members after a third-party breach, and the RACGP issued urgent cyber warnings to GPs nationwide.",
+      "witHeadline": "One review platform managed a festive sweep across Australian wardrobes.",
+      "story": "On Thursday 17 December 2026, Bonds told customers their names, emails, and phone numbers were caught up in the Yotpo breach, and Pushys warned that historic data was exposed there too. The WA branch of the nurses’ union ANMF and Professionals Australia told members about breaches through an outside provider, and the RACGP’s newsGP urged general practices to tighten up.",
       "rootCause": "Shared third-party review and membership platforms",
-      "regulatorStatus": "Customer notices active; RACGP alert issued",
+      "regulatorStatus": "Customer and member notices active",
       "iconId": "health-owlet",
-      "learningPoint": "When dozens of clinics and shops share one supplier, a single sloppy vendor password becomes everybody’s problem.",
+      "learningPoint": "When dozens of shops and unions share a few suppliers, one supplier’s bad week becomes everybody’s problem.",
       "countermeasureTitle": "Glance at your Medicare claims and bank alerts",
       "countermeasureBody": "Enable instant transaction alerts on bank apps and double-check unfamiliar Medicare items inside myGov.",
       "sources": [
         {
-          "label": "Royal Australian College of General Practitioners",
-          "publisher": "RACGP",
-          "url": "https://www.racgp.org.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Listed: every Australian business hacked in the last six months",
+          "publisher": "The Nightly",
+          "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "OAIC privacy guidance",
-          "publisher": "OAIC",
-          "url": "https://www.oaic.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Four unions tell members of supplier breaches",
+          "publisher": "Trust Nothing",
+          "url": "https://trustnothing.au/blog/unions-shared-provider-december-2026",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Professionals Australia informs members of data breach",
+          "publisher": "Cyber Daily",
+          "url": "https://www.cyberdaily.au/security/14603-exclusive-stem-union-professionals-australia-informs-members-of-data-breach",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Spate of cyber-attacks prompts warning to GPs",
+          "publisher": "RACGP newsGP",
+          "url": "https://www1.racgp.org.au/newsgp/professional/spate-of-cyber-attacks-prompts-warning-to-gps",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -511,7 +653,7 @@
       "scale": "Names, emails, order numbers & items",
       "tagline": "Someone knows which thongs you bought",
       "witHeadline": "Your passwords are safe; your exact Kmart impulse buys are not.",
-      "story": "On Friday 18 December 2026, Kmart and Archies Footwear notified customers that names, email addresses, order numbers, and purchased items had been exposed through third-party review platform Yotpo (no passwords or payment cards affected). Perfect ammunition for ‘issue with your order’ phishing emails.",
+      "story": "On the evening of Friday 18 December 2026, Kmart emailed customers that names, email addresses, order numbers, and purchased items had been accessed through review platform Yotpo (no passwords or payment details). Archies Footwear sent a similar notice about records at its former provider, including phone numbers. Perfect ammunition for ‘issue with your order’ phishing emails.",
       "rootCause": "Downstream Yotpo third-party supplier breach",
       "regulatorStatus": "Direct customer notifications sent",
       "iconId": "ticket-pizza",
@@ -520,16 +662,16 @@
       "countermeasureBody": "Verify returns or refunds solely inside your Kmart account or official retailer website.",
       "sources": [
         {
-          "label": "The Nightly Australia",
-          "publisher": "The Nightly",
-          "url": "https://thenightly.com.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Kmart customer details accessed through Yotpo",
+          "publisher": "Bushletter",
+          "url": "https://www.bushletter.com/intruders-access-kmart-shoppers-emails-and-order-details/",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "IDCARE breach support",
-          "publisher": "IDCARE",
-          "url": "https://www.idcare.org/",
-          "verifiedDate": "2026-12-21"
+          "label": "Listed: every Australian business hacked in the last six months",
+          "publisher": "The Nightly",
+          "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -548,23 +690,23 @@
       "witHeadline": "Even the snow-gear middle aisle stayed closed to intruders.",
       "story": "On Saturday 19 December 2026, Aldi confirmed a security incident affecting internal applications and supplier systems. Crucially, the supermarket reported no customer data was accessed and supply chains kept humming. Boring containment is the finest kind of Christmas gift.",
       "rootCause": "Internal supplier application incident",
-      "regulatorStatus": "Contained; zero customer breach reported",
+      "regulatorStatus": "Aldi reports no customer data affected; access being restored",
       "iconId": "echidna-chest",
-      "learningPoint": "Clean segmentation keeps a supplier hiccup from turning into a front-page customer data dump.",
+      "learningPoint": "A supplier hiccup is easier to survive when customer data lives somewhere else entirely.",
       "countermeasureTitle": "Appreciate quiet containment and stay sharp",
       "countermeasureBody": "Outage rumours still spawn fake voucher texts. Check Aldi’s official site directly before clicking any deal.",
       "sources": [
         {
-          "label": "The Guardian Australia",
-          "publisher": "The Guardian Australia",
-          "url": "https://www.theguardian.com/australia-news",
-          "verifiedDate": "2026-12-21"
+          "label": "Aldi confirms supplier system incident",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "The Nightly Australia",
-          "publisher": "The Nightly",
-          "url": "https://thenightly.com.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Aldi Australia confirms security incident",
+          "publisher": "Intelligent CISO",
+          "url": "https://www.intelligentciso.com/2026/12/21/aldi-australia-confirms-security-incident-affecting-internal-and-supplier-systems/",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -578,99 +720,147 @@
       "incidentDate": "20 Dec 2026",
       "category": "outage",
       "is2026Wave": true,
-      "scale": "Non-core public forms offline; core untouched",
+      "scale": "Some public forms offline; core systems separate",
       "tagline": "Even the cyber ministry pulled a plug",
       "witHeadline": "Even the nation’s cyber ministry quietly shut a web form before Monday.",
-      "story": "On Sunday 20 December 2026, the Department of Home Affairs took several non-core public-facing forms and portals offline as a precaution after spotting a discrete security incident. Core border and visa systems remained untouched. Fast isolation drills earned their keep.",
+      "story": "On Sunday 20 December 2026, the Department of Home Affairs took some online forms and portals offline as a precaution after a cyber incident in a public-facing system. It said the system was separate from its core operations and that its own monitoring caught the problem. It has not said whether any data was accessed.",
       "rootCause": "Discrete public-facing web portal incident",
       "regulatorStatus": "Precautionary shutdown; investigation active",
       "iconId": "lyrebird-ministry",
-      "learningPoint": "Pulling the plug early, segmenting cleanly, and speaking plain English turns a crisis into a brief footnote.",
+      "learningPoint": "Catching it yourself, pulling the plug early, and saying so in plain English beats hearing it from a journalist.",
       "countermeasureTitle": "Bookmark official .gov.au pages directly",
       "countermeasureBody": "Never submit federal documents through links sent by email or SMS. Type homeaffairs.gov.au directly.",
       "sources": [
         {
-          "label": "Department of Home Affairs",
-          "publisher": "Home Affairs",
-          "url": "https://www.homeaffairs.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Home Affairs hit by cyber attack on online services",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "The Guardian Australia",
-          "publisher": "The Guardian Australia",
-          "url": "https://www.theguardian.com/australia-news",
-          "verifiedDate": "2026-12-21"
-        },
-        {
-          "label": "Australian Cyber Security Magazine",
-          "publisher": "Aus Cyber Magazine",
-          "url": "https://australiancybersecuritymagazine.com.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Home Affairs incident forces services offline",
+          "publisher": "Aus Cyber Security Magazine",
+          "url": "https://australiancybersecuritymagazine.com.au/home-affairs-cyber-incident-forces-government-services-offline/",
+          "verifiedDate": "2026-12-23"
         }
-      ]
+      ],
+      "categoryLabel": "Outage (Investigating)"
     },
     {
       "day": 21,
       "dateLabel": "21 Dec 2026",
-      "status": "postcard",
-      "slug": "dec-21-quiet-postcard",
-      "title": "So Far, Today Is Quiet (Touch Wood)",
-      "tagline": "Quiet Monday, print postcard",
+      "status": "openable",
+      "slug": "rolex-ikea-guess-dicker-data-dec-21",
+      "title": "Rolex, IKEA, GUESS & Dicker Data",
+      "entity": "Rolex Australia, IKEA Australia, GUESS Australia, and Dicker Data",
+      "incidentDate": "21 Dec 2026",
+      "category": "breach",
+      "is2026Wave": true,
+      "scale": "4 notices in a day; 57 Microsoft tenancies targeted",
+      "tagline": "The padlock was, in hindsight, decorative",
+      "witHeadline": "Flat packs, fashion, and fine watches, all delivered with the same apology.",
+      "story": "On Monday 21 December 2026, Rolex Australia told customers that data had been exported from systems run by its Swiss parent. IKEA Australia confirmed reviewers’ data was downloaded from Yotpo, and GUESS Australia blamed a provider it uses for reviews and SMS. IT distributor Dicker Data said stolen credentials had been used against partners’ Microsoft environments. Canberra, meanwhile, delayed the Scams Prevention Framework to July 2027.",
+      "rootCause": "Parent-company systems, shared suppliers, and stolen credentials",
+      "regulatorStatus": "Customer notices sent; investigations active",
       "iconId": "wombat-padlock",
-      "postmark": "01 DAY QUIET\n21 DEC 2026",
-      "greeting": "Merry Christmas & a Calm 2027",
-      "body": "No new standalone Australian breach disclosed today. Canberra did delay the new Scams Prevention Framework to July 2027, so our wombat recommends keeping that padlock firmly shut in the meantime."
+      "learningPoint": "Luxury, flat-pack, or fashion, the weak point was rarely the shop itself. It was whoever the shop trusted.",
+      "countermeasureTitle": "Assume the scammer knows your order",
+      "countermeasureBody": "A message quoting a real purchase proves nothing. Go to the retailer’s own site and check your account there.",
+      "sources": [
+        {
+          "label": "Rolex Australia data breach",
+          "publisher": "DMARGE",
+          "url": "https://dmarge.com/watches/rolex-australia-data-breach",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "IKEA customer data downloaded from Yotpo",
+          "publisher": "iPCRiME",
+          "url": "https://www.ipcrime.com/data-breach/ikea-ingka-group",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "GUESS Australia customer update",
+          "publisher": "GUESS Australia",
+          "url": "https://guessau.zendesk.com/hc/en-us/articles/18804104706831-Cyber-incident-an-update-for-our-customers",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Dicker Data cyber security incident update",
+          "publisher": "Dicker Data",
+          "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Scam prevention framework delayed to July 2027",
+          "publisher": "iTnews",
+          "url": "https://itnews.com.au/news/gov-delays-scam-prevention-framework-by-three-months-631224",
+          "verifiedDate": "2026-12-23"
+        }
+      ]
     },
     {
       "day": 22,
       "dateLabel": "22 Dec 2026",
       "status": "openable",
       "slug": "national-cabinet-qld-health-jb-hifi-dec-22",
-      "title": "National Cabinet, Qld Health & JB Hi-Fi",
-      "entity": "National Cabinet, Queensland Health, JB Hi-Fi & State Trustees",
+      "title": "National Cabinet, nib, Qld Health & JB Hi-Fi",
+      "entity": "National Cabinet, nib Group, Queensland Health, JB Hi-Fi & State Trustees",
       "incidentDate": "22 Dec 2026",
       "category": "breach",
       "is2026Wave": true,
-      "scale": "1,089 ASD reports (+70%); 28,965 Qld Health + JB Hi-Fi",
-      "tagline": "The brass counter lasted twenty-four hours",
-      "witHeadline": "The quiet streak survived one whole day before National Cabinet logged onto Zoom.",
-      "story": "On Tuesday 22 December 2026, Prime Minister Anthony Albanese convened an emergency National Cabinet as ASD Director-General Abigail Bradshaw revealed 1,089 cyber incident reports since 1 July (up 70% year on year). The same day brought third-party breach notices from Queensland Health (28,965 people and 6,841 businesses via its Maple licensing platform; zero clinical records affected), JB Hi-Fi, and State Trustees Victoria. Leaders urged Australians not to panic-buy and warned of a second wave of AI-driven impersonation scams.",
-      "rootCause": "Third-party platform exposures and AI-accelerated criminal syndicates",
-      "regulatorStatus": "Emergency National Cabinet; ASD, OAIC & state agencies active",
+      "scale": "1,089 ASD reports (+70%); 60k nib; 28,965 Qld Health",
+      "tagline": "The brass counter never stood a chance",
+      "witHeadline": "National Cabinet logged onto a video call; the counter stayed exactly where it was.",
+      "story": "On Tuesday 22 December 2026, Prime Minister Anthony Albanese convened National Cabinet as ASD Director-General Abigail Bradshaw reported 1,089 cyber incident reports since 1 July, up 70% on a year earlier. Health insurer nib said an internal document store holding 2020 to 2021 details of about 60,000 policyholders had been accessed, plus a separate supplier incident affecting fewer than 50 GU Health members. Queensland Health notified 28,965 people and 6,841 businesses that its third-party Maple licensing platform had been accessed, with no sign patient records were touched. JB Hi-Fi and State Trustees Victoria sent notices of their own. Shoppers were asked not to stockpile.",
+      "rootCause": "Internal document store (nib); third-party platforms elsewhere",
+      "regulatorStatus": "National Cabinet briefed; agencies investigating",
       "iconId": "emu-cctv",
       "learningPoint": "Even when core hospital or retail systems stay intact, one third-party licensing or vendor portal can hand scammers a verified directory.",
       "countermeasureTitle": "Brace for the holiday impersonation wave",
       "countermeasureBody": "Turn on passkeys or authenticator-app MFA tonight, agree on a family callback word for urgent calls, and ignore every unexpected licence or delivery link.",
       "sources": [
         {
-          "label": "Prime Minister of Australia",
+          "label": "Meeting of National Cabinet, 22 December 2026",
           "publisher": "PM.gov.au",
-          "url": "https://www.pm.gov.au/",
-          "verifiedDate": "2026-12-22"
+          "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "National Cabinet, Qld Health, JB Hi-Fi & State Trustees reporting",
-          "publisher": "The Guardian Australia",
-          "url": "https://www.theguardian.com/australia-news",
-          "verifiedDate": "2026-12-22"
+          "label": "Albanese warns after 70% rise in cyber-attacks",
+          "publisher": "AOL (The Guardian)",
+          "url": "https://www.aol.co.uk/articles/protect-yourself-online-albanese-warns-031026000.html",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "ASD / ACSC active cyber guidance",
-          "publisher": "ASD / ACSC",
-          "url": "https://www.cyber.gov.au/",
-          "verifiedDate": "2026-12-22"
+          "label": "nib probes unauthorised access to member data",
+          "publisher": "WTBX (Reuters)",
+          "url": "https://wtbx.com/2026/12/22/australian-insurer-nib-probes-unauthorised-access-to-member-data/",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "Queensland Health public notices",
-          "publisher": "Queensland Health",
-          "url": "https://www.health.qld.gov.au/",
-          "verifiedDate": "2026-12-22"
+          "label": "Queensland Health confirms data breach",
+          "publisher": "Intelligent CIO",
+          "url": "https://www.intelligentcio.com/apac/2026/12/22/queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "JB Hi-Fi notifies customers after Bazaarvoice breach",
+          "publisher": "iPCRiME",
+          "url": "https://www.ipcrime.com/2026/12/22/australia-jb-hi-fi-bazaarvoice-customer-review-data-notice-december-2026",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "JB Hi-Fi and State Trustees Victoria notices",
+          "publisher": "Computing.net",
+          "url": "https://computing.net/woolworths-supplies-steady-as-jb-hi-fi-reports-data-breach-and-cyber-attacks-jump-70/",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
     { "day": 23, "dateLabel": "23 Dec 2026", "status": "sealed", "sealNote": "Sealed until 23 December. Surely even threat actors pack an esky eventually." },
     { "day": 24, "dateLabel": "24 Dec 2026", "status": "sealed", "sealNote": "Christmas Eve remains sealed. Turn on auto-updates before the pavlova arrives." },
-    { "day": 25, "dateLabel": "25 Dec 2026", "status": "sealed", "sealNote": "One modest Christmas wish: the brass counter reaches ‘05’." },
+    { "day": 25, "dateLabel": "25 Dec 2026", "status": "sealed", "sealNote": "One modest Christmas wish: a brass counter that finally gets to move." },
     { "day": 26, "dateLabel": "26 Dec 2026", "status": "sealed", "sealNote": "Boxing Day stays sealed. Skip ‘90% off’ texts from ‘Unverified’ senders." },
     { "day": 27, "dateLabel": "27 Dec 2026", "status": "sealed", "sealNote": "Sealed until 27 December. Skeleton IT crews everywhere earn quiet applause." },
     { "day": 28, "dateLabel": "28 Dec 2026", "status": "sealed", "sealNote": "No peeking. Tomorrow’s holding statement is still in committee." },

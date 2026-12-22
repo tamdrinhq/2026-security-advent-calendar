@@ -8,13 +8,17 @@
   <meta property="og:title" content="The 2026 Australian Security Advent Calendar" />
   <meta property="og:description" content="Australian cyber history, dry wit, and quiet resilience, illustrated across December 2026." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tamdrinhq.github.io/2026-security-advent-calendar/" />
+  <meta property="og:image" content="https://tamdrinhq.github.io/2026-security-advent-calendar/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The 2026 Australian Security Advent Calendar title framed by illuminated Australian birds and flowers" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://tamdrinhq.github.io/2026-security-advent-calendar/" />
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Uncial+Antiqua&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body id="top">
@@ -22,7 +26,7 @@
 
   <!-- Easter Eggs #1 (Swooping Magpie) & #6 (Peeking Ringtail Possum) -->
   <div class="magpie-flyer" id="magpie-flyer" aria-hidden="true"></div>
-  <button type="button" class="peeking-possum" id="peeking-possum" aria-label="Say hello to the bush possum"></button>
+  <button type="button" class="peeking-possum" id="peeking-possum" aria-label="Say hello to the bush possum" tabindex="-1"></button>
 
   <div class="folio-frame">
     <!-- Document-anchored fading gold rails (never cut behind the 4 corners) -->
@@ -35,7 +39,7 @@
     <div class="botanical-frame" id="botanical-frame" aria-hidden="true"></div>
 
     <!-- Easter Egg #4: Interactive Gilded Medieval Southern Cross Constellation -->
-    <svg class="southern-cross-layer" id="southern-cross-layer" viewBox="0 0 140 110" aria-label="Interactive Southern Cross constellation">
+    <svg class="southern-cross-layer" id="southern-cross-layer" viewBox="0 0 140 110" role="group" aria-label="Interactive Southern Cross constellation">
       <line class="constellation-line" x1="70" y1="16" x2="70" y2="91" />
       <line class="constellation-line" x1="34" y1="48" x2="106" y2="44" />
       <line class="constellation-line" x1="70" y1="91" x2="96" y2="68" />
@@ -87,28 +91,28 @@
 
         <!-- Concept 1: 4 Gothic Pointed-Arch Folio Ledger Tabs (zero phantom SVG box!) -->
         <nav class="tab-nav" role="tablist" aria-label="Main navigation">
-          <button type="button" class="tab-btn" role="tab" data-tab="calendar" aria-selected="true" aria-controls="panel-calendar">
+          <button type="button" class="tab-btn" role="tab" id="tab-calendar" data-tab="calendar" aria-selected="true" aria-controls="panel-calendar">
             <svg class="tab-arch-svg" viewBox="0 0 210 54" preserveAspectRatio="none" aria-hidden="true">
               <path d="M2 54 V20 C22 7, 72 2, 105 2 C138 2, 188 7, 208 20 V54 Z" fill="var(--arch-fill)" stroke="var(--arch-stroke)" stroke-width="var(--arch-stroke-w, 1.5)" />
             </svg>
             <span class="tab-apex" aria-hidden="true"></span>
             <span class="tab-label">I. Advent Calendar</span>
           </button>
-          <button type="button" class="tab-btn" role="tab" data-tab="wave" aria-selected="false" aria-controls="panel-wave">
+          <button type="button" class="tab-btn" role="tab" id="tab-wave" data-tab="wave" aria-selected="false" tabindex="-1" aria-controls="panel-wave">
             <svg class="tab-arch-svg" viewBox="0 0 210 54" preserveAspectRatio="none" aria-hidden="true">
               <path d="M2 54 V20 C22 7, 72 2, 105 2 C138 2, 188 7, 208 20 V54 Z" fill="var(--arch-fill)" stroke="var(--arch-stroke)" stroke-width="var(--arch-stroke-w, 1.5)" />
             </svg>
             <span class="tab-apex" aria-hidden="true"></span>
             <span class="tab-label">II. The 2026 Wave</span>
           </button>
-          <button type="button" class="tab-btn" role="tab" data-tab="archives" aria-selected="false" aria-controls="panel-archives">
+          <button type="button" class="tab-btn" role="tab" id="tab-archives" data-tab="archives" aria-selected="false" tabindex="-1" aria-controls="panel-archives">
             <svg class="tab-arch-svg" viewBox="0 0 210 54" preserveAspectRatio="none" aria-hidden="true">
               <path d="M2 54 V20 C22 7, 72 2, 105 2 C138 2, 188 7, 208 20 V54 Z" fill="var(--arch-fill)" stroke="var(--arch-stroke)" stroke-width="var(--arch-stroke-w, 1.5)" />
             </svg>
             <span class="tab-apex" aria-hidden="true"></span>
             <span class="tab-label">III. Media Archives</span>
           </button>
-          <button type="button" class="tab-btn" role="tab" data-tab="protect" aria-selected="false" aria-controls="panel-protect">
+          <button type="button" class="tab-btn" role="tab" id="tab-protect" data-tab="protect" aria-selected="false" tabindex="-1" aria-controls="panel-protect">
             <svg class="tab-arch-svg" viewBox="0 0 210 54" preserveAspectRatio="none" aria-hidden="true">
               <path d="M2 54 V20 C22 7, 72 2, 105 2 C138 2, 188 7, 208 20 V54 Z" fill="var(--arch-fill)" stroke="var(--arch-stroke)" stroke-width="var(--arch-stroke-w, 1.5)" />
             </svg>
@@ -120,7 +124,7 @@
 
       <main>
         <!-- TAB 1: Strictly December 2026 Exact-Date Advent Calendar -->
-        <section class="tab-panel" id="panel-calendar" data-panel="calendar" role="tabpanel">
+        <section class="tab-panel" id="panel-calendar" data-panel="calendar" role="tabpanel" aria-labelledby="tab-calendar">
           <div class="wrap">
             <div class="counter-stage">
               <button type="button" class="breach-plaque" id="breach-plaque" aria-label="Days since Australia's last major breach: 00. Click to re-check.">
@@ -140,21 +144,21 @@
               </button>
             </div>
 
-          <div class="calendar-grid" id="calendar-grid" aria-live="polite">
+          <div class="calendar-grid" id="calendar-grid">
             <div class="archive-empty" style="grid-column:1/-1">Loading December...</div>
           </div>
 
           <details class="whisper-audit">
-            <summary>Sources &amp; audit note (last checked 22 December 2026)</summary>
+            <summary>Sources &amp; audit note (last checked 23 December 2026)</summary>
             <p>
-              Strictly 2026. Every December door records only incidents happening or disclosed on that exact date; quiet days unlock printable holiday postcards. Drawn from public disclosures, OAIC, ACMA, ASD/ACSC, <em>[2026] ARTA 130</em>, and Australian reporting. Outages are separated carefully from breaches, because facts age better than panic. Doors 23 to 31 stay wax-sealed until each date arrives. No cookies or ad trackers; uses cookieless Cloudflare Web Analytics. <a href="https://github.com/tamdrinhq/2026-security-advent-calendar/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">© 2026 Tamdrin. All rights reserved.</a>
+              Strictly 2026. Every December door records only incidents happening or disclosed on that exact date; quiet days unlock printable holiday postcards. Drawn from public disclosures, OAIC, ACMA, ASD/ACSC, <em>[2026] ARTA 130</em>, and Australian reporting. Outages are separated carefully from breaches, because facts age better than panic. Future doors stay wax-sealed until their day is written up. No cookies or ad trackers; fonts are served from this site and visits are counted with cookieless Cloudflare Web Analytics. Illustrations were made with AI tools. <a href="https://github.com/tamdrinhq/2026-security-advent-calendar/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">© 2026 Tamdrin. All rights reserved.</a>
             </p>
           </details>
         </div>
       </section>
 
       <!-- TAB 2: The 2026 Wave (Non-exact-date 2026 incidents & milestones) -->
-      <section class="tab-panel" id="panel-wave" data-panel="wave" role="tabpanel" hidden>
+      <section class="tab-panel" id="panel-wave" data-panel="wave" role="tabpanel" aria-labelledby="tab-wave" hidden>
         <div class="wrap">
           <div class="section-intro">
             <h2>The 2026 Wave</h2>
@@ -171,7 +175,7 @@
       </section>
 
       <!-- TAB 3: Media Archives (Strictly 2026 Calendar Year, NO search placeholder) -->
-      <section class="tab-panel" id="panel-archives" data-panel="archives" role="tabpanel" hidden>
+      <section class="tab-panel" id="panel-archives" data-panel="archives" role="tabpanel" aria-labelledby="tab-archives" hidden>
         <div class="wrap">
           <div class="section-intro">
             <h2>Media Archives</h2>
@@ -196,8 +200,8 @@
         </div>
       </section>
 
-      <!-- TAB 3: Protect Yourself (Purely Visual & Informational) -->
-      <section class="tab-panel" id="panel-protect" data-panel="protect" role="tabpanel" hidden>
+      <!-- TAB 4: Protect Yourself (Purely Visual & Informational) -->
+      <section class="tab-panel" id="panel-protect" data-panel="protect" role="tabpanel" aria-labelledby="tab-protect" hidden>
         <div class="wrap">
           <div class="section-intro">
             <h2>Protect Yourself</h2>
@@ -245,7 +249,7 @@
     </div>
   </div>
 
-  <dialog class="dossier-dialog" id="dossier-dialog" aria-labelledby="dossier-title"></dialog>
+  <dialog class="dossier-dialog" id="dossier-dialog" aria-labelledby="dossier-title"><div id="dossier-body"></div></dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script type="module" src="assets/app.js"></script>

@@ -1,14 +1,14 @@
 // Unified 1480s Flemish Book of Hours Australian illuminated manuscript artwork.
 // Corners, all December 2026 doors & postcards, The 2026 Wave cards, and all
-// 6 Protect Yourself plates use bespoke pen-and-watercolor miniatures under assets/medieval/.
+// 6 Protect Yourself plates use AI-generated pen-and-watercolor miniatures under assets/medieval/.
 // © 2026 Tamdrin. All rights reserved (see LICENSE).
 
 export function renderStorybookCorners() {
   return `
-    <img class="corner-art corner-tl" src="assets/medieval/corner-tl.png" alt="" width="720" height="720" decoding="async" />
-    <img class="corner-art corner-tr" src="assets/medieval/corner-tr.png" alt="" width="720" height="720" decoding="async" />
-    <img class="corner-art corner-bl" src="assets/medieval/corner-bl.png" alt="" width="720" height="720" decoding="async" />
-    <img class="corner-art corner-br" src="assets/medieval/corner-br.png" alt="" width="720" height="720" decoding="async" />
+    <img class="corner-art corner-tl" src="assets/medieval/corner-tl.webp" alt="" width="720" height="720" decoding="async" />
+    <img class="corner-art corner-tr" src="assets/medieval/corner-tr.webp" alt="" width="720" height="720" decoding="async" />
+    <img class="corner-art corner-bl" src="assets/medieval/corner-bl.webp" alt="" width="720" height="720" decoding="async" />
+    <img class="corner-art corner-br" src="assets/medieval/corner-br.webp" alt="" width="720" height="720" decoding="async" />
   `;
 }
 

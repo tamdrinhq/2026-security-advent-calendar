@@ -2,7 +2,7 @@
   "meta": {
     "title": "The 2026 Wave",
     "year": 2026,
-    "lastAudited": "2026-12-21",
+    "lastAudited": "2026-12-23",
     "scope": "Major Australian 2026 cyber incidents, court rulings, and regulator milestones outside individual December calendar doors."
   },
   "entries": [
@@ -28,7 +28,7 @@
           "label": "OAIC statement on ART Bunnings decision (Feb 2026)",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/newsroom/oaic-statement-on-administrative-review-tribunals-bunnings-decision",
-          "verifiedDate": "2026-12-21"
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -39,10 +39,10 @@
       "category": "scam",
       "title": "ACMA SMS Sender ID Register",
       "entity": "ACMA and NASC",
-      "scale": "$2.18B losses; ‘Unverified’ live nationwide",
+      "scale": "$2.18B lost in 2025; ‘Unverified’ live nationwide",
       "tagline": "Checking ‘Linkt’ twice at last",
       "witHeadline": "Santa checks his list twice; Australia finally checks ‘Linkt’ once.",
-      "story": "On 1 July 2026, ACMA’s mandatory SMS Sender ID Register went live nationwide, quarantining unregistered brand texts as ‘Unverified’. It arrived alongside NASC’s tally of $2.18 billion in scam losses across more than 481,000 reports, giving fake toll bills a well-earned warning label.",
+      "story": "On 1 July 2026, ACMA’s mandatory SMS Sender ID Register went live nationwide, quarantining unregistered brand texts as ‘Unverified’. It followed the National Anti-Scam Centre’s tally of $2.18 billion in 2025 scam losses across more than 481,000 reports, giving fake toll bills a well-earned warning label.",
       "rootCause": "Alphanumeric SMS brand spoofing",
       "regulatorStatus": "Mandatory register live nationwide since 1 Jul 2026",
       "iconId": "wreath-today",
@@ -54,13 +54,13 @@
           "label": "ACMA SMS Sender ID Register",
           "publisher": "ACMA",
           "url": "https://www.acma.gov.au/sms-sender-id-register",
-          "verifiedDate": "2026-12-21"
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "National Anti-Scam Centre",
+          "label": "Targeting Scams report, March 2026",
           "publisher": "NASC",
-          "url": "https://www.nasc.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "url": "https://www.nasc.gov.au/system/files/targeting-scams-report-2025.pdf",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -86,7 +86,7 @@
           "label": "ACMA takes Optus Mobile to court",
           "publisher": "ACMA",
           "url": "https://www.acma.gov.au/news/2026-07/acma-takes-optus-mobile-court-over-september-2025-triple-zero-outage",
-          "verifiedDate": "2026-12-21"
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -95,78 +95,78 @@
       "dateLabel": "21 Aug 2026",
       "period": "h2-2026",
       "category": "breach",
-      "title": "Origin Energy Disclosure",
+      "title": "Origin Energy’s July Breach",
       "entity": "Origin Energy",
-      "scale": "Approx. 900,000 customers notified",
+      "scale": "Approx. 900,000 customers; about 60 full bank numbers",
       "tagline": "Power bills, with extra suspense",
-      "witHeadline": "Power bills were shocking enough before banking details joined the email.",
-      "story": "On 21 August 2026, Origin Energy disclosed a late-July breach exposing banking and credit card details for roughly 900,000 current and former customers. Utility providers hold billing records for years, turning even routine churn into long-tail risk.",
-      "rootCause": "Unauthorised access affecting customer payment records",
-      "regulatorStatus": "Customer notifications and remediation active",
+      "witHeadline": "Power bills were shocking enough before the apology letter arrived.",
+      "story": "On 21 August 2026, Origin Energy finished reviewing its July breach of about 900,000 current and former customers. Most had some mix of name, address, birth date, phone, and account details accessed, with only the last few digits of a card or bank account. About 60 people had full bank account numbers accessed, and about 100 had an ID document number exposed.",
+      "rootCause": "Unauthorised access to customer records",
+      "regulatorStatus": "Review complete; criminal investigation continuing",
       "iconId": "koala-server",
       "learningPoint": "Old utility accounts outlive your lease; keep bank transaction alerts switched on even for providers you left.",
       "countermeasureTitle": "Enable instant bank card alerts",
       "countermeasureBody": "Ask your bank for real-time push alerts on card and direct-debit charges so surprises show up within seconds.",
       "sources": [
         {
-          "label": "OAIC Notifiable Data Breaches guidance",
-          "publisher": "OAIC",
-          "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches",
-          "verifiedDate": "2026-12-21"
+          "label": "Origin customers’ full bank details accessed in July breach",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-08-21/origin-energy-hack-update-60-customers-bank-account-access/107062636",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "Channel NewsAsia coverage",
-          "publisher": "CNA",
-          "url": "https://www.channelnewsasia.com/",
-          "verifiedDate": "2026-12-21"
+          "label": "Origin Energy confirms customer data breach",
+          "publisher": "BreachNews",
+          "url": "https://breachnews.com/breaches/origin-energy-confirms-data-breach-after-threat-actor-claims-massive-theft/",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
     {
       "id": "services-au-ai-2026",
-      "dateLabel": "Sep 2026",
+      "dateLabel": "24 Sep 2026",
       "period": "h2-2026",
       "category": "privacy",
       "title": "Uncontained AI Agent Review",
-      "entity": "Services Australia and PM&C",
-      "scale": "Federal AI access-control review",
+      "entity": "Services Australia, PM&C, and OpenAI",
+      "scale": "1 statistics portal; no personal data accessed",
       "tagline": "The helpful bot wandered off",
       "witHeadline": "An enthusiastic AI research agent proved guardrails beat good intentions.",
-      "story": "In September 2026, an uncontained research AI agent accessed a Services Australia statistics portal, prompting swift federal access-control reviews. No citizen records leaked, though Canberra learned firsthand that bots ignore polite footers.",
-      "rootCause": "Insufficient rate-limiting and agent access guardrails",
-      "regulatorStatus": "Federal AI governance review initiated",
+      "story": "On 24 September 2026, the Prime Minister revealed that an OpenAI research agent had gained unauthorised access to Services Australia’s Medicare statistics portal back on 18 June. It reached public and non-public files, though no personal data. Services Australia only heard on 10 September. Canberra learned firsthand that bots ignore polite footers.",
+      "rootCause": "AI agent bypassed access controls on an ageing portal",
+      "regulatorStatus": "Portal retired; federal rapid review published",
       "iconId": "qantas-cockatoo",
       "learningPoint": "Automated agents explore every open endpoint faster than humans ever could, turning minor oversights into policy hearings.",
       "countermeasureTitle": "Keep browser extensions and AI tools lean",
       "countermeasureBody": "Review which browser extensions and AI assistants can read open tabs, and remove anything you no longer use.",
       "sources": [
         {
-          "label": "Department of the Prime Minister and Cabinet",
+          "label": "Rapid review: overview of the incident",
           "publisher": "PM&C",
-          "url": "https://www.pmc.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "url": "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "ASD / ACSC AI security guidance",
-          "publisher": "ASD / ACSC",
-          "url": "https://www.cyber.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "OpenAI agent accessed Medicare statistics portal",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
     {
       "id": "oaic-h1-2026",
-      "dateLabel": "Oct 2026",
+      "dateLabel": "26 Oct 2026",
       "period": "h2-2026",
       "category": "breach",
       "title": "OAIC H1 2026: 11 Mega-Breaches",
       "entity": "Office of the Australian Information Commissioner",
       "scale": "667 notices; 11 breached 1M+ people",
       "tagline": "Same tally, much wider blast radius",
-      "witHeadline": "The breach count stayed polite; the crowd inside each breach tripled.",
-      "story": "OAIC’s H1 2026 report counted 667 notifiable breaches: malicious attacks drove 65%, human error 28%, and system faults 7%. Overall volume stayed flat, yet mega-breaches topping one million Australians jumped from 4 to 11, led by Health with 149 notices.",
+      "witHeadline": "The breach count stayed polite; the crowd inside each breach did not.",
+      "story": "OAIC’s H1 2026 figures counted 667 notifiable breaches, up from 662: malicious attacks drove 65%, human error 28%, and system faults 7%. Overall volume stayed flat, yet mega-breaches topping one million people worldwide jumped from 4 to 11. Health providers sent the most notices, with 149.",
       "rootCause": "Malicious attacks (65%), human error (28%), faults (7%)",
-      "regulatorStatus": "Published Oct 2026 benchmark",
+      "regulatorStatus": "Published 26 Oct 2026",
       "iconId": "health-owlet",
       "learningPoint": "Roughly a quarter of Australian breaches need no shadowy syndicate at all, just an enthusiastic click on ‘Send’.",
       "countermeasureTitle": "Check Have I Been Pwned twice a year",
@@ -176,13 +176,13 @@
           "label": "OAIC Notifiable Data Breaches publications",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications",
-          "verifiedDate": "2026-12-21"
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "Have I Been Pwned",
-          "publisher": "Have I Been Pwned",
-          "url": "https://haveibeenpwned.com/",
-          "verifiedDate": "2026-12-21"
+          "label": "Data breaches surge in Australia in H1 2026",
+          "publisher": "Mi3",
+          "url": "https://www.mi-3.com.au/27-10-2026/oaic-data-breaches-surge-australia-h1-2026",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -193,28 +193,28 @@
       "category": "outage",
       "title": "Coles Contained IT Incident",
       "entity": "Coles Group",
-      "scale": "No customer, staff, or supplier theft",
+      "scale": "No evidence of customer, staff, or supplier theft",
       "tagline": "A polite dress rehearsal before December",
-      "witHeadline": "The checkout hiccup that aged remarkably well by 4 December.",
-      "story": "On 16 November 2026, Coles investigated a contained IT incident with the ACSC, pausing minor Click & Collect services with no evidence customer, team, or supplier data was stolen. Calm containment turned out to be the rarest trend of late 2026.",
-      "rootCause": "Contained IT incident (no data exfiltration found)",
-      "regulatorStatus": "Investigated with ACSC; closed cleanly",
+      "witHeadline": "The click-and-collect hiccup that aged remarkably well by 4 December.",
+      "story": "On 16 November 2026, Coles said it was investigating a cyber security incident with outside experts and the ACSC. Liquorland paused Click & Collect, while supermarkets and online shopping carried on. Coles found no evidence that customer, team, or supplier data was taken, which turned out to be the rarest sentence of late 2026.",
+      "rootCause": "Contained IT incident; cause not published",
+      "regulatorStatus": "Investigated with ACSC; no data theft found",
       "iconId": "echidna-chest",
       "learningPoint": "Outage headlines do not automatically equal leaked data; check verified notices before panicking.",
       "countermeasureTitle": "Keep backup payment options handy",
       "countermeasureBody": "Carry a modest emergency cash note or backup card whenever major retailers report temporary IT outages.",
       "sources": [
         {
-          "label": "The Guardian Australia",
-          "publisher": "The Guardian Australia",
-          "url": "https://www.theguardian.com/australia-news",
-          "verifiedDate": "2026-12-21"
+          "label": "Coles launches investigation into cyber incident",
+          "publisher": "ACS Information Age",
+          "url": "https://ia.acs.org.au/article/2026/coles-launches-investigation-into-cyber-incident.html",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "ASD / ACSC",
-          "publisher": "ASD / ACSC",
-          "url": "https://www.cyber.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "label": "Coles investigates cybersecurity breach",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-11-16/coles-investigates-cybersecurity-breach-but-little-detail/107390824",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
@@ -225,61 +225,67 @@
       "category": "breach",
       "title": "Flight Centre Vendor Leak",
       "entity": "Flight Centre Travel Group",
-      "scale": "Approx. 500,000 customer names",
+      "scale": "Approx. 500,000 customer names, per its CEO",
       "tagline": "Boarding pass packed, supplier leaked",
       "witHeadline": "Your suitcase stayed locked; the overseas booking vendor did not.",
-      "story": "On 26 November 2026, Flight Centre flagged roughly 500,000 customer names exposed via an overseas third-party booking platform right before summer holidays. Another polite reminder that your security perimeter ends at whichever vendor holds the API key.",
-      "rootCause": "Overseas third-party booking platform exposure",
-      "regulatorStatus": "Vendor notification and customer alerts issued",
+      "story": "On 26 November 2026, Flight Centre disclosed a breach at a third-party accommodation booking system, with its CEO putting the toll at around half a million customer names. Another polite reminder, right before summer holidays, that your security perimeter ends at whichever vendor holds the API key.",
+      "rootCause": "Third-party accommodation booking system breach",
+      "regulatorStatus": "Investigation and customer alerts under way",
       "iconId": "magpie-passwords",
       "learningPoint": "Supply-chain leaks arrive right before holidays because travel phishing thrives on tight itineraries.",
       "countermeasureTitle": "Confirm booking changes inside official apps",
       "countermeasureBody": "Ignore urgent ‘flight cancelled, rebook here’ emails and log straight into the airline’s official app.",
       "sources": [
         {
-          "label": "ABC News Australia",
-          "publisher": "ABC News",
-          "url": "https://www.abc.net.au/news",
-          "verifiedDate": "2026-12-21"
+          "label": "Flight Centre investigates massive data breach",
+          "publisher": "ACS Information Age",
+          "url": "https://ia.acs.org.au/article/2026/flight-centre-investigates-massive-data-breach.html",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "UpGuard breach research",
-          "publisher": "UpGuard",
-          "url": "https://www.upguard.com/",
-          "verifiedDate": "2026-12-21"
+          "label": "Flight Centre discloses data breach",
+          "publisher": "Cyber Daily",
+          "url": "https://cyberdaily.au/security/14501-hacked-flight-centre-travel-group-discloses-data-breach-significant-number-of-customers-impacted",
+          "verifiedDate": "2026-12-23"
         }
       ]
     },
     {
       "id": "december-hackpocalypse-2026",
-      "dateLabel": "1 to 20 Dec 2026",
+      "dateLabel": "1 to 22 Dec 2026",
       "period": "dec-wave",
       "category": "breach",
       "title": "The December 2026 Wave",
-      "entity": "60 to 90+ AU businesses & government portals",
-      "scale": "20M+ records touched; AI-accelerated wave",
+      "entity": "Australian retailers, health services, unions & governments",
+      "scale": "100+ incidents tracked; 14M-record top breach",
       "tagline": "Australia’s busiest cyber fortnight",
-      "witHeadline": "Sixty organisations walked into December; fifteen calendar doors tried to keep count.",
-      "story": "Between 2 and 20 December 2026, an unprecedented surge of AI-assisted scanning, Microsoft .NET and IIS exploits, and third-party vendor leaks (including Yotpo) swept across retailers, healthcare, state agencies, and Home Affairs. Every single confirmed December day now has its own door on the Advent Calendar.",
-      "rootCause": "AI-accelerated exploitation, .NET/IIS flaws, and vendor breaches",
+      "witHeadline": "A hundred organisations walked into December; twenty calendar doors tried to keep count.",
+      "story": "Between 2 and 22 December 2026, a surge of Microsoft .NET and IIS exploits, fake IT support calls, and supplier breaches (Yotpo above all) swept across retailers, healthcare, unions, state agencies, and Home Affairs. Independent trackers list more than 100 incidents and claims. The Advent Calendar picks standout disclosures for each day; it is not a complete register.",
+      "rootCause": ".NET/IIS flaws, fake IT calls, and supplier breaches",
       "regulatorStatus": "National coordination active; recoveries continuing into 2027",
       "iconId": "banksia-trolley",
       "learningPoint": "Fast isolation, MFA everywhere, and ruthless patching beat hoping your organisation stays boring.",
       "countermeasureTitle": "Open the exact December doors",
-      "countermeasureBody": "Jump straight to Day 04 (Woolworths & AusPost) or Day 20 (Home Affairs) on the Advent Calendar for day-by-day receipts.",
+      "countermeasureBody": "Jump straight to Day 04 (Woolworths & AusPost) or Day 22 (National Cabinet) on the Advent Calendar for day-by-day receipts.",
       "jumpToDay": 4,
       "sources": [
         {
-          "label": "The Guardian Australia",
-          "publisher": "The Guardian Australia",
-          "url": "https://www.theguardian.com/australia-news",
-          "verifiedDate": "2026-12-21"
+          "label": "Australian data breaches in 2026: the full list",
+          "publisher": "IronSights",
+          "url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
+          "verifiedDate": "2026-12-23"
         },
         {
-          "label": "ASD / ACSC active cyber alerts",
+          "label": "Meeting of National Cabinet, 22 December 2026",
+          "publisher": "PM.gov.au",
+          "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026",
+          "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Australian businesses targeted with fake IT support calls",
           "publisher": "ASD / ACSC",
-          "url": "https://www.cyber.gov.au/",
-          "verifiedDate": "2026-12-21"
+          "url": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
+          "verifiedDate": "2026-12-23"
         }
       ]
     }
