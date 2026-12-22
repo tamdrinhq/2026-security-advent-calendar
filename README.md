@@ -28,9 +28,6 @@ python -m http.server 8000
 - [Sources & Audit Methodology](docs/sources-and-audit.md)
 - [Contributing](CONTRIBUTING.md)
 
-## Licensing
+## Copyright
 
-Dual licensed so both code and creative satire are easy to reuse responsibly:
-
-- **Code & workflows:** [MIT License](LICENSE)
-- **Editorial text, datasets & artwork:** [CC BY 4.0](LICENSE-CONTENT)
+© 2026 Tamdrin. All rights reserved. See [LICENSE](LICENSE).

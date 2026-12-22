@@ -1,7 +1,7 @@
 // Unified 1480s Flemish Book of Hours Australian illuminated manuscript artwork.
 // Corners, all December 2026 doors & postcards, The 2026 Wave cards, and all
 // 6 Protect Yourself plates use bespoke pen-and-watercolor miniatures under assets/medieval/.
-// Licensed under CC BY 4.0 (see LICENSE-CONTENT).
+// © 2026 Tamdrin. All rights reserved (see LICENSE).
 
 export function renderStorybookCorners() {
   return `

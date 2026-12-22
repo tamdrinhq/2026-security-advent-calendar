@@ -13,7 +13,6 @@
 .editorconfig text eol=lf
 .gitattributes text eol=lf
 LICENSE text eol=lf
-LICENSE-CONTENT text eol=lf
 
 *.png  binary
 *.jpg  binary

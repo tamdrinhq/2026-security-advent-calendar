@@ -29,7 +29,4 @@ All pull requests run `node scripts/validate.mjs` via GitHub Actions.
 
 ## Licensing
 
-By contributing, you agree that:
-
-- Code, scripts, stylesheets, and workflows are licensed under **MIT** (`LICENSE`).
-- Editorial copy, dataset updates, documentation, and original SVG artwork are licensed under **CC BY 4.0** (`LICENSE-CONTENT`).
+This project is © 2026 Tamdrin. All rights reserved (see `LICENSE`). By contributing, you agree that Tamdrin may use, change and publish your contribution as part of this project.
