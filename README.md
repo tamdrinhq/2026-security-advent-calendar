@@ -9,7 +9,7 @@ An illustrated **1480s Flemish *Book of Hours*** Australian public-interest sati
 
 - **Live site:** https://tamdrinhq.github.io/2026-security-advent-calendar/
 - **I. Advent Calendar:** Exact-date December 2026 doors (`20` incident days, `2` printable Style A 6×4 holiday postcards for quiet days, `9` wax-sealed future days) and a brass breach counter.
-- **II. The 2026 Wave:** All major 2026 incidents, court rulings, and regulator milestones outside individual December doors.
+- **II. The 2026 Wave:** Standout 2026 incidents, court rulings, and regulator milestones outside individual December doors.
 - **III. Media Archives:** Strictly 2026 public reporting, ASX disclosures, and regulator updates with instant filtering.
 - **IV. Protect Yourself:** Six calm, illustrated Australian defence plates (informational only).
 

@@ -42,6 +42,18 @@ test.describe('content', () => {
     }
   });
 
+  test('every Media Archives button opens the door or dossier it names', async ({ page }) => {
+    await openSite(page);
+    await goToHash(page, '#archives');
+    const titleOf = (e) => e.relatedDay ? calendar.days.find((d) => d.day === e.relatedDay).title : wave.entries.find((w) => w.id === e.relatedWaveId).title;
+    // Click from inside the page: opening dozens of dossiers by hand is slow on CI's iPhone
+    for (const [i, entry] of media.entries.entries()) {
+      if (!entry.relatedDay && !entry.relatedWaveId) continue;
+      await page.locator('.timeline-row').nth(i).locator('.open-door-chip').evaluate((b) => b.click());
+      await expect(page.locator('#dossier-title')).toHaveText(titleOf(entry));
+    }
+  });
+
   test('no tab scrolls sideways and every image loads @layout', async ({ page }) => {
     await openSite(page);
     // The line above the title stays on one line wherever it fits by design

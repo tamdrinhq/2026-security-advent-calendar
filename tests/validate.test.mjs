@@ -66,6 +66,9 @@ rejects('a door with a mismatched incident date', cal, (c) => { openDoor(c).inci
 rejects('a missing day', cal, (c) => { c.days.pop(); }, /Expected 31 days/);
 rejects('a forgotten openThroughDay', cal, (c) => { c.meta.openThroughDay -= 1; }, /openThroughDay is/);
 rejects('a media entry linked to the wrong door', med, (m) => { const e = linked(m); e.relatedDay = e.relatedDay === 2 ? 3 : 2; }, /but links to Day/);
+rejects('a follow-up dated before its door', med, (m) => { const e = m.entries.find((x) => x.followUp); e.dateISO = '2026-12-02'; }, /but links to Day/);
+rejects('a December entry the December filter would miss', med, (m) => { linked(m).period = 'h2-2026'; }, /has period/);
+rejects('an open door with no archive entry', med, (m) => { m.entries = m.entries.filter((x) => x.relatedDay !== 13); }, /Day 13 has no Media Archives entry/);
 rejects('a breach reported on a quiet-day postcard', cal, (c) => {
   const day = c.days.find((d) => d.day === 4);
   Object.assign(day, { status: 'postcard', greeting: 'x', body: 'x', postmark: 'x' });
