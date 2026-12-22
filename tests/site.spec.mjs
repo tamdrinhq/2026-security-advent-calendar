@@ -53,8 +53,11 @@ test.describe('content', () => {
       // Lazy images load as they are scrolled to, so walk down the page once
       const heights = await page.evaluate(() => [window.innerHeight, document.documentElement.scrollHeight]);
       for (let y = 0; y <= heights[1]; y += heights[0]) {
-        await page.evaluate((top) => window.scrollTo({ top, behavior: 'instant' }), y);
-        await page.waitForTimeout(50);
+        // Lazy loading starts when a frame is drawn, so wait for real frames, not a fixed time
+        await page.evaluate((top) => new Promise((done) => {
+          window.scrollTo({ top, behavior: 'instant' });
+          requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(done, 50)));
+        }), y);
       }
       await expect.poll(() => page.locator(`#panel-${tab} img, .corner-art`).evaluateAll((all) =>
         all.filter((i) => !(i.complete && i.naturalWidth)).map((i) => i.getAttribute('src'))), { timeout: 10_000 }).toEqual([]);
