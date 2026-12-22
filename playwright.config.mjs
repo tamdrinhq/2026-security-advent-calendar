@@ -6,6 +6,7 @@ const baseURL = 'http://127.0.0.1:4173/2026-security-advent-calendar/';
 export default defineConfig({
   testDir: 'tests',
   testMatch: '*.spec.mjs',
+  timeout: 90_000, // WebKit is slow on GitHub's machines, and the door tests grow until day 31
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? [['github'], ['list']] : 'list',

@@ -50,11 +50,14 @@ test.describe('content', () => {
       await page.locator(`#tab-${tab}`).click();
       await expect(page.locator(`#panel-${tab}`)).toBeVisible();
       expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
-      // Lazy images only load once scrolled to
-      for (const img of await page.locator(`#panel-${tab} img, .corner-art`).all()) {
-        await img.scrollIntoViewIfNeeded();
-        await expect.poll(() => img.evaluate((i) => i.naturalWidth)).toBeGreaterThan(0);
+      // Lazy images load as they are scrolled to, so walk down the page once
+      const heights = await page.evaluate(() => [window.innerHeight, document.documentElement.scrollHeight]);
+      for (let y = 0; y <= heights[1]; y += heights[0]) {
+        await page.evaluate((top) => window.scrollTo({ top, behavior: 'instant' }), y);
+        await page.waitForTimeout(50);
       }
+      await expect.poll(() => page.locator(`#panel-${tab} img, .corner-art`).evaluateAll((all) =>
+        all.filter((i) => !(i.complete && i.naturalWidth)).map((i) => i.getAttribute('src'))), { timeout: 10_000 }).toEqual([]);
     }
   });
 
