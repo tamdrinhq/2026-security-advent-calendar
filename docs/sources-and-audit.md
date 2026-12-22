@@ -18,7 +18,7 @@
 
 - **Bunnings FRT (`[2026] ARTA 130`, 4 Feb 2026):** ART set aside the APP 3.3 consent breach under the `s 16A` retail-violence and safety exemption, while **affirming breaches of APP 1.2, 1.3, and 5.1** on public notice and governance.
 - **ACMA SMS Sender ID Register (1 Jul 2026):** Enforced nationwide; unregistered alphanumeric sender IDs are over-stamped into a separate `"Unverified"` thread.
-- **ACMA v Optus Mobile (Jul 2026):** Federal Court civil proceedings alleging 1,005 emergency-call contraventions from the September 2025 Triple Zero outage.
+- **ACMA v Optus Mobile (30 Jul 2026):** Federal Court civil proceedings alleging 1,005 emergency-call contraventions from the September 2025 Triple Zero outage.
 - **OAIC H1 2026 NDB Report (Oct 2026):** 667 notifications (Jan to Jun 2026), **11 breaches affecting more than 1M people worldwide** (up from 4); 65% malicious, 28% human error, 7% system fault; Health #1 sector (149 notices).
 - **Origin Energy (Jul and Dec 2026):** The July breach affected about 900,000 customers, but only about 60 had full bank account numbers accessed. The 1Bill (14 Dec) and customer portal (16 Dec) incidents are separate.
 - **Woolworths (4 Dec 2026):** 14 million is the number of records in the database, not a count of people.

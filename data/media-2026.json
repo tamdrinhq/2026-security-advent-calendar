@@ -320,7 +320,8 @@
       "relatedDay": null,
       "relatedWaveId": "oaic-h1-2026",
       "articles": [
-        { "outlet": "OAIC", "title": "OAIC Notifiable Data Breaches publications", "url": "https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications" },
+        { "outlet": "OAIC", "title": "Large-scale data breaches on the rise", "url": "https://www.oaic.gov.au/news/media-centre/large-scale-data-breaches-on-the-rise,-latest-oaic-statistics-reveal" },
+        { "outlet": "Hindsight Legal", "title": "OAIC data breach statistics 2026", "url": "https://www.hindsightlegal.com.au/oaic-data-breach-statistics-2026" },
         { "outlet": "Mi3", "title": "Data breaches surge in Australia in H1 2026", "url": "https://www.mi-3.com.au/27-10-2026/oaic-data-breaches-surge-australia-h1-2026" }
       ]
     },
@@ -359,8 +360,8 @@
     },
     {
       "id": "2026-07-acma-optus-court",
-      "dateISO": "2026-07-20",
-      "dateDisplay": "JUL 2026",
+      "dateISO": "2026-07-30",
+      "dateDisplay": "30 JUL 2026",
       "period": "h2-2026",
       "category": "regulator",
       "badgeLabel": "Federal Court",
