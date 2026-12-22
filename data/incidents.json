@@ -5,9 +5,9 @@
     "calendarYear": 2026,
     "calendarMonth": 12,
     "totalDays": 31,
-    "openThroughDay": 21,
-    "daysSinceLastMajorBreach": 1,
-    "lastAudited": "2026-12-21",
+    "openThroughDay": 22,
+    "daysSinceLastMajorBreach": 0,
+    "lastAudited": "2026-12-22",
     "licenseCode": "MIT",
     "licenseContent": "CC BY 4.0",
     "disclaimer": "Strictly 2026 public-interest satire grounded in regulator findings, ASX disclosures, and Australian reporting."
@@ -622,7 +622,53 @@
       "greeting": "Merry Christmas & a Calm 2027",
       "body": "No new standalone Australian breach disclosed today. Canberra did delay the new Scams Prevention Framework to July 2027, so our wombat recommends keeping that padlock firmly shut in the meantime."
     },
-    { "day": 22, "dateLabel": "22 Dec 2026", "status": "sealed", "sealNote": "Still sealed. We refuse to spoil Tuesday’s trading halt." },
+    {
+      "day": 22,
+      "dateLabel": "22 Dec 2026",
+      "status": "openable",
+      "slug": "national-cabinet-qld-health-jb-hifi-dec-22",
+      "title": "National Cabinet, Qld Health & JB Hi-Fi",
+      "entity": "National Cabinet, Queensland Health, JB Hi-Fi & State Trustees",
+      "incidentDate": "22 Dec 2026",
+      "category": "breach",
+      "is2026Wave": true,
+      "scale": "1,089 ASD reports (+70%); 28,965 Qld Health + JB Hi-Fi",
+      "tagline": "The brass counter lasted twenty-four hours",
+      "witHeadline": "The quiet streak survived one whole day before National Cabinet logged onto Zoom.",
+      "story": "On Tuesday 22 December 2026, Prime Minister Anthony Albanese convened an emergency National Cabinet as ASD Director-General Abigail Bradshaw revealed 1,089 cyber incident reports since 1 July (up 70% year on year). The same day brought third-party breach notices from Queensland Health (28,965 people and 6,841 businesses via its Maple licensing platform; zero clinical records affected), JB Hi-Fi, and State Trustees Victoria. Leaders urged Australians not to panic-buy and warned of a second wave of AI-driven impersonation scams.",
+      "rootCause": "Third-party platform exposures and AI-accelerated criminal syndicates",
+      "regulatorStatus": "Emergency National Cabinet; ASD, OAIC & state agencies active",
+      "iconId": "emu-cctv",
+      "learningPoint": "Even when core hospital or retail systems stay intact, one third-party licensing or vendor portal can hand scammers a verified directory.",
+      "countermeasureTitle": "Brace for the holiday impersonation wave",
+      "countermeasureBody": "Turn on passkeys or authenticator-app MFA tonight, agree on a family callback word for urgent calls, and ignore every unexpected licence or delivery link.",
+      "sources": [
+        {
+          "label": "Prime Minister of Australia",
+          "publisher": "PM.gov.au",
+          "url": "https://www.pm.gov.au/",
+          "verifiedDate": "2026-12-22"
+        },
+        {
+          "label": "National Cabinet, Qld Health, JB Hi-Fi & State Trustees reporting",
+          "publisher": "The Guardian Australia",
+          "url": "https://www.theguardian.com/australia-news",
+          "verifiedDate": "2026-12-22"
+        },
+        {
+          "label": "ASD / ACSC active cyber guidance",
+          "publisher": "ASD / ACSC",
+          "url": "https://www.cyber.gov.au/",
+          "verifiedDate": "2026-12-22"
+        },
+        {
+          "label": "Queensland Health public notices",
+          "publisher": "Queensland Health",
+          "url": "https://www.health.qld.gov.au/",
+          "verifiedDate": "2026-12-22"
+        }
+      ]
+    },
     { "day": 23, "dateLabel": "23 Dec 2026", "status": "sealed", "sealNote": "Sealed until 23 December. Surely even threat actors pack an esky eventually." },
     { "day": 24, "dateLabel": "24 Dec 2026", "status": "sealed", "sealNote": "Christmas Eve remains sealed. Turn on auto-updates before the pavlova arrives." },
     { "day": 25, "dateLabel": "25 Dec 2026", "status": "sealed", "sealNote": "One modest Christmas wish: the brass counter reaches ‘05’." },

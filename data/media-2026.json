@@ -2,10 +2,28 @@
   "meta": {
     "title": "2026 Australian Security Media Archive",
     "year": 2026,
-    "lastAudited": "2026-12-21",
+    "lastAudited": "2026-12-22",
     "scope": "Publicly reported 2026 Australian cyber incidents, ASX disclosures, and regulator updates."
   },
   "entries": [
+    {
+      "id": "2026-12-22-national-cabinet-qld-health-jb-hifi",
+      "dateISO": "2026-12-22",
+      "dateDisplay": "22 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "National Cabinet & Breaches",
+      "headline": "Emergency National Cabinet as Qld Health, JB Hi-Fi & State Trustees Disclose Leaks",
+      "summary": "First Ministers convened as ASD reported 1,089 incidents since July (+70% year on year) and Minister Tony Burke warned of an AI-fuelled second wave of holiday scams. Queensland Health confirmed a third-party Maple platform leak (28,965 individuals, 6,841 businesses; no clinical files) alongside vendor breach notices from JB Hi-Fi and State Trustees Victoria.",
+      "affected": "28,965 Qld Health + JB Hi-Fi & State Trustees",
+      "relatedDay": 22,
+      "articles": [
+        { "outlet": "PM.gov.au", "title": "National Cabinet cyber security update", "url": "https://www.pm.gov.au/" },
+        { "outlet": "The Guardian", "title": "National Cabinet & 22 Dec breach coverage", "url": "https://www.theguardian.com/australia-news" },
+        { "outlet": "ASD / ACSC", "title": "Holiday cyber readiness & alerts", "url": "https://www.cyber.gov.au/" },
+        { "outlet": "Queensland Health", "title": "Public notices & updates", "url": "https://www.health.qld.gov.au/" }
+      ]
+    },
     {
       "id": "2026-12-20-home-affairs-kmart-aldi",
       "dateISO": "2026-12-20",

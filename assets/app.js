@@ -631,18 +631,28 @@ function initEasterEggs() {
     }
   }
 
-  // Easter Egg #2: 5-Click Breach Counter Glitch ("02" -> back to honest "01")
+  // Easter Egg #2: 5-Click Breach Counter Glitch (glitches upward, snaps back to live count)
   const plaque = document.getElementById('breach-plaque');
   if (plaque) {
     plaque.addEventListener('click', () => {
+      const daysNum = state.calendar?.meta?.daysSinceLastMajorBreach ?? 0;
+      const digits = String(daysNum).padStart(2, '0');
       state.plaqueClicks += 1;
       if (state.plaqueClicks >= 5) {
         state.plaqueClicks = 0;
-        runSplitFlap('01', ['07', '05', '02', '00']);
-        showToast('Checked the ASX again. Still 01 quiet day. Touch wood.');
+        runSplitFlap(digits, ['07', '05', '02', '01']);
+        showToast(
+          daysNum === 0
+            ? 'Checked the ASX and Canberra again. Still 00. Nobody panic-buy.'
+            : `Checked the ASX again. Still ${digits} quiet day(s). Touch wood.`
+        );
       } else {
-        runSplitFlap('01');
-        showToast('Checked again. Still 01 day since Home Affairs (20 Dec).');
+        runSplitFlap(digits);
+        showToast(
+          daysNum === 0
+            ? 'Checked again. Back to 00 after National Cabinet, Qld Health & JB Hi-Fi (22 Dec).'
+            : `Checked again. ${digits} quiet day(s) and counting.`
+        );
       }
     });
   }
@@ -784,7 +794,7 @@ function wireEvents() {
   document.addEventListener('keydown', (e) => {
     if (!state.activeDay || !state.calendar) return;
     if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
-    const maxDay = state.calendar.meta.openThroughDay || 21;
+    const maxDay = state.calendar.meta.openThroughDay || 22;
     if (e.key === 'ArrowLeft' && state.activeDay > 1) openDossier(state.activeDay - 1);
     if (e.key === 'ArrowRight' && state.activeDay < maxDay) openDossier(state.activeDay + 1);
   });
