@@ -77,7 +77,7 @@
       "rootCause": "Unauthorised database access and detection window",
       "regulatorStatus": "Public disclosure (My Dan’s); containment begun (Woolworths)",
       "iconId": "inbox-possum",
-      "learningPoint": "Between the moment an intrusion is spotted and the moment a press release lands, the clock is already ticking for phishing crews.",
+      "learningPoint": "Between the moment an intruder is spotted and the moment the ‘we take your privacy seriously’ email lands, phishing crews are already warming up their copy-paste keys.",
       "countermeasureTitle": "Bookmark your actual loyalty apps",
       "countermeasureBody": "Ignore urgent ‘confirm your account’ texts after breach headlines. Check notifications only inside official apps.",
       "sources": [
@@ -159,7 +159,7 @@
       "rootCause": "Portal cloud storage (PetSure); ticketing supplier (Village Roadshow)",
       "regulatorStatus": "Affected customers contacted; investigations continuing",
       "iconId": "petsure-coaster",
-      "learningPoint": "The company you bought from is rarely the only one holding your details. Its storage and its suppliers hold them too.",
+      "learningPoint": "Hand over your details for a vet bill or a Gold Coast theme park ticket, and half a dozen cloud buckets and contractors quietly come along for the ride.",
       "countermeasureTitle": "Upload the minimum, then tidy up",
       "countermeasureBody": "Send only the pages a claim or booking needs, and ask companies to delete old documents once the job is done.",
       "sources": [
@@ -323,7 +323,7 @@
       "rootCause": "Public register breach; third-party portal host; active .NET exploits",
       "regulatorStatus": "Disclosures made; ASD critical alerts active",
       "iconId": "kangaroo-shield",
-      "learningPoint": "Business and government portals hold real people’s details too, and they are often the last systems anyone remembers to check.",
+      "learningPoint": "Public registers and work portals hold real Aussies’ details too, usually tucked away in the back cupboard nobody remembers to lock.",
       "countermeasureTitle": "Give your work details the same care",
       "countermeasureBody": "Treat emails quoting your business account or practitioner listing as unverified until you have checked through the official site.",
       "sources": [
@@ -364,7 +364,7 @@
       "category": "scam",
       "is2026Wave": true,
       "scale": "25+ organisations hit; fake Teams IT calls",
-      "tagline": "Fake IT support calls in Teams",
+      "tagline": "Uninvited ‘IT support’ on a Friday",
       "witHeadline": "National coordination went live the moment fake IT support started ringing on Teams.",
       "story": "On Friday 11 December 2026, the Prime Minister said the National Coordination Mechanism had been convened, bringing agencies and affected companies together. ASD’s ACSC issued its third critical alert in two days, this one on Microsoft IIS flaws, after warning about callers posing as IT support on Teams. Monash IVF won an interim NSW Supreme Court injunction over its stolen patient data, on the last day of an intrusion into Professionals Australia’s Microsoft 365 documents.",
       "rootCause": "IIS server exploits and fake IT support calls on Teams",
@@ -540,7 +540,7 @@
       "rootCause": "Three separate incidents, one at an outside provider",
       "regulatorStatus": "Police and Cyber Security NSW investigating",
       "iconId": "nsw-three-doors",
-      "learningPoint": "Incidents that share a headline do not always share a cause. Check what each agency actually says before joining the dots.",
+      "learningPoint": "Three agencies sharing a Tuesday headline does not mean they share one hacker. Read past the banner before breaking out the red string.",
       "countermeasureTitle": "Use direct .gov.au bookmarks only",
       "countermeasureBody": "Never sign into state portals from search ads or SMS alerts during active agency incident notices.",
       "sources": [
