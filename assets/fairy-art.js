@@ -36,6 +36,7 @@ const DOOR_ART_MAP = {
   'lyrebird-ministry': 'assets/medieval/doors/day-21.jpg',
   'wombat-padlock': 'assets/medieval/doors/postcard-wombat.jpg',
   'wave-vic-education': 'assets/medieval/wave/vic-education.jpg',
+  'wave-bunnings-art': 'assets/medieval/wave/bunnings-art.jpg',
   'wave-youx': 'assets/medieval/wave/youx.jpg',
   'wave-viq-courts': 'assets/medieval/wave/viq-courts.jpg',
   'wave-nsw-treasury': 'assets/medieval/wave/nsw-treasury.jpg',
