@@ -57,7 +57,14 @@ const DOOR_ART_MAP = {
   'koala-trolley-2027': 'assets/medieval/doors/day-16-trolley-2027.jpg',
   'wardrobe-unions': 'assets/medieval/doors/day-17-wardrobe.jpg',
   'lorikeet-thongs': 'assets/medieval/doors/day-18-kmart-thongs.jpg',
-  'wombat-decorative-lock': 'assets/medieval/doors/day-21-rolex-ikea.jpg'
+  'wombat-decorative-lock': 'assets/medieval/doors/day-21-rolex-ikea.jpg',
+  'council-mirrors': 'assets/medieval/doors/day-22-national-cabinet.jpg'
+};
+
+const SEALED_ART_MAP = {
+  standard: 'assets/medieval/doors/sealed-standard.jpg',
+  christmas: 'assets/medieval/doors/sealed-christmas.jpg',
+  nye: 'assets/medieval/doors/sealed-nye.jpg'
 };
 
 const GUIDE_ART_MAP = {
@@ -72,6 +79,12 @@ const GUIDE_ART_MAP = {
 export function getDoorArt(iconId) {
   const src = DOOR_ART_MAP[iconId] || DOOR_ART_MAP['kookaburra-sms'];
   return `<img class="door-vignette" src="${src}" alt="" width="420" height="420" loading="lazy" decoding="async" />`;
+}
+
+export function getSealedArt(dayNum) {
+  const key = (dayNum === 24 || dayNum === 25) ? 'christmas' : (dayNum === 31 ? 'nye' : 'standard');
+  const src = SEALED_ART_MAP[key];
+  return `<img class="seal-shutter-img" src="${src}" alt="" width="420" height="420" loading="lazy" decoding="async" />`;
 }
 
 export function getGuideArt(plateId) {

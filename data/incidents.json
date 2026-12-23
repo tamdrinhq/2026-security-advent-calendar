@@ -815,7 +815,7 @@
       "story": "On Tuesday 22 December 2026, Prime Minister Anthony Albanese convened National Cabinet as ASD Director-General Abigail Bradshaw reported 1,089 cyber incident reports since 1 July, up 70% on a year earlier. Health insurer nib said an internal document store holding 2020 to 2021 details of about 60,000 policyholders had been accessed, plus a separate supplier incident affecting fewer than 50 GU Health members. Queensland Health notified 28,965 people and 6,841 businesses that its third-party Maple licensing platform had been accessed, with no sign patient records were touched. JB Hi-Fi and State Trustees Victoria sent notices of their own. Shoppers were asked not to stockpile.",
       "rootCause": "Internal document store (nib); third-party platforms elsewhere",
       "regulatorStatus": "National Cabinet briefed; agencies investigating",
-      "iconId": "emu-cctv",
+      "iconId": "council-mirrors",
       "learningPoint": "Even when core hospital or retail systems stay intact, one third-party licensing or vendor portal can hand scammers a verified directory.",
       "countermeasureTitle": "Brace for the holiday impersonation wave",
       "countermeasureBody": "Turn on passkeys or authenticator-app MFA tonight, agree on a family callback word for urgent calls, and ignore every unexpected licence or delivery link.",

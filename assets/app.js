@@ -1,6 +1,7 @@
 import {
   renderStorybookCorners,
   getDoorArt,
+  getSealedArt,
   getGuideArt,
   renderSwoopingMagpie,
   renderPeekingPossum
@@ -254,6 +255,7 @@ function renderCalendar() {
       return `
         <div class="door-slot is-sealed" data-slot="${item.day}">
           <button type="button" class="door-btn" data-sealed="${item.day}">
+            <div class="seal-art-backdrop" aria-hidden="true">${getSealedArt(item.day)}</div>
             <span class="seal-ribbon" aria-hidden="true"></span>
             <span class="wax-seal">${item.day}</span>
             <span class="seal-date">${isDue ? 'Opening soon' : `Sealed until ${item.day} Dec`}</span>

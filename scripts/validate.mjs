@@ -55,7 +55,11 @@ for (const customDoor of [
   'assets/medieval/doors/day-16-trolley-2027.jpg',
   'assets/medieval/doors/day-17-wardrobe.jpg',
   'assets/medieval/doors/day-18-kmart-thongs.jpg',
-  'assets/medieval/doors/day-21-rolex-ikea.jpg'
+  'assets/medieval/doors/day-21-rolex-ikea.jpg',
+  'assets/medieval/doors/day-22-national-cabinet.jpg',
+  'assets/medieval/doors/sealed-standard.jpg',
+  'assets/medieval/doors/sealed-christmas.jpg',
+  'assets/medieval/doors/sealed-nye.jpg'
 ]) {
   if (!exists(customDoor)) fail(`Missing bespoke door miniature: ${customDoor}`);
   else {
