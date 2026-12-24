@@ -1,6 +1,5 @@
-// Unified 1480s Flemish Book of Hours Australian illuminated manuscript artwork.
-// Corners, all December 2026 doors & postcards, The 2026 Wave cards, and all
-// 6 Protect Yourself plates use AI-generated pen-and-watercolor miniatures under assets/medieval/.
+// Maps each iconId in data/ to its picture under assets/medieval/, and returns the <img> tags.
+// All of it is AI-generated artwork in one 1480s Flemish Book of Hours style.
 // © 2026 Tamdrin. All rights reserved (see LICENSE).
 
 export function renderStorybookCorners() {
@@ -12,6 +11,25 @@ export function renderStorybookCorners() {
   `;
 }
 
+// Stand-ins until bespoke pictures arrive: unused doors from the same set, and a door with an
+// hourglass where nothing fits. To replace one, add the new picture, point its line at it,
+// and move the line into DOOR_ART_MAP. Delete a stand-in file once nothing uses it.
+const WAITING_ART = 'assets/medieval/doors/sealed-nye.jpg';
+const PLACEHOLDER_ART_MAP = {
+  'service-shutdown': 'assets/medieval/doors/day-15.jpg',
+  'card-skimmer': 'assets/medieval/doors/day-14.jpg',
+  'wave-mackay-sugar': 'assets/medieval/doors/day-11.jpg',
+  'wave-partnered-health': 'assets/medieval/doors/day-12.jpg',
+  'wave-corrective-services-nsw': 'assets/medieval/doors/day-19.jpg',
+  'wave-lifeline': WAITING_ART,
+  'wave-napoleon-perdis': WAITING_ART,
+  'wave-doordash': WAITING_ART,
+  'wave-health-aged-care': WAITING_ART,
+  // Spare, for doors still to come
+  'possum-000': 'assets/medieval/doors/day-08.jpg',
+  'wombat-padlock': 'assets/medieval/doors/postcard-wombat.jpg'
+};
+
 const DOOR_ART_MAP = {
   'kookaburra-sms': 'assets/medieval/doors/day-01.jpg',
   'drinks-banksia': 'assets/medieval/doors/day-02.jpg',
@@ -20,34 +38,20 @@ const DOOR_ART_MAP = {
   'magpie-passwords': 'assets/medieval/doors/day-05.jpg',
   'koala-server': 'assets/medieval/doors/day-06.jpg',
   'kangaroo-shield': 'assets/medieval/doors/day-07.jpg',
-  'possum-000': 'assets/medieval/doors/day-08.jpg',
   'wrench-ddos': 'assets/medieval/doors/day-09.jpg',
   'echidna-chest': 'assets/medieval/doors/day-10.jpg',
-  'wombat-container': 'assets/medieval/doors/day-11.jpg',
-  'parmy-rx': 'assets/medieval/doors/day-12.jpg',
   'clinic-hearth': 'assets/medieval/doors/day-13.jpg',
-  'ticket-pizza': 'assets/medieval/doors/day-14.jpg',
-  'passkey-glider': 'assets/medieval/doors/day-15.jpg',
   'qantas-cockatoo': 'assets/medieval/doors/day-16.jpg',
   'health-owlet': 'assets/medieval/doors/day-17.jpg',
   'platypus-judge': 'assets/medieval/doors/day-18.jpg',
-  'emu-cctv': 'assets/medieval/doors/day-19.jpg',
   'wreath-today': 'assets/medieval/doors/day-20.jpg',
   'lyrebird-ministry': 'assets/medieval/doors/day-21.jpg',
-  'wombat-padlock': 'assets/medieval/doors/postcard-wombat.jpg',
   'wave-vic-education': 'assets/medieval/wave/vic-education.jpg',
   'wave-bunnings-art': 'assets/medieval/wave/bunnings-art.jpg',
   'wave-youx': 'assets/medieval/wave/youx.jpg',
   'wave-viq-courts': 'assets/medieval/wave/viq-courts.jpg',
   'wave-nsw-treasury': 'assets/medieval/wave/nsw-treasury.jpg',
   'wave-canvas-qlearn': 'assets/medieval/wave/canvas-qlearn.jpg',
-  'wave-mackay-sugar': 'assets/medieval/wave/mackay-sugar.jpg',
-  'wave-lifeline': 'assets/medieval/wave/lifeline.jpg',
-  'wave-partnered-health': 'assets/medieval/wave/partnered-health.jpg',
-  'wave-napoleon-perdis': 'assets/medieval/wave/napoleon-perdis.jpg',
-  'wave-doordash': 'assets/medieval/wave/doordash.jpg',
-  'wave-health-aged-care': 'assets/medieval/wave/health-aged-care.jpg',
-  'wave-corrective-services-nsw': 'assets/medieval/wave/corrective-services-nsw.jpg',
   'petsure-coaster': 'assets/medieval/doors/day-05-petsure.jpg',
   'quiet-firewall-hearth': 'assets/medieval/doors/day-06-quiet-hearth.jpg',
   'bendigo-trumpet': 'assets/medieval/doors/day-07-bendigo.jpg',
@@ -77,20 +81,17 @@ const GUIDE_ART_MAP = {
   'helpdesk-bell': 'assets/medieval/guide/plate-6.jpg'
 };
 
-export function getDoorArt(iconId) {
-  const src = DOOR_ART_MAP[iconId] || DOOR_ART_MAP['kookaburra-sms'];
-  return `<img class="door-vignette" src="${src}" alt="" width="420" height="420" loading="lazy" decoding="async" />`;
-}
+// The pictures are decorative (alt=""): the text beside each one carries the meaning
+const picture = (className, src) =>
+  `<img class="${className}" src="${src}" alt="" width="420" height="420" loading="lazy" decoding="async" />`;
+
+export const getDoorArt = (iconId) => picture('door-vignette', DOOR_ART_MAP[iconId] ?? PLACEHOLDER_ART_MAP[iconId]);
+
+export const getGuideArt = (plateId) => picture('guide-miniature', GUIDE_ART_MAP[plateId]);
 
 export function getSealedArt(dayNum) {
-  const key = (dayNum === 24 || dayNum === 25) ? 'christmas' : (dayNum === 31 ? 'nye' : 'standard');
-  const src = SEALED_ART_MAP[key];
-  return `<img class="seal-shutter-img" src="${src}" alt="" width="420" height="420" loading="lazy" decoding="async" />`;
-}
-
-export function getGuideArt(plateId) {
-  const src = GUIDE_ART_MAP[plateId] || GUIDE_ART_MAP['credit-freeze'];
-  return `<img class="guide-miniature" src="${src}" alt="" width="420" height="420" loading="lazy" decoding="async" />`;
+  const key = { 24: 'christmas', 25: 'christmas', 31: 'nye' }[dayNum] ?? 'standard';
+  return picture('seal-shutter-img', SEALED_ART_MAP[key]);
 }
 
 export function renderSwoopingMagpie() {

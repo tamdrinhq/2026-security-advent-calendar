@@ -20,6 +20,7 @@ export const test = base.extend({
     const problems = [];
     const origin = new URL(baseURL).origin;
     page.on('pageerror', (e) => problems.push(`script error: ${e.message}`));
+    page.on('console', (m) => { if (m.text().includes('Content Security Policy')) problems.push(m.text()); });
     page.on('response', (r) => {
       if (r.status() >= 400 && !r.request().isNavigationRequest()) problems.push(`${r.status()} ${r.url()}`);
     });

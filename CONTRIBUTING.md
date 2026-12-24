@@ -4,7 +4,7 @@ Thanks for helping keep Australia's unofficial December 2026 security advent cal
 
 ## What we welcome
 
-- **Citation corrections & updates:** Did an OAIC investigation move forward, a Federal Court penalty land, or a primary regulator link change? Open a PR updating `data/incidents.json` and `docs/sources-and-audit.md` with the canonical `https://` source URL and updated `verifiedDate`.
+- **Citation corrections & updates:** Did an OAIC investigation move forward, a Federal Court penalty land, or a primary regulator link change? Open a PR updating `data/incidents.json` with the `https://` address of the page itself, and set `verifiedDate` to the day you opened it. The door prints that date.
 - **Countermeasure improvements:** Keep advice concise, practical, free where possible, and grounded in official Australian guidance (ASD/ACSC, IDCARE, Scamwatch, NASC, OAIC, ACMA).
 - **Bug & accessibility fixes:** Improvements to keyboard navigation, contrast, screen-reader labels, or mobile stamp layout are always appreciated.
 
@@ -24,7 +24,7 @@ Entries cover Australian organisations, or the Australian arm of an overseas one
 # Preview locally
 python -m http.server 8000
 
-# Check data, dates, citations, links and documented counts (no install needed)
+# Check data, dates, citations, artwork, links and documented counts (no install needed)
 node scripts/validate.mjs
 
 # Run every check, including the browser tests

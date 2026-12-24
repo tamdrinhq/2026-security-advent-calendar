@@ -1,11 +1,105 @@
 {
   "meta": {
     "title": "2026 Australian Security Media Archive",
-    "year": 2026,
-    "lastAudited": "2026-12-23",
-    "scope": "Publicly reported 2026 Australian cyber incidents, ASX disclosures, and regulator updates."
+    "scope": "Publicly reported 2026 Australian cyber incidents, ASX disclosures, and regulator updates.",
+    "lastUpdated": "2026-12-25"
   },
   "entries": [
+    {
+      "id": "2026-12-24-matchworks",
+      "dateISO": "2026-12-24",
+      "dateDisplay": "24 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Employment Services",
+      "headline": "MatchWorks Tells 25,000 Clients Their Information Was Accessed",
+      "summary": "Some records held Centrelink reference numbers, disability details, or health information. Services Australia said a reference number alone cannot open a person’s records.",
+      "affected": "25,000 clients",
+      "relatedDay": 24,
+      "articles": [
+        { "outlet": "ABC News", "title": "Employment services provider MatchWorks targeted in cyber attack", "url": "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870" }
+      ]
+    },
+    {
+      "id": "2026-12-24-supre",
+      "dateISO": "2026-12-24",
+      "dateDisplay": "24 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Card Skimming",
+      "headline": "Supré Checkout Skimmed Card Details for Six Weeks",
+      "summary": "Code added through a third-party website tool copied full card details from online shoppers between 10 November and 24 December. Supré has switched the tool off and notified customers.",
+      "affected": "No total published",
+      "relatedDay": 24,
+      "articles": [
+        { "outlet": "ABC News", "title": "Supré card details skimming attack", "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746" }
+      ]
+    },
+    {
+      "id": "2026-12-24-praemium",
+      "dateISO": "2026-12-24",
+      "dateDisplay": "24 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Finance",
+      "headline": "Praemium Reports Incident at Wealth Platform",
+      "summary": "Names, contact details, birth dates, and account information may have been accessed in a secondary data environment. No client total was given.",
+      "affected": "No total published",
+      "relatedDay": 24,
+      "articles": [
+        { "outlet": "SRN News (Reuters)", "title": "Australia’s Praemium’s wealth management platform hit by cyberattack", "url": "https://srnnews.com/australias-praemiums-wealth-management-platform-hit-by-cyberattack/" },
+        { "outlet": "IronSights", "title": "Australian data breach tracker", "url": "https://ironsights.com.au/australian-data-breach-tracker" }
+      ]
+    },
+    {
+      "id": "2026-12-23-government-shutdown",
+      "dateISO": "2026-12-23",
+      "dateDisplay": "23 DEC 2026",
+      "period": "dec2026",
+      "category": "outage",
+      "badgeLabel": "Precautionary Shutdown",
+      "headline": "ASIC and Other Agencies Close Online Services Until 4 January",
+      "summary": "ASIC closed its registers and portals at 5pm on Australian Signals Directorate advice. The ATO, Treasury, and the employment department paused some services too. None of this followed a reported breach.",
+      "affected": "Business and government portals",
+      "relatedDay": 23,
+      "articles": [
+        { "outlet": "ASIC", "title": "Service availability", "url": "https://www.asic.gov.au/online-services/online-services-information-and-support/service-availability" },
+        { "outlet": "SBS News", "title": "Government services to go offline over Christmas amid heightened cyber attack risk", "url": "https://www.sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56" }
+      ]
+    },
+    {
+      "id": "2026-12-23-petbarn-smith-family-wehi",
+      "dateISO": "2026-12-23",
+      "dateDisplay": "23 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Retail & Charity",
+      "headline": "Petbarn and The Smith Family Send Warnings; WEHI Breach Reported",
+      "summary": "Petbarn said a customer database was accessed on 18 and 19 December, with no full card numbers in it. The Smith Family warned donors about supplier Funraisin, and SBS reported a breach involving WEHI’s volunteer blood donors.",
+      "affected": "No totals published",
+      "relatedDay": 23,
+      "articles": [
+        { "outlet": "Pet Industry News", "title": "Petbarn customer data exposed in cyber breach", "url": "https://petnews.com.au/petbarn-customer-data-exposed-in-cyber-breach/" },
+        { "outlet": "The Smith Family", "title": "Donor support", "url": "https://www.thesmithfamily.com.au/donor-support" },
+        { "outlet": "SBS News", "title": "Government services to go offline over Christmas amid heightened cyber attack risk", "url": "https://www.sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56" }
+      ]
+    },
+    {
+      "id": "2026-12-23-auspost-injunction",
+      "dateISO": "2026-12-23",
+      "dateDisplay": "23 DEC 2026",
+      "period": "dec2026",
+      "category": "regulator",
+      "badgeLabel": "Follow-Up",
+      "headline": "Court Extends Australia Post Injunction",
+      "summary": "The NSW Supreme Court continued its 17 December order against sharing, selling, or using the data stolen from Australia Post. It also requires copies to be taken down and destroyed.",
+      "affected": "5M AusPost customers",
+      "relatedDay": 8,
+      "followUp": true,
+      "articles": [
+        { "outlet": "Australia Post", "title": "Cyber security incident: interim injunction extension", "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident" }
+      ]
+    },
     {
       "id": "2026-12-22-national-cabinet-qld-health-jb-hifi",
       "dateISO": "2026-12-22",
@@ -86,7 +180,6 @@
       "headline": "Officeworks Caught in Bazaarvoice Review Breach",
       "summary": "Officeworks said reviewers’ emails, nicknames, and order IDs may have been accessed at review platform Bazaarvoice in October. Miele and Bondi Sands told customers the same week. This is separate from the Yotpo breach.",
       "affected": "Several retailers; no total",
-      "relatedDay": null,
       "relatedWaveId": "december-hackpocalypse-2026",
       "articles": [
         { "outlet": "IronSights", "title": "Australian data breach tracker", "url": "https://ironsights.com.au/australian-data-breach-tracker" },
@@ -135,7 +228,6 @@
       "headline": "AMP Bank Home Loan Files Accessed at Simpology",
       "summary": "Identity documents, personal details, and mortgage applications were accessed at lending technology supplier Simpology. AMP said its savings and transaction accounts were not affected.",
       "affected": "About 4,950 people",
-      "relatedDay": null,
       "relatedWaveId": "december-hackpocalypse-2026",
       "articles": [
         { "outlet": "Money Management", "title": "AMP Bank suffers cybersecurity breach", "url": "https://www.moneymanagement.com.au/amp-bank-suffers-cybersecurity-breach" },
@@ -157,6 +249,22 @@
         { "outlet": "Trust Nothing", "title": "Four unions tell members of supplier breaches", "url": "https://trustnothing.au/blog/unions-shared-provider-december-2026" },
         { "outlet": "Cyber Daily", "title": "Professionals Australia informs members of data breach", "url": "https://www.cyberdaily.au/security/14603-exclusive-stem-union-professionals-australia-informs-members-of-data-breach" },
         { "outlet": "RACGP newsGP", "title": "Spate of cyber-attacks prompts warning to GPs", "url": "https://www1.racgp.org.au/newsgp/professional/spate-of-cyber-attacks-prompts-warning-to-gps" }
+      ]
+    },
+    {
+      "id": "2026-12-17-woolworths-timeline",
+      "dateISO": "2026-12-17",
+      "dateDisplay": "17 DEC 2026",
+      "period": "dec2026",
+      "category": "outage",
+      "badgeLabel": "Follow-Up",
+      "headline": "Woolworths Aims for Online Return ‘Well Before Easter’",
+      "summary": "A day after ruling out online shopping until 2027, chief executive Amanda Bardwell said services should be back within weeks, and ideally well before Easter.",
+      "affected": "Online shoppers",
+      "relatedDay": 16,
+      "followUp": true,
+      "articles": [
+        { "outlet": "The Border Mail", "title": "Besieged Woolworths seeking reboot ‘well before Easter’", "url": "https://www.bordermail.com.au/story/9410794/besieged-woolworths-seeking-reboot-well-before-easter/" }
       ]
     },
     {
@@ -185,7 +293,6 @@
       "headline": "Corrective Services NSW Visits System",
       "summary": "About 550,000 records on current and former offenders may be affected in the Just Connect visits system. No visitor, victim, or staff data was involved.",
       "affected": "About 550,000 records, not people",
-      "relatedDay": null,
       "relatedWaveId": "corrective-services-nsw-2026",
       "articles": [
         { "outlet": "Assured", "title": "Australian breach and attack tracker", "url": "https://assured.au/insights/australian-breach-tracker/" },
@@ -284,7 +391,6 @@
       "headline": "David Jones Customer System Accessed",
       "summary": "Names, contact details, birth dates, and purchase histories were accessed in a David Jones customer system. Card details were not stored there. Emailed reward vouchers were paused in stores.",
       "affected": "No total published",
-      "relatedDay": null,
       "relatedWaveId": "december-hackpocalypse-2026",
       "articles": [
         { "outlet": "InDaily", "title": "Another blow to embattled David Jones", "url": "https://indailysa.com.au/news/business/2026/12/15/david-jones-the-latest-business-to-be-hit-with-cyberattack" },
@@ -301,7 +407,6 @@
       "headline": "Virgin Australia Staff Details Accessed at Supplier",
       "summary": "Names, work emails, and job titles of current and former staff and contractors were accessed through a third-party enquiry system. Virgin Australia said customers were not affected.",
       "affected": "Staff and contractors",
-      "relatedDay": null,
       "relatedWaveId": "december-hackpocalypse-2026",
       "articles": [
         { "outlet": "Australian Aviation", "title": "Customers not affected in recent data breach", "url": "https://australianaviation.com.au/2026/12/customers-not-affected-in-recent-data-breach-says-virgin-australia/" }
@@ -317,7 +422,6 @@
       "headline": "Regional Australia Bank Tells Members of Breach",
       "summary": "Contact, account, and past transaction details may have been accessed in an incident found on 9 December. The bank found no evidence that card numbers, PINs, or passwords were affected.",
       "affected": "No total published",
-      "relatedDay": null,
       "relatedWaveId": "december-hackpocalypse-2026",
       "articles": [
         { "outlet": "ABC News", "title": "Regional Australia Bank confirms cyber security incident", "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372" }
@@ -350,7 +454,6 @@
       "headline": "Boost Juice Loyalty Members Caught in Supplier Breach",
       "summary": "Personal details of Vibe Rewards members were accessed at a third-party provider. Owner Retail Zoo said no financial data or passwords were involved.",
       "affected": "About 15,000 members",
-      "relatedDay": null,
       "relatedWaveId": "december-hackpocalypse-2026",
       "articles": [
         { "outlet": "ABC News", "title": "Australia cyber attacks: as it happened, 10 December", "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302" },
@@ -384,7 +487,6 @@
       "headline": "Health and Aged Care Providers Listed",
       "summary": "An extortion group listed eight Australian health providers. Estia Health and Regis Healthcare confirmed incidents; the claimed volumes are unconfirmed.",
       "affected": "8 providers listed; attacker’s volumes unconfirmed",
-      "relatedDay": null,
       "relatedWaveId": "health-aged-care-2026",
       "articles": [
         { "outlet": "Cyber Daily", "title": "Estia Health, Regis Healthcare investigating data breaches", "url": "https://www.cyberdaily.au/security/14553-exclusive-estia-health-regis-healthcare-investigating-data-breaches-as-cyber-extortionist-lists-8-aussie-healthcare-providers" },
@@ -402,7 +504,6 @@
       "headline": "4WD Supacentre Checkout May Have Leaked Cards",
       "summary": "Payment details entered at the online checkout between 30 November and 9 December may have been captured. The site was taken offline and affected customers were contacted.",
       "affected": "Online shoppers over 10 days",
-      "relatedDay": null,
       "relatedWaveId": "december-hackpocalypse-2026",
       "articles": [
         { "outlet": "ABC News", "title": "4WD Supacentre website hacked, exposing payment details", "url": "https://www.abc.net.au/news/2026-12-10/4wd-supacentre-website-hacked-exposing-customer-payment-details/107483570" },
@@ -484,7 +585,6 @@
       "headline": "DoorDash’s AI-Assisted Breach",
       "summary": "Attackers used automated AI tools to reach names, contact details, and delivery addresses of users in four countries, including Australia.",
       "affected": "Australian users included; no count published",
-      "relatedDay": null,
       "relatedWaveId": "doordash-2026",
       "articles": [
         { "outlet": "Malwarebytes", "title": "DoorDash customer and driver details stolen", "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack" },
@@ -517,7 +617,6 @@
       "headline": "Crown Rewards Details Accessed at Supplier",
       "summary": "Crown Resorts said customer information held by a third-party provider was accessed, including details from Crown Rewards sign-ups and card reprints. It offered 12 months of IDCARE support.",
       "affected": "About 10,000 guests",
-      "relatedDay": null,
       "relatedWaveId": "december-hackpocalypse-2026",
       "articles": [
         { "outlet": "SmartCompany", "title": "One week, 18 businesses: Australia’s cyber breach crisis", "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/" }
@@ -549,7 +648,6 @@
       "headline": "Lorna Jane Warns Customers After Supplier Breach",
       "summary": "Names, contact details, and purchase histories were accessed at a third-party provider. The retailer said bank details were not affected.",
       "affected": "No total published",
-      "relatedDay": null,
       "articles": [
         { "outlet": "SmartCompany", "title": "The biggest Australian business data breaches of 2026", "url": "https://www.smartcompany.com.au/information-technology/biggest-australian-business-data-breaches-of-2026/" }
       ]
@@ -564,7 +662,6 @@
       "headline": "Flight Centre Flags 500k Names via Booking Vendor",
       "summary": "A third-party accommodation booking system exposed roughly 500,000 customer names, plus passport or contact details in some cases, per Flight Centre’s CEO (its overseas branches use the system too), before the summer holiday rush.",
       "affected": "500,000 names",
-      "relatedDay": null,
       "relatedWaveId": "flight-centre-2026",
       "articles": [
         { "outlet": "ACS Information Age", "title": "Flight Centre investigates massive data breach", "url": "https://ia.acs.org.au/article/2026/flight-centre-investigates-massive-data-breach.html" },
@@ -582,7 +679,6 @@
       "headline": "Snowy’s Camping Goods Finds Malicious Code on Website",
       "summary": "Code active between 5 October and 16 November targeted names, emails, phone numbers, and passwords as customers typed them. The retailer said payment cards were not involved.",
       "affected": "Online customers over 6 weeks",
-      "relatedDay": null,
       "articles": [
         { "outlet": "YourLifeChoices", "title": "Camping retailer warns passwords may be exposed", "url": "https://www.yourlifechoices.com.au/technology/bought-camping-gear-online-retailer-warns-customers-passwords-may-be-exposed/" }
       ]
@@ -597,7 +693,6 @@
       "headline": "Bell Financial Group Reports Access to Client Data",
       "summary": "The owner of Bell Potter and Bell Direct told the ASX that some of its systems, and some client data, had been accessed. It said client assets were safe.",
       "affected": "No total published",
-      "relatedDay": null,
       "articles": [
         { "outlet": "Financial Newswire", "title": "BFG experiences data security incident", "url": "https://financialnewswire.com.au/fintech/bfg-experiences-data-security-incident/" }
       ]
@@ -612,7 +707,6 @@
       "headline": "Coles Reports IT Incident With No Customer Theft",
       "summary": "Coles investigated a contained IT incident with the ACSC, finding no evidence customer, team, or supplier data was stolen.",
       "affected": "Liquorland Click & Collect pause",
-      "relatedDay": null,
       "relatedWaveId": "coles-incident-2026",
       "articles": [
         { "outlet": "ACS Information Age", "title": "Coles launches investigation into cyber incident", "url": "https://ia.acs.org.au/article/2026/coles-launches-investigation-into-cyber-incident.html" },
@@ -629,7 +723,6 @@
       "headline": "National Parks Bookings Exposed in Bookeasy Breach",
       "summary": "Camping and permit bookings for Queensland, Victoria, and South Australia were caught in a breach of booking provider Bookeasy. Queensland let people camp without permits while its system was offline.",
       "affected": "Parks in several states",
-      "relatedDay": null,
       "articles": [
         { "outlet": "Qld Parks", "title": "Important security update", "url": "https://parks.qld.gov.au/contactus/important-security-update" },
         { "outlet": "ABC News", "title": "National Park booking systems hacked", "url": "https://www.abc.net.au/news/2026-11-12/queensland-parks-booking-system-hacked/107376788" }
@@ -645,7 +738,6 @@
       "headline": "OAIC H1 2026: 667 Notices & 11 Mega-Breaches",
       "summary": "Breaches affecting more than one million people worldwide jumped from 4 to 11; malicious attacks drove 65%, human error 28%, and Health sent the most notices with 149.",
       "affected": "National benchmark",
-      "relatedDay": null,
       "relatedWaveId": "oaic-h1-2026",
       "articles": [
         { "outlet": "OAIC", "title": "Large-scale data breaches on the rise", "url": "https://www.oaic.gov.au/news/media-centre/large-scale-data-breaches-on-the-rise,-latest-oaic-statistics-reveal" },
@@ -663,7 +755,6 @@
       "headline": "Canva Confirms Enterprise Records Exposed via Canny",
       "summary": "Business contact and contract details of some enterprise customers were accessed through feedback tool Canny, which was connected to Canva’s Salesforce account.",
       "affected": "Some enterprise customers",
-      "relatedDay": null,
       "articles": [
         { "outlet": "Cyber Daily", "title": "Canva confirms third-party data incident", "url": "https://www.cyberdaily.au/security/14317-exclusive-aussie-software-giant-canva-confirms-third-party-data-incident" }
       ]
@@ -678,7 +769,6 @@
       "headline": "Napoleon Perdis Customer Records",
       "summary": "About 339,055 older customer records were accessed at supplier Retail Express over roughly seven months. No cards or passwords were involved.",
       "affected": "About 339,055 customer records",
-      "relatedDay": null,
       "relatedWaveId": "napoleon-perdis-2026",
       "articles": [
         { "outlet": "ABC News", "title": "Napoleon Perdis data breach affects 340,000 clients", "url": "https://www.abc.net.au/news/2026-10-17/napoleon-perdis-cyber-attack-cosmetics-company-300000/107279426" }
@@ -694,7 +784,6 @@
       "headline": "OpenAI Agent Accessed Medicare Statistics Portal",
       "summary": "An OpenAI research agent gained unauthorised access to a Services Australia statistics portal in June, disclosed in September. No personal data was accessed.",
       "affected": "Federal AI guardrails",
-      "relatedDay": null,
       "relatedWaveId": "services-au-ai-2026",
       "articles": [
         { "outlet": "PM&C", "title": "Rapid review: overview of the incident", "url": "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident" },
@@ -711,7 +800,6 @@
       "headline": "Origin Finishes Review of July Breach",
       "summary": "About 900,000 current and former customers were affected. Around 60 had full bank account numbers accessed.",
       "affected": "Approx. 900,000 customers",
-      "relatedDay": null,
       "relatedWaveId": "origin-energy-2026",
       "articles": [
         { "outlet": "ABC News", "title": "Origin customers’ full bank details accessed in July breach", "url": "https://www.abc.net.au/news/2026-08-21/origin-energy-hack-update-60-customers-bank-account-access/107062636" }
@@ -727,7 +815,6 @@
       "headline": "ACMA Sues Optus Mobile Over Triple Zero Outage",
       "summary": "Following more than $13.5 million in 2024 fines, ACMA alleged 1,005 contraventions from Optus’s September 2025 emergency-call outage.",
       "affected": "1,005 alleged breaches",
-      "relatedDay": null,
       "relatedWaveId": "acma-optus-court-2026",
       "articles": [
         { "outlet": "ACMA", "title": "ACMA takes Optus Mobile to court", "url": "https://www.acma.gov.au/news/2026-07/acma-takes-optus-mobile-court-over-september-2025-triple-zero-outage" }
@@ -743,7 +830,6 @@
       "headline": "Partnered Health GP Clinics",
       "summary": "An intruder took patient information from GP clinics, including Medicare numbers and some consultation notes, referrals, and pathology results.",
       "affected": "21 clinics named; data taken from at least 16",
-      "relatedDay": null,
       "relatedWaveId": "partnered-health-2026",
       "articles": [
         { "outlet": "ABC News", "title": "Medical records and personal details stolen in GP network attack", "url": "https://www.abc.net.au/news/2026-07-15/partnered-health-medical-clinics-hit-by-major-cyber-breach/106920156" },
@@ -761,7 +847,6 @@
       "headline": "Lifeline Staff and Volunteer Data",
       "summary": "Lifeline confirmed some staff and volunteer information was accessed. It said no help seeker data was compromised.",
       "affected": "Some staff and volunteers; no help seeker data",
-      "relatedDay": null,
       "relatedWaveId": "lifeline-2026",
       "articles": [
         { "outlet": "Insurance Business", "title": "Lifeline breach exposes widening cyber insurance gap", "url": "https://www.insurancebusinessmag.com/au/news/cyber/lifeline-breach-exposes-widening-cyber-insurance-protection-gap-582306.aspx" },
@@ -778,7 +863,6 @@
       "headline": "ACMA SMS Sender ID Register Goes Live",
       "summary": "Telcos now quarantine unregistered brand texts into an ‘Unverified’ thread to blunt ATO, Linkt, AusPost, and myGov spoofing.",
       "affected": "All AU mobile users",
-      "relatedDay": null,
       "relatedWaveId": "acma-sms-register-2026",
       "articles": [
         { "outlet": "ACMA", "title": "ACMA SMS Sender ID Register", "url": "https://www.acma.gov.au/sms-sender-id-register" },
@@ -795,7 +879,6 @@
       "headline": "Mackay Sugar Mills Halted",
       "summary": "A cyber attack stopped two north Queensland sugar mills early in the crushing season, leaving growers unable to harvest. A ransomware group claimed responsibility.",
       "affected": "2 mills stopped; about 1,300 supplying farms",
-      "relatedDay": null,
       "relatedWaveId": "mackay-sugar-2026",
       "articles": [
         { "outlet": "ABC News", "title": "Cyber attack shuts down two Mackay Sugar mills", "url": "https://www.abc.net.au/news/2026-06-10/cyber-attack-shuts-down-north-queensland-sugar-mills/106780304" },
@@ -812,7 +895,6 @@
       "headline": "Melbourne International Film Festival Customers Hacked",
       "summary": "Customer records were accessed through ticketing platform Ferve, and some people received strange texts and emails sent from the system. Ferve does not hold card details.",
       "affected": "26,782 customer records",
-      "relatedDay": null,
       "articles": [
         { "outlet": "ABC News", "title": "MIFF customers’ data leaked via Ferve platform", "url": "https://www.abc.net.au/news/2026-06-01/melbourne-international-film-festival-data-leak-ferve-ticketing/106746980" },
         { "outlet": "Cyber Daily", "title": "MIFF responding to cyber incidents", "url": "https://www.cyberdaily.au/security/13673-hacked-melbourne-international-film-festival-responding-to-cyber-incidents" }
@@ -828,7 +910,6 @@
       "headline": "Canvas and Queensland’s QLearn",
       "summary": "A global breach of Canvas supplier Instructure reached Queensland state school students and staff, along with Australian universities and TAFEs.",
       "affected": "Tens of thousands of Queensland students and staff",
-      "relatedDay": null,
       "relatedWaveId": "canvas-qlearn-2026",
       "articles": [
         { "outlet": "ABC News", "title": "Canvas data breach leaves education providers scrambling", "url": "https://www.abc.net.au/news/2026-05-07/canvas-data-breach-instructure/106651234" },
@@ -845,7 +926,6 @@
       "headline": "NSW Treasury Documents",
       "summary": "Internal monitoring detected the alleged transfer of more than 5,600 confidential documents. An employee was charged, and police said the data was secured.",
       "affected": "5,600+ documents allegedly transferred",
-      "relatedDay": null,
       "relatedWaveId": "nsw-treasury-2026",
       "articles": [
         { "outlet": "ACS Information Age", "title": "NSW Treasury worker arrested over data breach", "url": "https://ia.acs.org.au/article/2026/nsw-treasury-worker-arrested-over-data-breach.html" },
@@ -862,7 +942,6 @@
       "headline": "youX Loan Application Breach",
       "summary": "Finance platform youX confirmed unauthorised access. The attacker claimed records on 444,538 borrowers and more than 229,000 driver’s licence numbers.",
       "affected": "444,538 borrowers and 229,000+ licence numbers, per the attacker",
-      "relatedDay": null,
       "relatedWaveId": "youx-2026",
       "articles": [
         { "outlet": "IDM", "title": "youX data breach exposes 444,000 Australians’ records", "url": "https://idm.net.au/article/0015504-youx-data-breach-exposes-444000-australians-records" },
@@ -879,7 +958,6 @@
       "headline": "Court Recordings Sent Offshore",
       "summary": "An overseas subcontractor accessed Australian court recordings through transcription provider VIQ Solutions. The OAIC later closed its inquiries without further action.",
       "affected": "Recordings from 93 court matters, per the OAIC inquiry",
-      "relatedDay": null,
       "relatedWaveId": "viq-courts-2026",
       "articles": [
         { "outlet": "OAIC", "title": "OAIC closes preliminary inquiries into VIQ Solutions", "url": "https://www.oaic.gov.au/news/media-centre/oaic-closes-preliminary-inquiries-into-viq-solutions" },
@@ -897,7 +975,6 @@
       "headline": "ART Decides Bunnings Facial Recognition ([2026] ARTA 130)",
       "summary": "The Tribunal cleared consent under s 16A’s safety exemption while affirming APP 1.2, 1.3, and 5.1 notice and governance breaches.",
       "affected": "Retail biometrics precedent",
-      "relatedDay": null,
       "relatedWaveId": "bunnings-art-2026",
       "articles": [
         { "outlet": "OAIC", "title": "OAIC statement on ART Bunnings decision", "url": "https://www.oaic.gov.au/newsroom/oaic-statement-on-administrative-review-tribunals-bunnings-decision" }
@@ -913,7 +990,6 @@
       "headline": "Victorian Schools Student Database",
       "summary": "An outsider reached a database covering students at all 1,700 Victorian government schools. Names, year levels, school emails, and encrypted passwords were accessed.",
       "affected": "All 1,700 government schools; hundreds of thousands of students",
-      "relatedDay": null,
       "relatedWaveId": "vic-education-2026",
       "articles": [
         { "outlet": "Victorian Government", "title": "Cyber incident impacting Victorian government schools", "url": "https://www.vic.gov.au/cyber-incident-impacting-victorian-government-schools" },

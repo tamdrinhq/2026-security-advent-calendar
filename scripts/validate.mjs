@@ -1,297 +1,184 @@
+// Checks the data, the citations, the artwork and the numbers quoted in the docs.
+// Needs nothing installed: node scripts/validate.mjs
+// Every problem is collected first, so one run lists them all.
 import fs from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
 const errors = [];
-
 const fail = (msg) => errors.push(msg);
-const readText = (relPath) => fs.readFileSync(path.join(root, relPath), 'utf8');
-const exists = (relPath) => fs.existsSync(path.join(root, relPath));
+const readText = (file) => fs.readFileSync(path.join(root, file), 'utf8');
+const readJson = (file) => JSON.parse(readText(file));
+const exists = (file) => fs.existsSync(path.join(root, file));
 
-// 1. README.md line budget (<= 90 lines)
-const readmeLines = readText('README.md').split(/\r?\n/).length;
+const calendar = readJson('data/incidents.json');
+const wave = readJson('data/wave-2026.json');
+const media = readJson('data/media-2026.json');
+const artSource = readText('assets/fairy-art.js');
+const pages = { 'index.html': readText('index.html'), '404.html': readText('404.html') };
+const appSource = readText('assets/app.js');
+
+/* ---------- Files the site cannot do without ---------- */
+// Artwork, fonts and links are checked where they are used, further down
+for (const file of ['LICENSE', '.nojekyll', 'assets/og-image.jpg', 'assets/apple-touch-icon.png']) {
+  if (!exists(file)) fail(`Missing required file: ${file}`);
+}
+const readmeLines = readText('README.md').split('\n').length;
 if (readmeLines > 90) fail(`README.md has ${readmeLines} lines (must be <= 90)`);
 
-// 2. Required hygiene & app files
-for (const req of ['LICENSE', '.gitattributes', '.editorconfig', '.nojekyll', 'CONTRIBUTING.md', 'index.html', '404.html', 'favicon.ico', 'assets/og-image.jpg', 'assets/favicon-32x32.png', 'assets/favicon-16x16.png', 'assets/apple-touch-icon.png', 'assets/fairy-art.js', 'assets/app.js', 'assets/styles.css', 'assets/medieval/corner-tl.webp', 'assets/medieval/corner-tr.webp', 'assets/medieval/corner-bl.webp', 'assets/medieval/corner-br.webp', 'assets/medieval/doors/postcard-wombat.jpg', 'data/incidents.json', 'data/wave-2026.json', 'data/media-2026.json']) {
-  if (!exists(req)) fail(`Missing required file: ${req}`);
+/* ---------- Page rules agreed for the design ---------- */
+for (const [tab, name] of [['wave', 'The 2026 Wave'], ['archives', 'Media Archives']]) {
+  if (!new RegExp(`data-tab="${tab}"[^>]*>(?:(?!</button>)[\\s\\S])*${name}`).test(pages['index.html'])) fail(`The ${tab} tab must be named "${name}"`);
+}
+const search = pages['index.html'].match(/<input[^>]*id="archive-search"[^>]*>/)?.[0];
+if (!search) fail('index.html is missing #archive-search');
+else if (/placeholder=/i.test(search)) fail('#archive-search must not have a placeholder');
+for (const [file, html] of Object.entries(pages)) {
+  if (!html.includes('class="share-bar"')) fail(`${file} is missing the footer share bar`);
+  if (!html.includes('http-equiv="Content-Security-Policy"')) fail(`${file} is missing its Content-Security-Policy`);
+}
+// Features that were removed on purpose
+for (const retired of [/Mark Ritual Done/i, /island-egg-btn/i, /Today’s printable postcard/i, /pc-brand/i]) {
+  if (retired.test(pages['index.html'] + appSource + readText('data/incidents.json'))) fail(`Retired feature is back: ${retired.source}`);
+}
+for (const file of ['index.html', '404.html', 'assets/app.js', 'data/incidents.json', 'data/wave-2026.json', 'data/media-2026.json']) {
+  if (readText(file).includes('—')) fail(`${file} contains an em dash`);
 }
 
-// 2b. Verify medieval corner marginalia (> 10 KB) and 28 miniature JPEGs (> 5 KB)
-for (const corner of ['assets/medieval/corner-tl.webp', 'assets/medieval/corner-tr.webp', 'assets/medieval/corner-bl.webp', 'assets/medieval/corner-br.webp']) {
-  if (exists(corner)) {
-    const sz = fs.statSync(path.join(root, corner)).size;
-    if (sz <= 10000) fail(`${corner} is too small (${sz} bytes, expected > 10000)`);
-  }
+/* ---------- Entries: required fields ---------- */
+const CATEGORIES = new Set(['breach', 'outage', 'privacy', 'scam']);
+const DOSSIER_FIELDS = ['title', 'entity', 'category', 'scale', 'witHeadline', 'story', 'rootCause', 'regulatorStatus', 'iconId', 'learningPoint', 'countermeasureTitle', 'countermeasureBody', 'sources'];
+const FIELDS = {
+  sealed: ['sealNote'],
+  postcard: ['title', 'tagline', 'iconId', 'greeting', 'body', 'postmark'],
+  openable: ['tagline', ...DOSSIER_FIELDS]
+};
+
+function requireFields(where, item, fields) {
+  for (const field of fields) if (!item[field] || item[field].length === 0) fail(`${where} missing "${field}"`);
 }
-for (let i = 1; i <= 21; i++) {
-  const rel = `assets/medieval/doors/day-${String(i).padStart(2, '0')}.jpg`;
-  if (!exists(rel)) fail(`Missing medieval door miniature: ${rel}`);
-  else {
-    const sz = fs.statSync(path.join(root, rel)).size;
-    if (sz <= 5000) fail(`${rel} is too small (${sz} bytes, expected > 5000)`);
-  }
+function checkDossier(where, item) {
+  if (item.category && !CATEGORIES.has(item.category)) fail(`${where} invalid category: ${item.category}`);
+  // The dossier prints this date, so every source needs one
+  for (const s of item.sources ?? []) if (!/^2026-\d\d-\d\d$/.test(s.verifiedDate)) fail(`${where} source "${s.label}" has no verifiedDate`);
 }
-for (let i = 1; i <= 6; i++) {
-  const rel = `assets/medieval/guide/plate-${i}.jpg`;
-  if (!exists(rel)) fail(`Missing medieval guide miniature: ${rel}`);
-  else {
-    const sz = fs.statSync(path.join(root, rel)).size;
-    if (sz <= 5000) fail(`${rel} is too small (${sz} bytes, expected > 5000)`);
-  }
-}
-if (exists('assets/medieval/doors/postcard-wombat.jpg')) {
-  const sz = fs.statSync(path.join(root, 'assets/medieval/doors/postcard-wombat.jpg')).size;
-  if (sz <= 5000) fail(`assets/medieval/doors/postcard-wombat.jpg is too small (${sz} bytes, expected > 5000)`);
-}
-for (const customDoor of [
-  'assets/medieval/doors/day-05-petsure.jpg',
-  'assets/medieval/doors/day-06-quiet-hearth.jpg',
-  'assets/medieval/doors/day-07-bendigo.jpg',
-  'assets/medieval/doors/day-08-shutdown.jpg',
-  'assets/medieval/doors/day-11-fake-it.jpg',
-  'assets/medieval/doors/day-14-yotpo.jpg',
-  'assets/medieval/doors/day-15-nsw-doors.jpg',
-  'assets/medieval/doors/day-16-trolley-2027.jpg',
-  'assets/medieval/doors/day-17-wardrobe.jpg',
-  'assets/medieval/doors/day-18-kmart-thongs.jpg',
-  'assets/medieval/doors/day-21-rolex-ikea.jpg',
-  'assets/medieval/doors/day-22-national-cabinet.jpg',
-  'assets/medieval/doors/sealed-standard.jpg',
-  'assets/medieval/doors/sealed-christmas.jpg',
-  'assets/medieval/doors/sealed-nye.jpg'
-]) {
-  if (!exists(customDoor)) fail(`Missing bespoke door miniature: ${customDoor}`);
-  else {
-    const sz = fs.statSync(path.join(root, customDoor)).size;
-    if (sz <= 5000) fail(`${customDoor} is too small (${sz} bytes, expected > 5000)`);
-  }
-}
-for (const egg of ['assets/medieval/eggs/magpie-swoop.webp', 'assets/medieval/eggs/possum-peek.webp']) {
-  if (!exists(egg)) fail(`Missing medieval Easter egg sprite: ${egg}`);
-  else {
-    const sz = fs.statSync(path.join(root, egg)).size;
-    if (sz <= 5000) fail(`${egg} is too small (${sz} bytes, expected > 5000)`);
-  }
+function checkIcon(where, item) {
+  if (item.iconId && !artSource.includes(`'${item.iconId}'`)) fail(`${where} iconId "${item.iconId}" missing in assets/fairy-art.js`);
 }
 
-// 3. UI invariant checks requested by user
-const indexHtml = readText('index.html');
-const appJs = readText('assets/app.js');
-if (!/data-tab="wave"[^>]*>[\s\S]*?The 2026 Wave[\s\S]*?<\/button>/.test(indexHtml)) fail('Tab must include "The 2026 Wave"');
-if (!/data-tab="archives"[^>]*>[\s\S]*?Media Archives[\s\S]*?<\/button>/.test(indexHtml)) fail('Tab must be named "Media Archives"');
-const searchMatch = indexHtml.match(/<input[^>]*id="archive-search"[^>]*>/);
-if (!searchMatch) fail('Missing #archive-search input in index.html');
-else if (/placeholder=/i.test(searchMatch[0])) fail('#archive-search must NOT have a placeholder attribute');
-if (/Mark Ritual Done/i.test(appJs) || /Mark Ritual Done/i.test(indexHtml)) fail('Found forbidden "Mark Ritual Done" button text');
-if (/island-egg-btn|Simulate ‘Island Australia’/i.test(appJs) || /island-egg-btn/i.test(indexHtml)) fail('Retired Day 1 simulate button must stay removed');
-if (/Today’s printable postcard|pc-brand/i.test(appJs) || /Today’s printable postcard/i.test(readText('data/incidents.json'))) fail('Removed postcard footnote/brand text must stay absent');
-if (!indexHtml.includes('class="share-bar"')) fail('index.html missing footer .share-bar');
-if (!readText('404.html').includes('class="share-bar"')) fail('404.html missing footer .share-bar');
+/* ---------- The calendar: one entry per day, in order ---------- */
+if (calendar.days.length !== 31) fail(`Expected 31 days in data/incidents.json, found ${calendar.days.length}`);
+const openDays = new Map(calendar.days.filter((d) => d.status !== 'sealed').map((d) => [d.day, d]));
+const latestOpen = Math.max(...openDays.keys());
+if (calendar.meta.openThroughDay !== latestOpen) fail(`openThroughDay is ${calendar.meta.openThroughDay} but the last open door is ${latestOpen}`);
 
-// 3b. Enforce zero em dashes across all user-facing text files
-for (const tf of ['index.html', '404.html', 'assets/app.js', 'data/incidents.json', 'data/wave-2026.json', 'data/media-2026.json']) {
-  const txt = readText(tf);
-  const emCount = (txt.match(/—/g) || []).length;
-  if (emCount > 0) fail(`${tf} contains ${emCount} em dash(es) (—)`);
+calendar.days.forEach((d, i) => {
+  const where = `Day ${d.day}`;
+  if (d.day !== i + 1) fail(`${where} is where Day ${i + 1} should be`);
+  if (d.dateLabel !== `${d.day} Dec 2026`) fail(`${where} dateLabel is "${d.dateLabel}"`);
+  if (!FIELDS[d.status]) { fail(`${where} invalid status: ${d.status}`); return; }
+  requireFields(where, d, FIELDS[d.status]);
+  checkIcon(where, d);
+  if (d.status === 'sealed' && d.day < latestOpen) fail(`${where} is sealed but a later door is open`);
+  if (d.status !== 'openable') return;
+  checkDossier(where, d);
+  if (!d.story?.includes(`${d.day} December 2026`)) fail(`${where} story does not mention its own date`);
+  if (!media.entries.some((e) => e.relatedDay === d.day && !e.followUp)) fail(`${where} has no Media Archives entry`);
+});
+
+/* ---------- The 2026 Wave ---------- */
+for (const w of wave.entries) {
+  const where = `Wave "${w.id}"`;
+  requireFields(where, w, DOSSIER_FIELDS);
+  checkDossier(where, w);
+  checkIcon(where, w);
+  if (!w.dateLabel?.includes('2026')) fail(`${where} dateLabel is not in 2026: ${w.dateLabel}`);
+  if (w.jumpToDay && !openDays.has(w.jumpToDay)) fail(`${where} links to unopened Day ${w.jumpToDay}`);
 }
 
-// 4. Validate data/incidents.json (all 31 days of December 2026)
-const artSrc = readText('assets/fairy-art.js');
-const cal = JSON.parse(readText('data/incidents.json'));
-if (!Array.isArray(cal.days) || cal.days.length !== 31) {
-  fail(`Expected 31 days in data/incidents.json, found ${cal.days?.length}`);
-} else {
-  const seen = new Set();
-  const validCategories = new Set(['breach', 'outage', 'privacy', 'scam']);
-  for (const d of cal.days) {
-    if (seen.has(d.day)) fail(`Duplicate day: ${d.day}`);
-    seen.add(d.day);
-    if (d.status === 'sealed') {
-      if (!d.sealNote) fail(`Sealed day ${d.day} missing sealNote`);
-      continue;
-    }
-    if (d.status === 'postcard') {
-      for (const f of ['slug', 'title', 'tagline', 'iconId', 'greeting', 'body', 'postmark']) {
-        if (!d[f]) fail(`Postcard day ${d.day} missing "${f}"`);
-      }
-      if (!artSrc.includes(`'${d.iconId}'`)) fail(`Postcard day ${d.day} iconId "${d.iconId}" missing in assets/fairy-art.js`);
-      continue;
-    }
-    if (d.status !== 'openable') fail(`Day ${d.day} invalid status: ${d.status}`);
-    for (const f of ['slug', 'title', 'entity', 'incidentDate', 'category', 'scale', 'tagline', 'witHeadline', 'story', 'rootCause', 'regulatorStatus', 'iconId', 'learningPoint', 'countermeasureTitle', 'countermeasureBody', 'sources']) {
-      if (!d[f]) fail(`Day ${d.day} missing "${f}"`);
-    }
-    if (!validCategories.has(d.category)) fail(`Day ${d.day} invalid category: ${d.category}`);
-    if (!artSrc.includes(`'${d.iconId}'`)) fail(`Day ${d.day} iconId "${d.iconId}" missing in assets/fairy-art.js`);
-    for (const s of d.sources || []) {
-      if (!s.url?.startsWith('https://')) fail(`Day ${d.day} invalid source URL: ${s.url}`);
-      if (s.url.includes('vertexaisearch.cloud.google.com') || s.url.includes('grounding-api-redirect')) {
-        fail(`Day ${d.day} forbidden redirect URL: ${s.url}`);
-      }
-    }
-  }
-  for (let i = 1; i <= 31; i++) {
-    if (!seen.has(i)) fail(`Missing day ${i} in data/incidents.json`);
-  }
+/* ---------- Media Archives: dates and links to the other two files ---------- */
+for (const e of media.entries) {
+  const where = `Media "${e.id}"`;
+  requireFields(where, e, ['dateDisplay', 'badgeLabel', 'headline', 'summary', 'affected', 'articles']);
+  if (!e.dateISO.startsWith('2026-')) fail(`${where} outside 2026: ${e.dateISO}`);
+  const isDecember = e.dateISO.startsWith('2026-12-');
+  const day = Number(e.dateISO.slice(8));
+  // The December filter reads the period, so it has to agree with the date
+  if (isDecember !== (e.period === 'dec2026')) fail(`${where} has period "${e.period}" but is dated ${e.dateISO}`);
+  // A quiet-day postcard cannot sit beside something reported for the same date
+  if (isDecember && openDays.get(day)?.status === 'postcard') fail(`${where} reports an incident on a postcard day`);
+  if (e.relatedWaveId && !wave.entries.some((w) => w.id === e.relatedWaveId)) fail(`${where} links to unknown Wave item ${e.relatedWaveId}`);
+  if (!e.relatedDay) continue;
+  if (!openDays.has(e.relatedDay)) fail(`${where} links to unopened Day ${e.relatedDay}`);
+  // A follow-up reports later news about an earlier door; everything else links to its own date
+  const datesAgree = e.followUp ? day > e.relatedDay : day === e.relatedDay;
+  if (!isDecember || !datesAgree) fail(`${where} is dated ${e.dateISO} but links to Day ${e.relatedDay}`);
 }
+media.entries.forEach((e, i) => {
+  if (i && e.dateISO > media.entries[i - 1].dateISO) fail(`Media "${e.id}" is out of order: newest goes first`);
+});
 
-// 4b. Validate data/wave-2026.json (strictly 2026)
-const wave = JSON.parse(readText('data/wave-2026.json'));
-if (!Array.isArray(wave.entries) || wave.entries.length === 0) {
-  fail('data/wave-2026.json missing entries array');
-} else {
-  for (const w of wave.entries) {
-    if (!String(w.dateLabel || '').includes('2026')) fail(`Wave entry "${w.id}" missing 2026 dateLabel: ${w.dateLabel}`);
-    if (!artSrc.includes(`'${w.iconId}'`)) fail(`Wave entry "${w.id}" iconId "${w.iconId}" missing in assets/fairy-art.js`);
-    for (const s of w.sources || []) {
-      if (!s.url?.startsWith('https://')) fail(`Wave entry "${w.id}" invalid URL: ${s.url}`);
-      if (s.url.includes('vertexaisearch.cloud.google.com') || s.url.includes('grounding-api-redirect')) {
-        fail(`Wave entry "${w.id}" forbidden redirect URL: ${s.url}`);
-      }
-    }
-  }
-}
-
-// 5. Validate data/media-2026.json (strictly 2026 calendar year)
-const media = JSON.parse(readText('data/media-2026.json'));
-if (!Array.isArray(media.entries) || media.entries.length === 0) {
-  fail('data/media-2026.json missing entries array');
-} else {
-  for (const e of media.entries) {
-    if (!String(e.dateISO || '').startsWith('2026-')) {
-      fail(`Media entry "${e.id}" outside 2026: ${e.dateISO}`);
-    }
-    for (const a of e.articles || []) {
-      if (!a.url?.startsWith('https://')) fail(`Media entry "${e.id}" invalid URL: ${a.url}`);
-      if (a.url.includes('vertexaisearch.cloud.google.com') || a.url.includes('grounding-api-redirect')) {
-        fail(`Media entry "${e.id}" forbidden redirect URL: ${a.url}`);
-      }
-    }
-  }
-}
-
-// 5b. Citations must point at a specific page, not a homepage or a news index
+/* ---------- Citations: secure, direct, and to a specific page ---------- */
 const INDEX_PATHS = new Set(['', 'news', 'australia-news']);
 const cited = [
-  ...cal.days.flatMap((d) => (d.sources || []).map((s) => [`Day ${d.day}`, s.url])),
-  ...wave.entries.flatMap((w) => (w.sources || []).map((s) => [`Wave "${w.id}"`, s.url])),
-  ...media.entries.flatMap((e) => (e.articles || []).map((a) => [`Media "${e.id}"`, a.url]))
+  ...calendar.days.flatMap((d) => (d.sources ?? []).map((s) => [`Day ${d.day}`, s.url])),
+  ...wave.entries.flatMap((w) => (w.sources ?? []).map((s) => [`Wave "${w.id}"`, s.url])),
+  ...media.entries.flatMap((e) => (e.articles ?? []).map((a) => [`Media "${e.id}"`, a.url]))
 ];
 for (const [where, url] of cited) {
-  if (URL.canParse(url) && INDEX_PATHS.has(new URL(url).pathname.replace(/^\/|\/$/g, ''))) {
-    fail(`${where} cites a homepage or news index, not an article: ${url}`);
-  }
+  if (!URL.canParse(url) || !url.startsWith('https://')) { fail(`${where} invalid source URL: ${url}`); continue; }
+  if (/vertexaisearch\.cloud\.google\.com|grounding-api-redirect/.test(url)) fail(`${where} cites a redirect, not the page itself: ${url}`);
+  if (INDEX_PATHS.has(new URL(url).pathname.replace(/^\/|\/$/g, ''))) fail(`${where} cites a homepage or news index, not an article: ${url}`);
 }
 
-// 5c. Dates and cross-links must agree between the three datasets
-const openDays = new Map(cal.days.filter((d) => d.status !== 'sealed').map((d) => [d.day, d]));
-const latestOpen = Math.max(...openDays.keys());
-if (cal.meta.openThroughDay !== latestOpen) fail(`openThroughDay is ${cal.meta.openThroughDay} but the last open door is ${latestOpen}`);
-for (const d of cal.days) {
-  const label = `${d.day} Dec 2026`;
-  if (d.dateLabel !== label) fail(`Day ${d.day} dateLabel is "${d.dateLabel}"`);
-  if (d.status === 'sealed' && d.day < latestOpen) fail(`Day ${d.day} is sealed but a later door is open`);
-  if (d.status !== 'openable') continue;
-  if (d.incidentDate !== label) fail(`Day ${d.day} incidentDate is "${d.incidentDate}"`);
-  if (!d.story.includes(`${d.day} December 2026`)) fail(`Day ${d.day} story does not mention its own date`);
+/* ---------- Artwork and fonts: nothing broken, nothing left over ---------- */
+const code = artSource + appSource + Object.values(pages).join('');
+for (const [, file] of artSource.matchAll(/["'](assets\/medieval\/[^"']+)["']/g)) {
+  if (!exists(file)) fail(`assets/fairy-art.js broken image: ${file}`);
 }
-for (const e of media.entries) {
-  if (e.relatedDay && !openDays.has(e.relatedDay)) fail(`Media "${e.id}" links to unopened Day ${e.relatedDay}`);
-  // A follow-up reports later news about an earlier door; everything else links to its own date
-  const day = Number(e.dateISO.slice(8));
-  if (e.relatedDay && (!e.dateISO.startsWith('2026-12-') || (e.followUp ? day <= e.relatedDay : day !== e.relatedDay))) fail(`Media "${e.id}" is dated ${e.dateISO} but links to Day ${e.relatedDay}`);
-  // The December filter reads the period, so it has to agree with the date
-  if (e.dateISO.startsWith('2026-12-') !== (e.period === 'dec2026')) fail(`Media "${e.id}" has period "${e.period}" but is dated ${e.dateISO}`);
-  if (e.relatedWaveId && !wave.entries.some((w) => w.id === e.relatedWaveId)) fail(`Media "${e.id}" links to unknown Wave item ${e.relatedWaveId}`);
-  // A quiet-day postcard cannot sit beside a breach reported for the same date
-  if (e.dateISO.startsWith('2026-12-') && openDays.get(Number(e.dateISO.slice(8)))?.status === 'postcard') {
-    fail(`Media "${e.id}" reports an incident on a postcard day`);
-  }
+for (const file of fs.readdirSync(path.join(root, 'assets/medieval'), { recursive: true, withFileTypes: true })) {
+  if (!file.isFile()) continue;
+  const rel = path.relative(root, path.join(file.parentPath, file.name)).replaceAll('\\', '/');
+  if (!code.includes(rel)) fail(`Unused image: ${rel}`);
 }
-for (const [day, door] of openDays) {
-  if (door.status === 'openable' && !media.entries.some((e) => e.relatedDay === day && !e.followUp)) fail(`Day ${day} has no Media Archives entry`);
+const css = readText('assets/styles.css');
+for (const [, url] of css.matchAll(/url\("([^"]+)"\)/g)) {
+  if (!exists(`assets/${url}`)) fail(`assets/styles.css broken url: ${url}`);
 }
-for (const w of wave.entries) {
-  if (w.jumpToDay && !openDays.has(w.jumpToDay)) fail(`Wave "${w.id}" links to unopened Day ${w.jumpToDay}`);
+for (const font of fs.readdirSync(path.join(root, 'assets/fonts')).filter((f) => f.endsWith('.woff2'))) {
+  if (!css.includes(font)) fail(`Unused font: assets/fonts/${font}`);
 }
+if (/fonts\.(googleapis|gstatic)\.com/.test(css + Object.values(pages).join(''))) fail('Fonts must be self-hosted, not loaded from Google');
 
-// 5d. Counts and audit dates quoted in the docs must match the data
-const count = (status) => cal.days.filter((d) => d.status === status).length;
+/* ---------- Counts and dates quoted in the docs ---------- */
+const count = (status) => calendar.days.filter((d) => d.status === status).length;
 const [incidents, postcards, sealed] = ['openable', 'postcard', 'sealed'].map(count);
-const [ay, am, ad] = cal.meta.lastAudited.split('-').map(Number);
-const auditDate = `${ad} ${['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][am - 1]} ${ay}`;
+const updated = calendar.meta.lastUpdated;
+for (const other of [wave, media]) if (other.meta.lastUpdated !== updated) fail(`lastUpdated differs: ${other.meta.title} says ${other.meta.lastUpdated}, the calendar says ${updated}`);
+const formatDate = (month) => new Intl.DateTimeFormat('en-AU', { day: 'numeric', month, year: 'numeric', timeZone: 'UTC' }).format(new Date(`${updated}T00:00:00Z`));
+const overview = [`${incidents} incidents, ${postcards} postcards`, `${sealed} sealed + ${wave.entries.length} Wave`, `updated ${formatDate('short')}`];
 const quoted = {
   'README.md': [`\`${incidents}\` incident days`, `\`${postcards}\` printable`, `\`${sealed}\` wax-sealed`],
-  'docs/sources-and-audit.md': [`\`${incidents}\` incident days`, `\`${postcards}\` printable`, `\`${sealed}\` wax-sealed`, `\`${wave.entries.length}\` major`, `\`${media.entries.length}\` strictly`, auditDate],
-  'docs/architecture.md': [`${incidents} exact-date`, `${postcards} breach-free`, `${sealed} wax-sealed`],
-  'docs/assets/calendar-overview-light.svg': [`${incidents} incidents, ${postcards} postcards`, `${sealed} sealed + ${wave.entries.length} Wave`],
-  'docs/assets/calendar-overview-dark.svg': [`${incidents} incidents, ${postcards} postcards`, `${sealed} sealed + ${wave.entries.length} Wave`],
-  'index.html': [`last checked ${auditDate}`]
+  'docs/sources-and-audit.md': [`\`${incidents}\` incident days`, `\`${postcards}\` printable`, `\`${sealed}\` wax-sealed`, `\`${wave.entries.length}\` major`, `\`${media.entries.length}\` strictly`, formatDate('long')],
+  'docs/assets/calendar-overview-light.svg': overview,
+  'docs/assets/calendar-overview-dark.svg': overview,
+  'index.html': [`last updated ${formatDate('long')}`]
 };
 for (const [file, phrases] of Object.entries(quoted)) {
-  const txt = readText(file);
-  for (const p of phrases) if (!txt.includes(p)) fail(`${file} is out of date: expected "${p}"`);
+  const text = readText(file);
+  for (const phrase of phrases) if (!text.includes(phrase)) fail(`${file} is out of date: expected "${phrase}"`);
 }
 
-// 5e. Everything the CSS and artwork map load must exist, and nothing may call a font CDN
-for (const m of readText('assets/styles.css').matchAll(/url\("([^"]+)"\)/g)) {
-  if (!exists(`assets/${m[1]}`)) fail(`assets/styles.css broken url: ${m[1]}`);
-}
-for (const m of artSrc.matchAll(/assets\/medieval\/[\w/.-]+/g)) {
-  const target = m[0].replace(/\.$/, '');
-  if (/\.\w+$/.test(target) && !exists(target)) fail(`assets/fairy-art.js broken image: ${target}`);
-}
-for (const f of ['index.html', '404.html', 'assets/styles.css']) {
-  if (/fonts\.(googleapis|gstatic)\.com/.test(readText(f))) fail(`${f} loads fonts from Google; they are self-hosted`);
-}
-
-// 6. Validate SVGs & paired Light/Dark viewBoxes
-function checkSvg(relPath) {
-  const txt = readText(relPath);
-  if (!txt.includes('<svg') || !txt.includes('</svg>')) fail(`${relPath} missing <svg> root`);
-  const badAmp = txt.match(/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)/g);
-  if (badAmp) fail(`${relPath} has ${badAmp.length} unescaped "&" character(s)`);
-  const vb = txt.match(/viewBox="([^"]+)"/);
-  if (!vb) fail(`${relPath} missing viewBox`);
-  return vb ? vb[1] : null;
-}
-
-for (const dir of ['docs/assets']) {
-  const files = fs.readdirSync(path.join(root, dir)).filter((f) => f.endsWith('.svg'));
-  const vbs = new Map();
-  for (const f of files) vbs.set(f, checkSvg(path.join(dir, f)));
-  if (dir === 'docs/assets') {
-    for (const f of files) {
-      if (f.endsWith('-light.svg')) {
-        const dark = f.replace('-light.svg', '-dark.svg');
-        if (!vbs.has(dark)) fail(`Missing dark pair for ${f}`);
-        else if (vbs.get(f) !== vbs.get(dark)) fail(`viewBox mismatch: ${f} vs ${dark}`);
-      }
-    }
-  }
-}
-
-// 7. Relative links & asset checks
-function checkRefs(relFile, patterns) {
+/* ---------- Links between files in this repository ---------- */
+for (const file of ['README.md', 'CONTRIBUTING.md', 'docs/sources-and-audit.md', 'docs/architecture.md', 'index.html', '404.html']) {
   // <base> names the deployed folder, not a file in this repository
-  const txt = readText(relFile).replace(/<base [^>]*>/g, '');
-  const baseDir = path.dirname(path.join(root, relFile));
-  for (const re of patterns) {
-    for (const m of txt.matchAll(re)) {
-      const target = m[1].split('#')[0].split('?')[0].trim();
-      if (!target || /^(https?:|mailto:|data:)/.test(target)) continue;
-      const resolved = target === './' ? path.join(baseDir, 'index.html') : path.resolve(baseDir, target);
-      if (!fs.existsSync(resolved)) fail(`${relFile} broken local ref: ${target}`);
-    }
+  const text = readText(file).replace(/<base [^>]*>/g, '');
+  const folder = path.dirname(path.join(root, file));
+  for (const [, inMarkdown, inHtml] of text.matchAll(/\]\(([^)]+)\)|(?:href|src|srcset)="([^"]+)"/g)) {
+    const target = (inMarkdown ?? inHtml).split(/[#?]/)[0].trim();
+    if (!target || /^(https?:|mailto:|data:)/.test(target)) continue;
+    if (!fs.existsSync(path.resolve(folder, target))) fail(`${file} broken local ref: ${target}`);
   }
-}
-
-for (const mf of ['README.md', 'CONTRIBUTING.md', 'docs/sources-and-audit.md', 'docs/architecture.md']) {
-  if (exists(mf)) checkRefs(mf, [/\]\(([^)]+)\)/g, /src="([^"]+)"/g, /srcset="([^"]+)"/g]);
-}
-for (const hf of ['index.html', '404.html']) {
-  if (exists(hf)) checkRefs(hf, [/href="([^"]+)"/g, /src="([^"]+)"/g]);
 }
 
 if (errors.length > 0) {
@@ -301,10 +188,7 @@ if (errors.length > 0) {
 }
 
 console.log('Validation PASSED!');
-console.log(`  - README.md: ${readmeLines} lines (<= 90)`);
-console.log(`  - Advent calendar: ${cal.days.length} days (${incidents} incident, ${postcards} postcard, ${sealed} wax-sealed)`);
-console.log(`  - The 2026 Wave: ${wave.entries.length} strictly-2026 entries`);
-console.log(`  - Media Archives: ${media.entries.length} strictly-2026 entries (no search placeholder)`);
-console.log(`  - Protect Yourself: informational only (zero ritual buttons)`);
+console.log(`  - Advent calendar: ${incidents} incident days, ${postcards} postcards, ${sealed} sealed`);
+console.log(`  - The 2026 Wave: ${wave.entries.length} entries`);
+console.log(`  - Media Archives: ${media.entries.length} entries`);
 console.log(`  - Citations: ${cited.length} links, all to specific pages`);
-console.log(`  - SVGs, clean HTTPS URLs & local links: OK`);

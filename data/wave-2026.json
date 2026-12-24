@@ -1,9 +1,8 @@
 {
   "meta": {
     "title": "The 2026 Wave",
-    "year": 2026,
-    "lastAudited": "2026-12-23",
-    "scope": "Major Australian 2026 cyber incidents, court rulings, and regulator milestones outside individual December calendar doors."
+    "scope": "Major Australian 2026 cyber incidents, court rulings, and regulator milestones outside individual December calendar doors.",
+    "lastUpdated": "2026-12-25"
   },
   "entries": [
     {
@@ -650,28 +649,27 @@
     },
     {
       "id": "december-hackpocalypse-2026",
-      "dateLabel": "1 to 22 Dec 2026",
+      "dateLabel": "1 to 24 Dec 2026",
       "period": "dec-wave",
       "category": "breach",
       "title": "The December 2026 Wave",
       "entity": "Australian retailers, health services, unions & governments",
-      "scale": "100+ incidents tracked; 14M-record top breach",
-      "tagline": "Australia’s busiest cyber fortnight",
-      "witHeadline": "A hundred organisations walked into December; twenty calendar doors tried to keep count.",
-      "story": "Between 2 and 22 December 2026, a surge of Microsoft .NET and IIS exploits, fake IT support calls, and supplier breaches (Yotpo above all) swept across retailers, healthcare, unions, state agencies, and Home Affairs. Independent trackers list more than 100 incidents and claims. The Advent Calendar picks standout disclosures for each day; it is not a complete register.",
+      "scale": "150+ disclosures tracked; 14M-record top breach",
+      "witHeadline": "A hundred and fifty organisations walked into December; two dozen calendar doors tried to keep count.",
+      "story": "Between 2 and 24 December 2026, a surge of Microsoft .NET and IIS exploits, fake IT support calls, and supplier breaches (Yotpo above all) swept across retailers, healthcare, unions, state agencies, and Home Affairs. One independent tracker lists more than 150 disclosures for the month. The Advent Calendar picks standout disclosures for each day; it is not a complete register.",
       "rootCause": ".NET/IIS flaws, fake IT calls, and supplier breaches",
       "regulatorStatus": "National coordination active; recoveries continuing into 2027",
       "iconId": "banksia-trolley",
       "learningPoint": "Fast isolation, MFA everywhere, and ruthless patching beat hoping your organisation stays boring.",
       "countermeasureTitle": "Open the exact December doors",
-      "countermeasureBody": "Jump straight to Day 04 (Woolworths & AusPost) or Day 22 (National Cabinet) on the Advent Calendar for day-by-day receipts.",
+      "countermeasureBody": "Jump straight to Day 04 (Woolworths & AusPost) or Day 24 (MatchWorks & Supré) on the Advent Calendar for day-by-day receipts.",
       "jumpToDay": 4,
       "sources": [
         {
           "label": "Australian data breaches in 2026: the full list",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker/2026",
-          "verifiedDate": "2026-12-23"
+          "verifiedDate": "2026-12-25"
         },
         {
           "label": "Meeting of National Cabinet, 22 December 2026",

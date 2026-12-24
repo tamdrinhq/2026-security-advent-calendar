@@ -27,9 +27,11 @@ test.describe('content', () => {
           const c = document.getElementById('dossier-close').getBoundingClientRect();
           const uncovered = [[0.15, 0.5], [0.5, 0.5], [0.5, 0.85], [0.2, 0.8]].every(([x, y]) =>
             document.elementFromPoint(c.x + c.width * x, c.y + c.height * y)?.id === 'dossier-close');
-          return { fits: d.scrollWidth <= d.clientWidth, uncovered };
+          // The postcard hides its overflow, so a cut-off edge never shows up as scrolling
+          const card = d.querySelector('.postcard-sheet');
+          return { fits: d.scrollWidth <= d.clientWidth, whole: !card || card.scrollWidth <= card.clientWidth, uncovered };
         });
-        expect(layout).toEqual({ fits: true, uncovered: true });
+        expect(layout).toEqual({ fits: true, whole: true, uncovered: true });
       });
     }
   });
@@ -76,6 +78,16 @@ test.describe('content', () => {
     }
   });
 
+  test('the constellation never covers the title box', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'covered by the phone layouts');
+    await openSite(page);
+    for (const width of [700, 961, 1024, 1366, 1600, 1920]) {
+      await page.setViewportSize({ width, height: 900 });
+      const [star, title] = await Promise.all([page.locator('[data-star="alpha"] .star-shape').boundingBox(), page.locator('.title-banner').boundingBox()]);
+      expect(star.y + star.height, `at ${width}px`).toBeLessThanOrEqual(title.y);
+    }
+  });
+
   test('a failed data download shows a message instead of a blank page', async ({ page }) => {
     await page.route('**/data/incidents.json', (route) => route.fulfill({ status: 200, contentType: 'application/json', body: 'not json' }));
     await page.goto('./');
@@ -91,6 +103,33 @@ test.describe('links and dates', () => {
     await goToHash(page, '#archives');
     await expect(dialog(page)).toBeHidden();
     await expect(page.locator('#tab-archives')).toHaveAttribute('aria-selected', 'true');
+  });
+
+  test('Back closes a door instead of leaving the site, and only ever takes one press', async ({ page }) => {
+    await openSite(page, '#archives');
+    await page.locator('#timeline-list [data-jump-day]').first().click();
+    await expect(dialog(page)).toBeVisible();
+    await page.locator('#prev-day').click();
+    await page.goBack();
+    await expect(dialog(page)).toBeHidden();
+    await expect(page.locator('#panel-archives')).toBeVisible();
+    // Doors closed by their own button leave a single entry behind, however many are opened
+    const before = await page.evaluate(() => history.length);
+    for (let i = 0; i < 3; i++) {
+      await page.locator('#tab-calendar').click();
+      await page.locator('#latest-door').click();
+      await page.locator('#dossier-close').click();
+    }
+    expect(await page.evaluate(() => history.length)).toBe(before);
+  });
+
+  test('the shortcut under the counter opens the newest door', async ({ page }) => {
+    await openSite(page);
+    await expect(page.locator('#latest-door')).toContainText(`Day ${lastOpen}`);
+    await page.locator('#latest-door').click();
+    await expect(page).toHaveURL(new RegExp(`#day-${lastOpen}$`));
+    await page.keyboard.press('Escape');
+    await expect(page.locator('#latest-door')).toBeFocused();
   });
 
   test('sealed doors never promise a date that has passed', async ({ page }) => {
@@ -176,6 +215,9 @@ test.describe('dialog and keyboard', () => {
 
   test('left and right arrows move between doors, but not while typing', async ({ page }) => {
     await openSite(page, '#day-2');
+    // Alt+Left is the browser's own Back shortcut
+    await page.evaluate(() => document.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowLeft', altKey: true, bubbles: true })));
+    await expect(page).toHaveURL(/#day-2$/);
     await page.keyboard.press('ArrowLeft');
     await expect(page).toHaveURL(/#day-1$/);
     test.skip(!postcards.some((d) => d.day === 1), 'Day 1 is no longer a postcard');
@@ -202,7 +244,9 @@ test.describe('media archives', () => {
     await expect(rows).toHaveCount(media.entries.length);
     for (const category of ['breach', 'outage', 'regulator']) {
       await page.locator(`[data-filter="${category}"]`).click();
-      await expect(rows).toHaveCount(media.entries.filter((e) => e.category === category).length);
+      const expected = media.entries.filter((e) => e.category === category).length;
+      await expect(rows).toHaveCount(expected);
+      await expect(page.locator('#archive-count')).toHaveText(`Showing ${expected} of ${media.entries.length}`);
     }
     await page.locator('[data-filter="all"]').click();
     const search = page.locator('#archive-search');

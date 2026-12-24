@@ -5,38 +5,14 @@
    ========================================================================== */
 
 /* Self-hosted fonts (SIL Open Font License 1.1, see assets/fonts/OFL-*.txt).
-   Served locally so no visitor data goes to a font provider. */
-@font-face {
-  font-family: "Cinzel";
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("fonts/cinzel-latin-500-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
-@font-face {
-  font-family: "Cinzel";
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("fonts/cinzel-latin-600-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
+   Served locally so no visitor data goes to a font provider. Only the weights in use are
+   here: a new font-weight or italic needs its own file, or the browser fakes it. */
 @font-face {
   font-family: "Cinzel";
   font-style: normal;
   font-weight: 700;
   font-display: swap;
   src: url("fonts/cinzel-latin-700-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
-@font-face {
-  font-family: "Cormorant Garamond";
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 @font-face {
   font-family: "Cormorant Garamond";
@@ -44,7 +20,6 @@
   font-weight: 600;
   font-display: swap;
   src: url("fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 @font-face {
   font-family: "Cormorant Garamond";
@@ -52,23 +27,6 @@
   font-weight: 700;
   font-display: swap;
   src: url("fonts/cormorant-garamond-latin-700-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
-@font-face {
-  font-family: "Cormorant Garamond";
-  font-style: italic;
-  font-weight: 500;
-  font-display: swap;
-  src: url("fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
-@font-face {
-  font-family: "Cormorant Garamond";
-  font-style: italic;
-  font-weight: 600;
-  font-display: swap;
-  src: url("fonts/cormorant-garamond-latin-600-italic.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 @font-face {
   font-family: "Cormorant Garamond";
@@ -76,23 +34,6 @@
   font-weight: 700;
   font-display: swap;
   src: url("fonts/cormorant-garamond-latin-700-italic.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
-@font-face {
-  font-family: "EB Garamond";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("fonts/eb-garamond-latin-400-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
-@font-face {
-  font-family: "EB Garamond";
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url("fonts/eb-garamond-latin-600-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 @font-face {
   font-family: "EB Garamond";
@@ -100,15 +41,6 @@
   font-weight: 400;
   font-display: swap;
   src: url("fonts/eb-garamond-latin-400-italic.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
-@font-face {
-  font-family: "EB Garamond";
-  font-style: italic;
-  font-weight: 500;
-  font-display: swap;
-  src: url("fonts/eb-garamond-latin-500-italic.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 @font-face {
   font-family: "Plus Jakarta Sans";
@@ -116,7 +48,6 @@
   font-weight: 400;
   font-display: swap;
   src: url("fonts/plus-jakarta-sans-latin-400-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 @font-face {
   font-family: "Plus Jakarta Sans";
@@ -124,7 +55,6 @@
   font-weight: 500;
   font-display: swap;
   src: url("fonts/plus-jakarta-sans-latin-500-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 @font-face {
   font-family: "Plus Jakarta Sans";
@@ -132,7 +62,6 @@
   font-weight: 600;
   font-display: swap;
   src: url("fonts/plus-jakarta-sans-latin-600-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 @font-face {
   font-family: "Plus Jakarta Sans";
@@ -140,7 +69,6 @@
   font-weight: 700;
   font-display: swap;
   src: url("fonts/plus-jakarta-sans-latin-700-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 @font-face {
   font-family: "Uncial Antiqua";
@@ -148,7 +76,6 @@
   font-weight: 400;
   font-display: swap;
   src: url("fonts/uncial-antiqua-latin-400-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
 :root {
@@ -184,6 +111,9 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+
+/* Browsers give buttons and fields their own font unless told otherwise */
+button, input { font-family: inherit; }
 
 html {
   scroll-behavior: smooth;
@@ -440,7 +370,7 @@ body::before {
   align-items: center;
   gap: 10px;
   font-family: var(--font-numeral);
-  font-size: clamp(0.6rem, 0.9vw, 0.72rem);
+  font-size: clamp(0.64rem, 0.9vw, 0.72rem);
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -659,7 +589,9 @@ body::before {
    ========================================================================== */
 .counter-stage {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
   margin: 0 auto 32px;
 }
 
@@ -947,9 +879,9 @@ body::before {
   position: absolute;
   top: 10px;
   right: 12px;
-  font-size: 0.6rem;
+  font-size: 0.64rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   padding: 2px 6px;
   border-radius: 99px;
@@ -1047,7 +979,7 @@ body::before {
   max-width: 700px;
   margin: 40px auto 0;
   text-align: center;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   line-height: 1.5;
   color: var(--ink-muted);
 }
@@ -1155,11 +1087,8 @@ body::before {
   flex-wrap: wrap;
 }
 
-.t-badge-privacy { background: #dce5f2; color: #1d355c; }
-.t-badge-scam { background: #f2e4c2; color: #6e4e11; }
-
 /* ==========================================================================
-   TAB 3: Media Archives (Strictly 2026, ZERO search placeholder!)
+   TAB 3: Media Archives (Strictly 2026, no search placeholder)
    ========================================================================== */
 .section-intro {
   text-align: center;
@@ -1257,6 +1186,14 @@ body::before {
   font-size: 0.86rem;
 }
 
+.archive-count {
+  max-width: 940px;
+  margin: -12px auto 14px;
+  text-align: right;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
 .timeline {
   position: relative;
   max-width: 940px;
@@ -1311,7 +1248,7 @@ body::before {
 .timeline-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
 
 .t-badge {
-  font-size: 0.66rem;
+  font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -1320,7 +1257,8 @@ body::before {
 }
 .t-badge-breach { background: #f3dcdd; color: var(--crimson-deep); }
 .t-badge-outage { background: #dceae2; color: var(--ink); }
-.t-badge-regulator { background: #f2e4c2; color: #6e4e11; }
+.t-badge-privacy { background: #dce5f2; color: #1d355c; }
+.t-badge-regulator, .t-badge-scam { background: #f2e4c2; color: #6e4e11; }
 
 .t-scope { font-size: 0.78rem; color: var(--ink-muted); }
 
@@ -1334,6 +1272,7 @@ body::before {
 .timeline-card p { margin: 0 0 12px; font-size: 0.9rem; }
 
 .timeline-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.timeline-links .open-door-chip { margin-left: auto; }
 
 .media-chip {
   display: inline-flex;
@@ -1353,7 +1292,6 @@ body::before {
 .media-chip:hover { border-color: var(--crimson); transform: translateY(-1px); }
 
 .open-door-chip {
-  margin-left: auto;
   appearance: none;
   background: linear-gradient(180deg, #a6262c 0%, #7c181d 100%);
   color: #fdf6e3;
@@ -1517,7 +1455,11 @@ body::before {
   border: 1px solid var(--gold-line);
   background: var(--parchment-2);
   color: var(--ink);
+  display: grid;
+  place-items: center;
+  padding: 0 0 4px; /* the × sits low in this font */
   font-size: 1.25rem;
+  line-height: 1;
   cursor: pointer;
 }
 .dossier-close:hover { border-color: var(--crimson); }
@@ -1552,7 +1494,7 @@ body::before {
 
 .dossier-pill {
   display: inline-block;
-  font-size: 0.66rem;
+  font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1588,7 +1530,7 @@ body::before {
   margin-bottom: 12px;
 }
 .receipts-heading {
-  font-size: 0.66rem;
+  font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -1602,7 +1544,7 @@ body::before {
 }
 .receipt-item span {
   display: block;
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1619,7 +1561,7 @@ body::before {
 }
 .countermeasure-box span {
   display: block;
-  font-size: 0.64rem;
+  font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -1808,6 +1750,7 @@ body::before {
 .pc-lines {
   margin-top: auto;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 10px;
 }
 .pc-line-row {
@@ -1826,6 +1769,7 @@ body::before {
 }
 .pc-line-row input {
   flex: 1;
+  min-width: 0; /* fields refuse to shrink otherwise, and push the card off narrow phones */
   border: 0;
   background: transparent;
   font-family: var(--font-prose);
@@ -2018,18 +1962,23 @@ body::before {
 .toast.is-visible { opacity: 1; transform: translateX(-50%) translateY(0); }
 
 /* Responsive */
+
+/* Laptops: the constellation has to fit above the title box, which starts higher up here */
+@media (min-width: 961px) and (max-width: 1599px) {
+  .southern-cross-layer { top: 10px; width: 84px; height: 64px; }
+}
+
 @media (max-width: 960px) {
   .calendar-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
   .wave-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .dossier-grid { grid-template-columns: 1fr; }
+  .dossier-grid { grid-template-columns: minmax(0, 1fr); }
   .corner-tl, .corner-tr { width: clamp(210px, 28vw, 275px); opacity: 0.96; }
   .corner-bl, .corner-br { width: clamp(195px, 26vw, 255px); opacity: 0.94; }
   .folio-rail-top { left: clamp(205px, 28vw, 275px); right: clamp(205px, 28vw, 275px); }
   .folio-rail-bottom { left: clamp(190px, 26vw, 255px); right: clamp(190px, 26vw, 255px); }
   .folio-rail-left, .folio-rail-right { top: clamp(215px, 28.5vw, 280px); bottom: clamp(200px, 26.5vw, 260px); }
   .southern-cross-layer {
-    display: block;
     top: 14px;
     left: 50%;
     right: auto;
@@ -2043,25 +1992,27 @@ body::before {
 
 @media (max-width: 680px) {
   .calendar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-  .door-state-dot { top: 24px; right: 50%; transform: translateX(50%); font-size: 0.54rem; padding: 1.5px 6px; white-space: nowrap; z-index: 4; }
+  .door-state-dot { top: 24px; right: 50%; transform: translateX(50%); padding: 1.5px 6px; white-space: nowrap; z-index: 4; }
+  .seal-date { font-size: 0.64rem; letter-spacing: 0.03em; padding-inline: 6px; text-wrap: balance; }
   .wave-grid { grid-template-columns: 1fr; }
   .guide-grid { grid-template-columns: 1fr; }
-  .postcard-sheet { grid-template-columns: 1fr; min-height: 0; }
+  .postcard-sheet { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .pc-left { border-right: 0; border-bottom: 1.5px dashed rgba(140, 102, 41, 0.55); padding: 22px 18px 16px; }
   .pc-right { padding: 18px 18px 20px; }
   .timeline { padding-left: 24px; }
+  .archive-count { text-align: left; }
   .timeline::before { left: 5px; }
   .timeline-date { position: static; width: auto; text-align: left; margin-bottom: 4px; }
   .timeline-dot { left: -24px; top: 30px; }
   .corner-tl, .corner-tr { width: clamp(158px, 45vw, 235px); opacity: 0.96; }
   .corner-bl, .corner-br { width: clamp(148px, 42vw, 215px); opacity: 0.94; }
   .folio-rail-top, .folio-rail-bottom { display: none; }
-  .folio-rail-left, .folio-rail-right { display: block; top: clamp(164px, 46vw, 240px); bottom: clamp(154px, 43vw, 220px); opacity: 0.65; }
+  .folio-rail-left, .folio-rail-right { top: clamp(164px, 46vw, 240px); bottom: clamp(154px, 43vw, 220px); opacity: 0.65; }
   .folio-rail-left { left: 6px; }
   .folio-rail-right { right: 6px; }
   .masthead { padding-top: clamp(106px, 28vw, 138px); }
   .title-banner { width: min(690px, calc(100% - 30px)); padding: 16px 16px 14px; }
-  .title-eyebrow { font-size: 0.56rem; letter-spacing: 0.14em; }
+  .title-eyebrow { font-size: 0.6rem; letter-spacing: 0.1em; }
   .masthead-title { gap: 10px; }
   .dropcap-t { width: 52px; height: 52px; font-size: 2.3rem; }
   .tab-nav {
@@ -2085,7 +2036,6 @@ body::before {
   .tamdrin-footer { padding: 28px 20px clamp(118px, 32vw, 152px); }
   .plaque-finial { display: none; }
   .southern-cross-layer {
-    display: block;
     top: 26px;
     left: 50%;
     right: auto;
@@ -2097,13 +2047,22 @@ body::before {
   .breach-plaque { flex-direction: column; gap: 8px; text-align: center; }
   .plaque-label { text-align: center; }
   .receipts-grid { grid-template-columns: 1fr; }
-  .door-state-dot { font-size: 0.64rem; letter-spacing: 0.04em; }
-  .receipt-item span, .receipts-heading, .countermeasure-box span { font-size: 0.7rem; }
   /* Previous and next stay side by side, with the other buttons on their own row */
   .dossier-footer { flex-wrap: wrap; }
   #copy-day, #copy-wave, .postcard-actions { order: 1; margin: 0 auto; }
   #copy-day, .postcard-actions { flex-basis: 100%; }
   .postcard-actions #copy-day { flex-basis: auto; margin: 0; }
+}
+
+/* The narrowest phones: the title stays on two lines and the dossier uses the full width */
+@media (max-width: 359px) {
+  .title-banner { padding-inline: 10px; }
+  .title-eyebrow { gap: 5px; font-size: 0.56rem; letter-spacing: 0.02em; }
+  .masthead-title { gap: 8px; }
+  .title-script { font-size: 1.08rem; }
+  .dossier-inner { padding-inline: 16px; }
+  .dossier-ribbon { left: 10px; padding-inline: 10px; font-size: 0.64rem; letter-spacing: 0.04em; }
+  .dossier-close { margin-right: -8px; }
 }
 
 /* Phones and tablets */

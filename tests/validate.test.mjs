@@ -62,7 +62,8 @@ rejects('a homepage as a source', cal, (c) => { openDoor(c).sources[0].url = 'ht
 rejects('a news index as a source', med, (m) => { m.entries[0].articles[0].url = 'https://www.abc.net.au/news'; }, /cites a homepage/);
 rejects('an insecure source link', cal, (c) => { openDoor(c).sources[0].url = 'http://example.com/story'; }, /invalid source URL/);
 rejects('a door whose story is about another date', cal, (c) => { const d = openDoor(c); d.story = d.story.replace(`${d.day} December 2026`, '31 December 2026'); }, /story does not mention its own date/);
-rejects('a door with a mismatched incident date', cal, (c) => { openDoor(c).incidentDate = '30 Dec 2026'; }, /incidentDate is/);
+rejects('a door with a mismatched date', cal, (c) => { openDoor(c).dateLabel = '30 Dec 2026'; }, /dateLabel is/);
+rejects('a source without the date it was checked', cal, (c) => { delete openDoor(c).sources[0].verifiedDate; }, /has no verifiedDate/);
 rejects('a missing day', cal, (c) => { c.days.pop(); }, /Expected 31 days/);
 rejects('a forgotten openThroughDay', cal, (c) => { c.meta.openThroughDay -= 1; }, /openThroughDay is/);
 rejects('a media entry linked to the wrong door', med, (m) => { const e = linked(m); e.relatedDay = e.relatedDay === 2 ? 3 : 2; }, /but links to Day/);
@@ -74,9 +75,12 @@ rejects('a breach reported on a quiet-day postcard', cal, (c) => {
   Object.assign(day, { status: 'postcard', greeting: 'x', body: 'x', postmark: 'x' });
 }, /on a postcard day/);
 rejects('an entry from another year', med, (m) => { m.entries[0].dateISO = '2025-12-22'; }, /outside 2026/);
-rejects('a stale audit date', cal, (c) => { c.meta.lastAudited = '2026-12-31'; }, /out of date/);
+rejects('a stale update date', cal, (c) => { c.meta.lastUpdated = '2026-12-31'; }, /out of date/);
 rejects('a stale door count in the README', 'README.md', (t) => t.replace(/`\d+` incident days/, '`99` incident days'), /README\.md is out of date/);
 rejects('a missing door picture', 'assets/fairy-art.js', (t) => t.replace('day-05.jpg', 'day-99.jpg'), /broken image/);
+rejects('a picture nothing uses', 'assets/fairy-art.js', (t) => t.replace(/ {2}'possum-000'.*\n/, ''), /Unused image: assets\/medieval\/doors\/day-08\.jpg/);
+rejects('an archive entry out of order', med, (m) => { m.entries.push(m.entries.shift()); }, /out of order/);
+rejects('a page without its security policy', '404.html', (t) => t.replace('Content-Security-Policy', 'x'), /missing its Content-Security-Policy/);
 rejects('a missing font file', 'assets/styles.css', (t) => t.replace('fonts/cinzel-latin-700', 'fonts/missing'), /broken url/);
 rejects('fonts loaded from Google', 'index.html', (t) => t.replace('</head>', '<link rel="stylesheet" href="https://fonts.googleapis.com/css2"></head>'), /self-hosted/);
 rejects('a broken local link', 'index.html', (t) => t.replace('assets/og-image.jpg', 'x').replace('href="favicon.ico"', 'href="gone.ico"'), /broken local ref/);
