@@ -77,8 +77,8 @@ rejects('a breach reported on a quiet-day postcard', cal, (c) => {
 rejects('an entry from another year', med, (m) => { m.entries[0].dateISO = '2025-12-22'; }, /outside 2026/);
 rejects('a stale update date', cal, (c) => { c.meta.lastUpdated = '2026-12-31'; }, /out of date/);
 rejects('a stale door count in the README', 'README.md', (t) => t.replace(/`\d+` incident days/, '`99` incident days'), /README\.md is out of date/);
-rejects('a missing door picture', 'assets/fairy-art.js', (t) => t.replace('day-05.jpg', 'day-99.jpg'), /broken image/);
-rejects('a picture nothing uses', 'assets/fairy-art.js', (t) => t.replace(/ {2}'possum-000'.*\n/, ''), /Unused image: assets\/medieval\/doors\/day-08\.jpg/);
+rejects('a missing door picture', 'assets/fairy-art.js', (t) => t.replace('day-02.jpg', 'day-99.jpg'), /broken image/);
+rejects('a picture nothing uses', 'assets/fairy-art.js', (t) => t.replace(/ {2}'kookaburra-sms'.*\n/, ''), /Unused image: assets\/medieval\/doors\/day-01\.jpg/);
 rejects('an archive entry out of order', med, (m) => { m.entries.push(m.entries.shift()); }, /out of order/);
 rejects('a page without its security policy', '404.html', (t) => t.replace('Content-Security-Policy', 'x'), /missing its Content-Security-Policy/);
 rejects('a missing font file', 'assets/styles.css', (t) => t.replace('fonts/cinzel-latin-700', 'fonts/missing'), /broken url/);

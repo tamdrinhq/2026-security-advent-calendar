@@ -92,6 +92,8 @@ test.describe('content', () => {
     await page.route('**/data/incidents.json', (route) => route.fulfill({ status: 200, contentType: 'application/json', body: 'not json' }));
     await page.goto('./');
     await expect(page.locator('#calendar-grid')).toContainText('Could not load data');
+    await page.locator('#tab-archives').click();
+    await expect(page.locator('#timeline-list')).toContainText('Could not load data');
   });
 });
 
@@ -130,6 +132,27 @@ test.describe('links and dates', () => {
     await expect(page).toHaveURL(new RegExp(`#day-${lastOpen}$`));
     await page.keyboard.press('Escape');
     await expect(page.locator('#latest-door')).toBeFocused();
+  });
+
+  test('a link that opens nothing never leaves the previous door on screen', async ({ page }) => {
+    await openSite(page);
+    for (const hash of [...sealed.slice(0, 1).map((d) => `#day-${d.day}`), '#day-99', '#wave-nothing']) {
+      await goToHash(page, `#day-${firstIncident}`);
+      await expect(dialog(page)).toBeVisible();
+      await goToHash(page, hash);
+      await expect(dialog(page)).toBeHidden();
+    }
+  });
+
+  test('copied links leave out tracking codes', async ({ page, browserName }) => {
+    test.skip(browserName !== 'chromium', 'only Chromium lets a test read the clipboard');
+    await page.context().grantPermissions(['clipboard-read', 'clipboard-write']);
+    await page.goto(`./?fbclid=abc123#day-${firstIncident}`);
+    await page.locator('#copy-day').click();
+    await expect(toast(page)).toContainText('Copied');
+    const copied = await page.evaluate(() => navigator.clipboard.readText());
+    expect(copied).not.toContain('fbclid');
+    expect(copied).toMatch(new RegExp(`/2026-security-advent-calendar/#day-${firstIncident}$`));
   });
 
   test('sealed doors never promise a date that has passed', async ({ page }) => {
@@ -455,6 +478,11 @@ test.describe('accessibility', () => {
   test('no WCAG A or AA failures on the 404 page', async ({ page }) => {
     await page.goto('./missing');
     expect(await failures(page)).toEqual([]);
+  });
+
+  test('screen readers hear the title as written', async ({ page }) => {
+    await openSite(page);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName(/^The\s+2026 Australian\s+Security Advent Calendar$/);
   });
 
   for (const view of ['', '#wave', '#archives', '#protect', `#day-${firstIncident}`, ...(postcards.length ? [`#day-${postcards[0].day}`] : [])]) {

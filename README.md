@@ -8,7 +8,7 @@
 An illustrated **1480s Flemish *Book of Hours*** Australian public-interest satire tracking **strictly 2026** cyber incidents with verified receipts, dry wit, and printable breach-free holiday postcards.
 
 - **Live site:** https://tamdrinhq.github.io/2026-security-advent-calendar/
-- **I. Advent Calendar:** Exact-date December 2026 doors (`22` incident days, `2` printable 6×4 holiday postcards for quiet days, `7` wax-sealed days still to come) and a brass breach counter.
+- **I. Advent Calendar:** Exact-date December 2026 doors (`26` incident days, `3` printable 6×4 holiday postcards for quiet days, `2` wax-sealed days still to come) and a brass breach counter.
 - **II. The 2026 Wave:** Standout 2026 incidents, court rulings, and regulator milestones outside individual December doors.
 - **III. Media Archives:** Strictly 2026 public reporting, ASX disclosures, and regulator updates with instant filtering.
 - **IV. Protect Yourself:** Six calm, illustrated Australian defence plates (informational only).

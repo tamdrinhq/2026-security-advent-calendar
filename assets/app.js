@@ -137,7 +137,11 @@ function readableDate(iso) {
   return `${day} ${['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][month - 1]} ${year}`;
 }
 
-async function copyLink(url, message) {
+// The address people should share: without the tracking codes (?fbclid=...) that social apps add
+const shareableUrl = () => window.location.origin + window.location.pathname + window.location.hash;
+
+async function copyLink(message) {
+  const url = shareableUrl();
   try {
     await navigator.clipboard.writeText(url);
     showToast(message);
@@ -495,7 +499,7 @@ function openDossier(dayNum) {
   document.getElementById('prev-day').addEventListener('click', () => openDossier(dayNum - 1));
   document.getElementById('next-day').addEventListener('click', () => openDossier(dayNum + 1));
   document.getElementById('copy-day').addEventListener('click', () =>
-    copyLink(window.location.href, `Copied Day ${pad(dayNum)}. Ideal conversation starter for Christmas lunch.`));
+    copyLink(`Copied Day ${pad(dayNum)}. Ideal conversation starter for the next barbecue.`));
 }
 
 function openWaveDossier(waveId) {
@@ -514,7 +518,7 @@ function openWaveDossier(waveId) {
   document.getElementById('close-wave').addEventListener('click', closeDossier);
   document.getElementById('jump-wave-day')?.addEventListener('click', () => jumpToDay(item.jumpToDay));
   document.getElementById('copy-wave').addEventListener('click', () =>
-    copyLink(window.location.href, 'Copied 2026 Wave dossier link.'));
+    copyLink('Copied 2026 Wave dossier link.'));
 }
 
 // Opens a door from another tab, so closing it lands on the calendar
@@ -653,6 +657,7 @@ function initEasterEggs() {
     plaque.addEventListener('click', () => {
       const daysNum = state.calendar?.meta?.daysSinceLastMajorBreach ?? 0;
       const digits = pad(daysNum);
+      const quietDays = `${daysNum} quiet ${daysNum === 1 ? 'day' : 'days'} ${state.calendar?.meta?.lastMajorBreachNote ?? ''}`.trim();
       state.plaqueClicks += 1;
       if (state.plaqueClicks >= 5) {
         state.plaqueClicks = 0;
@@ -660,14 +665,14 @@ function initEasterEggs() {
         showToast(
           daysNum === 0
             ? 'Checked the ASX and Canberra again. Still 00. Nobody panic-buy.'
-            : `Checked the ASX again. Still ${digits} quiet day(s). Touch wood.`
+            : `Checked the ASX again. Still ${quietDays}. Touch wood.`
         );
       } else {
         runSplitFlap(digits);
         showToast(
           daysNum === 0
             ? `Checked again. Back to 00 ${state.calendar?.meta?.lastMajorBreachNote ?? ''}`.trim()
-            : `Checked again. ${digits} quiet day(s) and counting.`
+            : `Checked again. ${quietDays}.`
         );
       }
     });
@@ -811,16 +816,15 @@ function wireEvents() {
   const shareCopyBtn = document.getElementById('share-copy-btn');
   if (shareCopyBtn) {
     shareCopyBtn.addEventListener('click', async () => {
-      const shareUrl = window.location.href;
       if (navigator.share) {
         try {
-          await navigator.share({ title: document.title, url: shareUrl });
+          await navigator.share({ title: document.title, url: shareableUrl() });
           return;
         } catch (err) {
           if (err && err.name === 'AbortError') return;
         }
       }
-      copyLink(shareUrl, 'Copied calendar link. Share responsibly.');
+      copyLink('Copied calendar link. Share responsibly.');
     });
   }
 
@@ -847,6 +851,11 @@ function openFromHash() {
   const hash = window.location.hash;
   const dayMatch = hash.match(/^#day-(\d+)$/);
   const waveMatch = hash.match(/^#wave-(.+)$/);
+  // Sealed doors and mistyped links open nothing, so an earlier door must not stay on screen
+  const opensNothing = (dayMatch && !state.calendar.days.some((d) => d.day === Number(dayMatch[1]) && d.status !== 'sealed'))
+    || (waveMatch && !state.wave.entries.some((e) => e.id === waveMatch[1]));
+  if (opensNothing && (state.activeDay || state.activeWaveId)) closeDossier();
+
   if (dayMatch) {
     switchTab('calendar', false);
     openDossier(Number(dayMatch[1]));
@@ -891,9 +900,10 @@ async function boot() {
     // Whatever moved the address, any entry that Back could have used is now behind us
     window.addEventListener('popstate', () => { state.backCloses = false; });
   } catch (err) {
-    const grid = document.getElementById('calendar-grid');
-    if (grid) {
-      grid.innerHTML = `<div class="archive-empty" style="grid-column:1/-1">Could not load data (${esc(err.message)}). Serve locally with <code>python -m http.server 8000</code>.</div>`;
+    console.error(err);
+    // Protect Yourself still works, because its text is in this file
+    for (const id of ['calendar-grid', 'wave-grid', 'timeline-list']) {
+      document.getElementById(id).innerHTML = '<p class="archive-empty" style="grid-column:1/-1">Could not load data. Check your connection, then reload the page.</p>';
     }
   }
 }

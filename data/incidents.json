@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "The 2026 Australian Security Advent Calendar",
-    "openThroughDay": 24,
-    "daysSinceLastMajorBreach": 0,
-    "lastMajorBreachNote": "after MatchWorks, Supré & Praemium (24 Dec)",
-    "lastUpdated": "2026-12-25"
+    "openThroughDay": 29,
+    "daysSinceLastMajorBreach": 1,
+    "lastMajorBreachNote": "since the Synnex Australia report (28 Dec)",
+    "lastUpdated": "2026-12-29"
   },
   "days": [
     {
@@ -847,10 +847,10 @@
       "title": "MatchWorks, Supré & Praemium",
       "entity": "MatchWorks (GenU), Supré & Praemium",
       "category": "breach",
-      "scale": "25,000 MatchWorks clients; Supré and Praemium totals not published",
+      "scale": "25,000 MatchWorks clients; 32,000+ Supré shoppers",
       "tagline": "The checkout had a stowaway",
       "witHeadline": "For six weeks, a stranger stood quietly behind the online till.",
-      "story": "On Thursday 24 December 2026, job services provider MatchWorks said it had told 25,000 clients their information was accessed. For some that included Centrelink reference numbers, disability details, or health information. Fashion retailer Supré confirmed that code hidden in a third-party website tool had copied shoppers’ card numbers, expiry dates, and security codes since 10 November. Researchers spotted it on 23 December, and Supré has since switched the tool off. Wealth platform Praemium said names, contact details, birth dates, and account information may have been accessed in a secondary data environment.",
+      "story": "On Thursday 24 December 2026, job services provider MatchWorks said it had told 25,000 clients their information was accessed. For some that included Centrelink reference numbers, disability details, or health information. Fashion retailer Supré confirmed that code hidden in a third-party website tool had copied shoppers’ card numbers, expiry dates, and security codes since 10 November, and that more than 32,000 customers may be affected. Researchers spotted it on 23 December, and Supré has since switched the tool off. Wealth platform Praemium said names, contact details, birth dates, and account information may have been accessed in a secondary data environment.",
       "rootCause": "Third-party website tool (Supré); stolen credentials (Praemium)",
       "regulatorStatus": "MatchWorks and Supré customers told; Praemium notified the OAIC",
       "iconId": "card-skimmer",
@@ -868,7 +868,7 @@
           "label": "Supré card details skimming attack",
           "publisher": "ABC News (Supré)",
           "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746",
-          "verifiedDate": "2026-12-25"
+          "verifiedDate": "2026-12-29"
         },
         {
           "label": "Praemium’s wealth platform hit by cyberattack",
@@ -880,39 +880,191 @@
           "label": "Australian data breach tracker",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker",
-          "verifiedDate": "2026-12-25"
+          "verifiedDate": "2026-12-29"
         }
       ]
     },
     {
       "day": 25,
       "dateLabel": "25 Dec 2026",
-      "status": "sealed",
-      "sealNote": "One modest Christmas wish: a brass counter that finally gets to move."
+      "status": "openable",
+      "title": "Electrolux Checkouts & Officeworks Photos",
+      "entity": "Electrolux Group, Officeworks & Fujifilm",
+      "category": "breach",
+      "scale": "5 online stores skimmed since September; photo printing contacts",
+      "tagline": "Not the surprise anyone unwrapped",
+      "witHeadline": "Santa checked the list twice. The checkout page could have used the same treatment.",
+      "story": "On Friday 25 December 2026, card-skimming code was reported on five Australian online stores run by Electrolux Group, which also sells Westinghouse and AEG. Shoppers who typed in card details from 1 September to 25 December may be affected. The company said the code was placed using access held by a third-party supplier. The same day, word spread that Officeworks photo printing customers may have had email addresses and phone numbers accessed at its supplier Fujifilm. Officeworks said no payment information was involved.",
+      "rootCause": "Third-party supplier access in both cases",
+      "regulatorStatus": "Electrolux payments since restored; Officeworks working with Fujifilm",
+      "iconId": "christmas-skimmer",
+      "learningPoint": "Two card skimmers in two days, both let in by someone else’s software. A checkout should have fewer guests than Christmas lunch.",
+      "countermeasureTitle": "Bought an appliance online? Check the card",
+      "countermeasureBody": "If you typed a card into an Electrolux, Westinghouse, AEG, Beefeater, or Unilux store since 1 September, ask your bank for a new one.",
+      "sources": [
+        {
+          "label": "Card details potentially stolen from 18,000 Electrolux customers",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
+          "verifiedDate": "2026-12-29"
+        },
+        {
+          "label": "Fujifilm photo printing incident (PDF)",
+          "publisher": "Officeworks",
+          "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/media_release_fujifilm.pdf",
+          "verifiedDate": "2026-12-29"
+        },
+        {
+          "label": "Australian data breach tracker",
+          "publisher": "IronSights",
+          "url": "https://ironsights.com.au/australian-data-breach-tracker",
+          "verifiedDate": "2026-12-29"
+        }
+      ]
     },
     {
       "day": 26,
       "dateLabel": "26 Dec 2026",
-      "status": "sealed",
-      "sealNote": "Boxing Day stays sealed. Skip ‘90% off’ texts from ‘Unverified’ senders."
+      "status": "openable",
+      "title": "Bunnings Widens the Net, HelloFresh & Blackboard",
+      "entity": "Bunnings, HelloFresh Australia, Blackboard & University of Queensland",
+      "category": "breach",
+      "scale": "Every Bunnings online customer emailed; Blackboard offline worldwide",
+      "tagline": "The bell rang on a public holiday",
+      "witHeadline": "The Boxing Day sales had a new line: apologies, in every size.",
+      "story": "On Saturday 26 December 2026, Bunnings began emailing everyone who had shopped with it online to say their details may have been accessed, including some people it had earlier told were in the clear. HelloFresh told Australian customers that names, contact details, and order information may have been accessed, but not full payment details or passwords. That evening Blackboard took its learning platform offline worldwide over a security incident, and the University of Queensland’s Learn.UQ went with it. Telstra had a Boxing Day outage too, but ruled out a cyber attack as the likely cause.",
+      "rootCause": "E-commerce platform (Bunnings); global provider incidents elsewhere",
+      "regulatorStatus": "Bunnings still investigating; Blackboard restoring in stages",
+      "iconId": "boxing-day-bell",
+      "learningPoint": "‘You are not affected’ often means ‘not that we have found yet’. Keep the good habits either way.",
+      "countermeasureTitle": "Treat the all-clear as temporary",
+      "countermeasureBody": "If you have ever bought from Bunnings online, expect convincing delivery and refund messages. Check orders by typing the address yourself.",
+      "sources": [
+        {
+          "label": "Scale of Bunnings cyber attack will take a long time to figure out",
+          "publisher": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342",
+          "verifiedDate": "2026-12-29"
+        },
+        {
+          "label": "Australian data breaches: HelloFresh entry",
+          "publisher": "Wolf IQ",
+          "url": "https://www.wolfiq.com.au/australian-data-breaches",
+          "verifiedDate": "2026-12-29"
+        },
+        {
+          "label": "Blackboard cyber incident",
+          "publisher": "OzBreach",
+          "url": "https://ozbreach.com/incidents/blackboard-learning-platform-incident-2026",
+          "verifiedDate": "2026-12-29"
+        },
+        {
+          "label": "Telstra fixes outage, rules out cyber attack",
+          "publisher": "News24",
+          "url": "https://www.news24.com.au/news/australia/telstra-fixes-boxing-day-service-outage-rules-out-cyber-attack/video/b0575380dc21f4df002956e6371a5d17",
+          "verifiedDate": "2026-12-29"
+        }
+      ]
     },
     {
       "day": 27,
       "dateLabel": "27 Dec 2026",
-      "status": "sealed",
-      "sealNote": "Sealed until 27 December. Skeleton IT crews everywhere earn quiet applause."
+      "status": "openable",
+      "title": "Electrolux Counts 18,000 & ConnectWise",
+      "entity": "Electrolux Group, Bunnings & ConnectWise",
+      "category": "breach",
+      "scale": "About 18,000 shoppers; a limited number of IT providers",
+      "tagline": "The numbers came in on a Sunday",
+      "witHeadline": "While the nation dozed through day two of the Test, somebody was doing the counting.",
+      "story": "On Sunday 27 December 2026, Electrolux Group put a number on its card-skimming incident: about 18,000 customers may have had names, contact details, and credit card details taken. Bunnings sent a second day of emails to online shoppers. ConnectWise, whose software many IT providers use, said it had contained suspicious activity on database servers in Australia. A backup there held encrypted keys for a limited number of partners, and the keys were reset.",
+      "rootCause": "Malicious script (Electrolux); database servers (ConnectWise)",
+      "regulatorStatus": "Electrolux contacting customers; ConnectWise portal restored",
+      "iconId": "counting-ledger",
+      "learningPoint": "The first number is a guess, the second is an estimate, and the one that matters is whether you are in it.",
+      "countermeasureTitle": "Read last month’s statement, line by line",
+      "countermeasureBody": "Stolen cards are often tested with tiny purchases first. Query any charge you do not recognise, even one for a couple of dollars.",
+      "sources": [
+        {
+          "label": "Electrolux says cyberattack may impact 18,000 customers",
+          "publisher": "Reuters (US News)",
+          "url": "https://money.usnews.com/investing/news/articles/2026-12-27/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18-000-customers",
+          "verifiedDate": "2026-12-29"
+        },
+        {
+          "label": "Card details potentially stolen from 18,000 Electrolux customers",
+          "publisher": "ABC News (Electrolux)",
+          "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
+          "verifiedDate": "2026-12-29"
+        },
+        {
+          "label": "Scale of Bunnings cyber attack will take a long time to figure out",
+          "publisher": "ABC News (Bunnings)",
+          "url": "https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342",
+          "verifiedDate": "2026-12-29"
+        },
+        {
+          "label": "Australian data breach tracker",
+          "publisher": "IronSights",
+          "url": "https://ironsights.com.au/australian-data-breach-tracker",
+          "verifiedDate": "2026-12-29"
+        }
+      ]
     },
     {
       "day": 28,
       "dateLabel": "28 Dec 2026",
-      "status": "sealed",
-      "sealNote": "No peeking. Tomorrow’s holding statement is still in committee."
+      "status": "openable",
+      "title": "Synnex Australia Login & a Quiet Campus",
+      "entity": "Synnex Australia, Huntress & University of Queensland",
+      "category": "breach",
+      "categoryLabel": "Under Investigation",
+      "scale": "426+ Microsoft 365 tenancies, per Huntress; no data theft shown",
+      "tagline": "One key, hundreds of front doors",
+      "witHeadline": "The locksmith’s spare key went for a wander on a public holiday.",
+      "story": "On Monday 28 December 2026, trackers listed a warning from security firm Huntress about IT distributor Synnex Australia. Huntress said a Synnex technician’s login had been used the day before to get access tokens in at least 426 of the Microsoft 365 tenancies it protects, and it believes the activity was malicious. It said Synnex had not confirmed this, and no theft of data has been established. The University of Queensland’s Learn.UQ remained offline while Blackboard, which traced its incident to a single sign-on setting, began restoring service.",
+      "rootCause": "Distributor login, per Huntress; single sign-on setting (Blackboard)",
+      "regulatorStatus": "Unconfirmed by Synnex when checked; Blackboard restoring service",
+      "iconId": "borrowed-key",
+      "learningPoint": "Your IT provider has a key. So does their supplier. It is worth knowing how many are cut, and who is holding them.",
+      "countermeasureTitle": "Ask who else can log in",
+      "countermeasureBody": "If you run a business, ask your IT provider which outside partners can reach your Microsoft 365, and remove any that you no longer use.",
+      "sources": [
+        {
+          "label": "Australian data breach tracker",
+          "publisher": "IronSights",
+          "url": "https://ironsights.com.au/australian-data-breach-tracker",
+          "verifiedDate": "2026-12-29"
+        },
+        {
+          "label": "What Huntress found at Synnex Australia",
+          "publisher": "CIAOPS",
+          "url": "https://blog.ciaops.com/2026/12/29/the-synnex-australia-compromise-what-huntress-found-and-how-to-check-and-fix-it-with-grok-bot/",
+          "verifiedDate": "2026-12-29"
+        },
+        {
+          "label": "Blackboard traces intrusion to single sign-on issue",
+          "publisher": "CASRAI",
+          "url": "https://casrai.org/news/blackboard-single-sign-on-cause-institutions-data-signed-saml-2026",
+          "verifiedDate": "2026-12-29"
+        },
+        {
+          "label": "Blackboard cyber incident",
+          "publisher": "OzBreach",
+          "url": "https://ozbreach.com/incidents/blackboard-learning-platform-incident-2026",
+          "verifiedDate": "2026-12-29"
+        }
+      ]
     },
     {
       "day": 29,
       "dateLabel": "29 Dec 2026",
-      "status": "sealed",
-      "sealNote": "Sealed until 29 December. Check Have I Been Pwned over leftover ham."
+      "status": "postcard",
+      "title": "The Inbox Takes a Breather",
+      "tagline": "All quiet by 5pm, print postcard",
+      "iconId": "wombat-padlock",
+      "postmark": "ALL QUIET\n29 DEC 2026",
+      "greeting": "Wishing You an Uneventful New Year",
+      "body": "As of 5pm, we could not find a single Australian breach notice dated 29 December. The wombat is not getting attached. Spend the peace wisely: update your phone, finish the ham, and give your passwords a decent burial."
     },
     {
       "day": 30,

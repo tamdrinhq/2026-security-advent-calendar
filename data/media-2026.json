@@ -2,9 +2,134 @@
   "meta": {
     "title": "2026 Australian Security Media Archive",
     "scope": "Publicly reported 2026 Australian cyber incidents, ASX disclosures, and regulator updates.",
-    "lastUpdated": "2026-12-25"
+    "lastUpdated": "2026-12-29"
   },
   "entries": [
+    {
+      "id": "2026-12-28-synnex",
+      "dateISO": "2026-12-28",
+      "dateDisplay": "28 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Under Investigation",
+      "headline": "Huntress Warns of Misused Synnex Australia Login",
+      "summary": "Security firm Huntress said a technician’s login at the IT distributor was used to get access tokens in at least 426 Microsoft 365 tenancies. Synnex had not confirmed it, and no data theft has been established.",
+      "affected": "426+ business tenancies",
+      "relatedDay": 28,
+      "articles": [
+        { "outlet": "IronSights", "title": "Australian data breach tracker", "url": "https://ironsights.com.au/australian-data-breach-tracker" },
+        { "outlet": "CIAOPS", "title": "The Synnex Australia compromise: what Huntress found", "url": "https://blog.ciaops.com/2026/12/29/the-synnex-australia-compromise-what-huntress-found-and-how-to-check-and-fix-it-with-grok-bot/" }
+      ]
+    },
+    {
+      "id": "2026-12-27-electrolux",
+      "dateISO": "2026-12-27",
+      "dateDisplay": "27 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Card Skimming",
+      "headline": "Electrolux Says 18,000 Shoppers May Be Affected",
+      "summary": "Customers of five Australian online stores may have had contact and credit card details taken. The malicious script was placed using a supplier’s access.",
+      "affected": "About 18,000 shoppers",
+      "relatedDay": 27,
+      "articles": [
+        { "outlet": "Reuters (US News)", "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers", "url": "https://money.usnews.com/investing/news/articles/2026-12-27/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18-000-customers" },
+        { "outlet": "ABC News", "title": "Credit card details among data potentially stolen from 18,000 Electrolux customers", "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966" }
+      ]
+    },
+    {
+      "id": "2026-12-27-connectwise",
+      "dateISO": "2026-12-27",
+      "dateDisplay": "27 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "IT Supply Chain",
+      "headline": "ConnectWise Contains Activity on Australian Servers",
+      "summary": "A backup on the affected database servers held encrypted keys for a limited number of partners. ConnectWise reset the keys and restored its Australian portal.",
+      "affected": "Limited number of partners",
+      "relatedDay": 27,
+      "articles": [
+        { "outlet": "IronSights", "title": "Australian data breach tracker", "url": "https://ironsights.com.au/australian-data-breach-tracker" }
+      ]
+    },
+    {
+      "id": "2026-12-26-bunnings-widens",
+      "dateISO": "2026-12-26",
+      "dateDisplay": "26 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Retail",
+      "headline": "Bunnings Emails All Online Customers",
+      "summary": "Names, contact details, addresses, order details, and Flybuys numbers may have been accessed. Bunnings found no evidence that passwords, birth dates, or card details were.",
+      "affected": "All online customers told",
+      "relatedDay": 26,
+      "articles": [
+        { "outlet": "ABC News", "title": "Bunnings cyber attack scale will take ‘long time’ to figure out, expert warns", "url": "https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342" }
+      ]
+    },
+    {
+      "id": "2026-12-26-hellofresh",
+      "dateISO": "2026-12-26",
+      "dateDisplay": "26 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Retail",
+      "headline": "HelloFresh Tells Australian Customers of Global Breach",
+      "summary": "Names, contact details, addresses, and order information may have been accessed. HelloFresh said full payment details and passwords were not exposed.",
+      "affected": "No total published",
+      "relatedDay": 26,
+      "articles": [
+        { "outlet": "Wolf IQ", "title": "Australian data breaches and cyber incidents 2026", "url": "https://www.wolfiq.com.au/australian-data-breaches" },
+        { "outlet": "Gold Coast Magazine", "title": "HelloFresh joins growing list of brands hit by hackers", "url": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/" }
+      ]
+    },
+    {
+      "id": "2026-12-26-blackboard-uq",
+      "dateISO": "2026-12-26",
+      "dateDisplay": "26 DEC 2026",
+      "period": "dec2026",
+      "category": "outage",
+      "badgeLabel": "Precautionary Shutdown",
+      "headline": "Blackboard Goes Offline Worldwide, Taking Learn.UQ With It",
+      "summary": "Blackboard shut its learning platform over a security incident, later traced to a single sign-on setting. It said data at a limited number of institutions may have been affected, and has not named them.",
+      "affected": "University of Queensland",
+      "relatedDay": 26,
+      "articles": [
+        { "outlet": "OzBreach", "title": "Blackboard cyber incident", "url": "https://ozbreach.com/incidents/blackboard-learning-platform-incident-2026" },
+        { "outlet": "CASRAI", "title": "Blackboard intrusion traced to single sign-on", "url": "https://casrai.org/news/blackboard-single-sign-on-cause-institutions-data-signed-saml-2026" }
+      ]
+    },
+    {
+      "id": "2026-12-25-electrolux-skimmer",
+      "dateISO": "2026-12-25",
+      "dateDisplay": "25 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Card Skimming",
+      "headline": "Skimming Code Found on Electrolux Stores",
+      "summary": "Code on five Australian online stores may have captured card details typed in from 1 September to 25 December.",
+      "affected": "Total published 27 Dec",
+      "relatedDay": 25,
+      "articles": [
+        { "outlet": "IronSights", "title": "Australian data breach tracker", "url": "https://ironsights.com.au/australian-data-breach-tracker" },
+        { "outlet": "ABC News", "title": "Credit card details among data potentially stolen from 18,000 Electrolux customers", "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966" }
+      ]
+    },
+    {
+      "id": "2026-12-25-officeworks-fujifilm",
+      "dateISO": "2026-12-25",
+      "dateDisplay": "25 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Supplier Breach",
+      "headline": "Officeworks Photo Customers Caught in Fujifilm Incident",
+      "summary": "Some photo printing customers’ email addresses and phone numbers may have been accessed at supplier Fujifilm. No payment information was involved.",
+      "affected": "No total published",
+      "relatedDay": 25,
+      "articles": [
+        { "outlet": "Officeworks", "title": "Fujifilm photo printing incident (PDF)", "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/media_release_fujifilm.pdf" }
+      ]
+    },
     {
       "id": "2026-12-24-matchworks",
       "dateISO": "2026-12-24",
@@ -29,7 +154,7 @@
       "badgeLabel": "Card Skimming",
       "headline": "Supré Checkout Skimmed Card Details for Six Weeks",
       "summary": "Code added through a third-party website tool copied full card details from online shoppers between 10 November and 24 December. Supré has switched the tool off and notified customers.",
-      "affected": "No total published",
+      "affected": "32,000+ shoppers",
       "relatedDay": 24,
       "articles": [
         { "outlet": "ABC News", "title": "Supré card details skimming attack", "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746" }

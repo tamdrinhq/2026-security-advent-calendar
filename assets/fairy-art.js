@@ -11,11 +11,16 @@ export function renderStorybookCorners() {
   `;
 }
 
-// Stand-ins until bespoke pictures arrive: unused doors from the same set, and a door with an
-// hourglass where nothing fits. To replace one, add the new picture, point its line at it,
+// Stand-ins until bespoke pictures arrive: unused doors and guide plates from the same set, and
+// a door with an hourglass where nothing fits. To replace one, add the new picture, point its line at it,
 // and move the line into DOOR_ART_MAP. Delete a stand-in file once nothing uses it.
 const WAITING_ART = 'assets/medieval/doors/sealed-nye.jpg';
 const PLACEHOLDER_ART_MAP = {
+  'boxing-day-bell': 'assets/medieval/doors/day-08.jpg',
+  'christmas-skimmer': 'assets/medieval/guide/plate-5.jpg',
+  'counting-ledger': 'assets/medieval/guide/plate-4.jpg',
+  'borrowed-key': 'assets/medieval/guide/plate-2.jpg',
+  'wombat-padlock': 'assets/medieval/doors/postcard-wombat.jpg',
   'service-shutdown': 'assets/medieval/doors/day-15.jpg',
   'card-skimmer': 'assets/medieval/doors/day-14.jpg',
   'wave-mackay-sugar': 'assets/medieval/doors/day-11.jpg',
@@ -24,10 +29,7 @@ const PLACEHOLDER_ART_MAP = {
   'wave-lifeline': WAITING_ART,
   'wave-napoleon-perdis': WAITING_ART,
   'wave-doordash': WAITING_ART,
-  'wave-health-aged-care': WAITING_ART,
-  // Spare, for doors still to come
-  'possum-000': 'assets/medieval/doors/day-08.jpg',
-  'wombat-padlock': 'assets/medieval/doors/postcard-wombat.jpg'
+  'wave-health-aged-care': WAITING_ART
 };
 
 const DOOR_ART_MAP = {

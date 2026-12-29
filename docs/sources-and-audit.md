@@ -1,17 +1,17 @@
 # Sources & Audit Ledger
 
-**Last updated:** 25 December 2026. Each source also carries its own `verifiedDate`, the day it was last opened, and that is the date a door shows.
+**Last updated:** 29 December 2026. Each source also carries its own `verifiedDate`, the day it was last opened, and that is the date a door shows.
 **Scope:** Strictly **2026** across the entire application.
 
-1. **Tab I (Advent Calendar, `data/incidents.json`):** Exact-date December 2026 doors (`22` incident days, `2` printable breach-free holiday postcards, `7` wax-sealed days from 25 December).
+1. **Tab I (Advent Calendar, `data/incidents.json`):** Exact-date December 2026 doors (`26` incident days, `3` printable breach-free holiday postcards, `2` wax-sealed days, 30 and 31 December).
 2. **Tab II (The 2026 Wave, `data/wave-2026.json`):** `21` major 2026 incidents, court rulings, and regulator milestones outside individual December doors.
-3. **Tab III (Media Archives, `data/media-2026.json`):** `62` strictly 2026 public reporting, ASX, and regulator entries.
+3. **Tab III (Media Archives, `data/media-2026.json`):** `70` strictly 2026 public reporting, ASX, and regulator entries.
 
 ## Editorial & Legal Guardrails
 
 - **Public sources only:** Claims trace to regulators and governments, organisations' own notices, court and tribunal decisions, ASX disclosures, or published reporting. Every link goes to a specific page, never a homepage. Where only trade press or a tracker carried a notice, that is what is cited.
-- **Not a register:** Each door covers standout disclosures for its date. One independent tracker lists more than 150 disclosures for December 2026.
-- **Breaches vs. outages:** Availability and contained internal incidents are explicitly distinguished from customer data leaks, including **Coles (16 Nov 2026)**, **NAB's DDoS outage (9 Dec 2026)**, **Aldi's internal supplier incident (19 Dec 2026)**, and **Home Affairs portal shutdown (20 Dec 2026, which has not said whether data was accessed)**, and the **closure of ASIC and other government portals (23 Dec 2026)**, a precaution that followed no reported breach.
+- **Not a register:** Each door covers standout disclosures for its date. One independent tracker lists more than 200 disclosures for December 2026.
+- **Breaches vs. outages:** Availability and contained internal incidents are explicitly distinguished from customer data leaks. These are **Coles (16 Nov 2026)**, **NAB's DDoS outage (9 Dec 2026)**, **Aldi's internal supplier incident (19 Dec 2026)**, and **Home Affairs portal shutdown (20 Dec 2026, which has not said whether data was accessed)**, and the **closure of ASIC and other government portals (23 Dec 2026)**, a precaution that followed no reported breach.
 - **Zero corporate logos:** Every vignette uses AI-generated 1480s *Book of Hours* style artwork under `assets/medieval/` and mapped via [`assets/fairy-art.js`](../assets/fairy-art.js).
 
 ## Key 2026 Fact-Check Notes
@@ -24,10 +24,14 @@
 - **Woolworths (4 Dec 2026):** 14 million is the number of records in the database, not a count of people.
 - **Monash IVF:** Injunction granted 11 Dec; data published 13 Dec. No total patient count has been confirmed.
 - **NSW agencies (15 Dec 2026):** Legal Aid NSW, TAFE NSW and NSW Police were three separate incidents.
-- **December doors:** Dan Murphy's (2 and 3 Dec), Woolworths & Australia Post (4 and 8 Dec), PetSure & Village Roadshow (5 Dec), Bendigo Health (7 Dec), NAB, Bunnings & Qld Justice (9 Dec), AG Dept & JB Hi-Fi portal (10 Dec), national coordination & ACSC alerts (11 Dec), Tasmania & Queensland agencies (12 Dec), Monash IVF (13 Dec), Woolworths sales impact & 1Bill (14 Dec), NSW agencies (15 Dec), Woolworths 2027 & Origin portal (16 Dec), Yotpo retailers & unions (17 and 18 Dec), Aldi (19 Dec), Home Affairs (20 Dec), Rolex, IKEA, GUESS & Dicker Data (21 Dec), National Cabinet, nib, Qld Health & JB Hi-Fi (22 Dec), ASIC closure, Petbarn & Smith Family (23 Dec), MatchWorks, Supré & Praemium (24 Dec).
+- **December doors:** Dan Murphy's (2 and 3 Dec), Woolworths & Australia Post (4 and 8 Dec), PetSure & Village Roadshow (5 Dec), Bendigo Health (7 Dec), NAB, Bunnings & Qld Justice (9 Dec), AG Dept & JB Hi-Fi portal (10 Dec), national coordination & ACSC alerts (11 Dec), Tasmania & Queensland agencies (12 Dec), Monash IVF (13 Dec), Woolworths sales impact & 1Bill (14 Dec), NSW agencies (15 Dec), Woolworths 2027 & Origin portal (16 Dec), Yotpo retailers & unions (17 and 18 Dec), Aldi (19 Dec), Home Affairs (20 Dec), Rolex, IKEA, GUESS & Dicker Data (21 Dec), National Cabinet, nib, Qld Health & JB Hi-Fi (22 Dec), ASIC closure, Petbarn & Smith Family (23 Dec), MatchWorks, Supré & Praemium (24 Dec), Electrolux & Officeworks photos (25 Dec), Bunnings, HelloFresh & Blackboard (26 Dec), Electrolux total & ConnectWise (27 Dec), Synnex Australia (28 Dec).
 - **WEHI (23 Dec 2026):** Reported by SBS. The institute had made no public statement when checked, so an attacker’s file count is left out.
 - **MatchWorks (24 Dec 2026):** 25,000 is the number of clients told. Not every record held health or Centrelink details, and some held only a flag.
-- **Supré (10 Nov to 24 Dec 2026):** Dates are confirmed by Supré. It has not said how many customers it notified.
+- **Supré (10 Nov to 24 Dec 2026):** Dates are confirmed by Supré. It says more than 32,000 customers may be affected.
+- **Synnex Australia (28 Dec 2026):** The claim is Huntress’s. Synnex had not confirmed it when checked, and no data theft has been established, so the door says so.
+- **Blackboard (26 Dec 2026):** Blackboard says a limited number of institutions may have had data affected. Nothing public says the University of Queensland is one of them.
+- **Telstra (26 Dec 2026):** A Boxing Day outage that Telstra said was unlikely to be a cyber attack. It is mentioned only for that reason.
+- **29 December 2026:** A postcard, based on a search at 5pm Sydney time. If a notice dated 29 December appears later, the postcard must be replaced.
 - **Australian Credit Bureaus:** Since 1 April 2026 there are two, **Equifax** and **Experian**, because **illion** became part of Experian. A person can ask one for a credit ban and have it passed on to the other.
 
 ## Machine-Readable Datasets
