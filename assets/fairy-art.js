@@ -11,10 +11,9 @@ export function renderStorybookCorners() {
   `;
 }
 
-// Stand-ins until bespoke pictures arrive: unused doors and guide plates from the same set, and
-// a door with an hourglass where nothing fits. To replace one, add the new picture, point its line at it,
-// and move the line into DOOR_ART_MAP. Delete a stand-in file once nothing uses it.
-const WAITING_ART = 'assets/medieval/doors/sealed-nye.jpg';
+// Stand-ins until bespoke pictures arrive: unused doors and guide plates from the same set.
+// To replace one, add the new picture, point its line at it, and move the line into
+// DOOR_ART_MAP. Delete a stand-in file once nothing uses it.
 const PLACEHOLDER_ART_MAP = {
   'boxing-day-bell': 'assets/medieval/doors/day-08.jpg',
   'christmas-skimmer': 'assets/medieval/guide/plate-5.jpg',
@@ -22,10 +21,7 @@ const PLACEHOLDER_ART_MAP = {
   'borrowed-key': 'assets/medieval/guide/plate-2.jpg',
   'wombat-padlock': 'assets/medieval/doors/postcard-wombat.jpg',
   'service-shutdown': 'assets/medieval/doors/day-15.jpg',
-  'card-skimmer': 'assets/medieval/doors/day-14.jpg',
-  'wave-corrective-services-nsw': 'assets/medieval/doors/day-19.jpg',
-  'wave-doordash': WAITING_ART,
-  'wave-health-aged-care': WAITING_ART
+  'card-skimmer': 'assets/medieval/doors/day-14.jpg'
 };
 
 const DOOR_ART_MAP = {
@@ -60,6 +56,11 @@ const DOOR_ART_MAP = {
   'wave-napoleon-perdis': 'assets/medieval/wave/napoleon-perdis.jpg',
   'wave-coles-incident': 'assets/medieval/wave/coles-incident.jpg',
   'wave-flight-centre': 'assets/medieval/wave/flight-centre.jpg',
+  'wave-oaic-h1': 'assets/medieval/wave/oaic-h1.jpg',
+  'wave-doordash': 'assets/medieval/wave/doordash.jpg',
+  'wave-health-aged-care': 'assets/medieval/wave/health-aged-care.jpg',
+  'wave-corrective-services-nsw': 'assets/medieval/wave/corrective-services-nsw.jpg',
+  'wave-december-wave': 'assets/medieval/wave/december-wave.jpg',
   'petsure-coaster': 'assets/medieval/doors/day-05-petsure.jpg',
   'quiet-firewall-hearth': 'assets/medieval/doors/day-06-quiet-hearth.jpg',
   'bendigo-trumpet': 'assets/medieval/doors/day-07-bendigo.jpg',
