@@ -14,15 +14,7 @@ export function renderStorybookCorners() {
 // Stand-ins until bespoke pictures arrive: unused doors and guide plates from the same set.
 // To replace one, add the new picture, point its line at it, and move the line into
 // DOOR_ART_MAP. Delete a stand-in file once nothing uses it.
-const PLACEHOLDER_ART_MAP = {
-  'boxing-day-bell': 'assets/medieval/doors/day-08.jpg',
-  'christmas-skimmer': 'assets/medieval/guide/plate-5.jpg',
-  'counting-ledger': 'assets/medieval/guide/plate-4.jpg',
-  'borrowed-key': 'assets/medieval/guide/plate-2.jpg',
-  'wombat-padlock': 'assets/medieval/doors/postcard-wombat.jpg',
-  'service-shutdown': 'assets/medieval/doors/day-15.jpg',
-  'card-skimmer': 'assets/medieval/doors/day-14.jpg'
-};
+const PLACEHOLDER_ART_MAP = {};
 
 const DOOR_ART_MAP = {
   'kookaburra-sms': 'assets/medieval/doors/day-01.jpg',
@@ -72,7 +64,14 @@ const DOOR_ART_MAP = {
   'wardrobe-unions': 'assets/medieval/doors/day-17-wardrobe.jpg',
   'lorikeet-thongs': 'assets/medieval/doors/day-18-kmart-thongs.jpg',
   'wombat-decorative-lock': 'assets/medieval/doors/day-21-rolex-ikea.jpg',
-  'council-mirrors': 'assets/medieval/doors/day-22-national-cabinet.jpg'
+  'council-mirrors': 'assets/medieval/doors/day-22-national-cabinet.jpg',
+  'service-shutdown': 'assets/medieval/doors/day-23-service-shutdown.jpg',
+  'card-skimmer': 'assets/medieval/doors/day-24-card-skimmer.jpg',
+  'christmas-skimmer': 'assets/medieval/doors/day-25-christmas-skimmer.jpg',
+  'boxing-day-bell': 'assets/medieval/doors/day-26-boxing-day-bell.jpg',
+  'counting-ledger': 'assets/medieval/doors/day-27-counting-ledger.jpg',
+  'borrowed-key': 'assets/medieval/doors/day-28-borrowed-key.jpg',
+  'wombat-padlock': 'assets/medieval/doors/day-29-quiet-postcard.jpg'
 };
 
 const SEALED_ART_MAP = {
