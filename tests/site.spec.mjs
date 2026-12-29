@@ -83,8 +83,11 @@ test.describe('content', () => {
     await openSite(page);
     for (const width of [700, 961, 1024, 1366, 1600, 1920]) {
       await page.setViewportSize({ width, height: 900 });
-      const [star, title] = await Promise.all([page.locator('[data-star="alpha"] .star-shape').boundingBox(), page.locator('.title-banner').boundingBox()]);
-      expect(star.y + star.height, `at ${width}px`).toBeLessThanOrEqual(title.y);
+      // Measured in one go, and retried, because the page may still be settling after the resize
+      await expect.poll(() => page.evaluate(() => {
+        const bottom = document.querySelector('[data-star="alpha"] .star-shape').getBoundingClientRect().bottom;
+        return document.querySelector('.title-banner').getBoundingClientRect().top - bottom;
+      }), `gap at ${width}px`).toBeGreaterThanOrEqual(0);
     }
   });
 
