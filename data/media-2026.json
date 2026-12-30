@@ -108,7 +108,7 @@
       "category": "outage",
       "badgeLabel": "Precautionary Shutdown",
       "headline": "Blackboard Goes Offline Worldwide, Taking Learn.UQ With It",
-      "summary": "Blackboard shut its learning platform over a security incident, later traced to a single sign-on setting. It said data at a limited number of institutions may have been affected, and has not named them.",
+      "summary": "Blackboard shut its learning platform over a security incident, later traced to a single sign-on setting. It later said the intruder got into seven customers’ systems, none in Australia. Learn.UQ was back on 28 December.",
       "affected": "University of Queensland",
       "relatedDay": 26,
       "articles": [
@@ -145,6 +145,22 @@
       "relatedDay": 25,
       "articles": [
         { "outlet": "Officeworks", "title": "Fujifilm photo printing incident (PDF)", "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/media_release_fujifilm.pdf" }
+      ]
+    },
+    {
+      "id": "2026-12-24-everlight-radiology",
+      "dateISO": "2026-12-24",
+      "dateDisplay": "24 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Healthcare",
+      "headline": "Everlight Radiology Breach Reaches Hospitals in Two Jurisdictions",
+      "summary": "One staff account at imaging provider Everlight was accessed on 7 December. Queensland says patients of five health services are affected, and Canberra Health Services says some records of its imaging patients from 2019 to 2025 were accessed.",
+      "affected": "Queensland and ACT hospital patients",
+      "relatedWaveId": "december-hackpocalypse-2026",
+      "articles": [
+        { "outlet": "Queensland Government", "title": "Cyber response: Everlight Radiology", "url": "https://www.cdsb.qld.gov.au/news/cyber-response" },
+        { "outlet": "Canberra Health Services", "title": "Everlight Radiology cyber security incident", "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident" }
       ]
     },
     {
@@ -243,6 +259,21 @@
       ]
     },
     {
+      "id": "2026-12-22-university-of-queensland",
+      "dateISO": "2026-12-22",
+      "dateDisplay": "22 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Education",
+      "headline": "Fake IT Call Costs University of Queensland 14,861 Records",
+      "summary": "Attackers posing as university IT staff on Microsoft Teams got into one staff account and copied records. The university is still working out what they contain. This is separate from the Blackboard outage.",
+      "affected": "14,861 records, not people",
+      "relatedWaveId": "december-hackpocalypse-2026",
+      "articles": [
+        { "outlet": "University of Queensland", "title": "Cyber security incident response", "url": "https://about.uq.edu.au/safety-and-security/incident-response" }
+      ]
+    },
+    {
       "id": "2026-12-22-national-cabinet-qld-health-jb-hifi",
       "dateISO": "2026-12-22",
       "dateDisplay": "22 DEC 2026",
@@ -336,11 +367,11 @@
       "category": "breach",
       "badgeLabel": "Supply-Chain Breach",
       "headline": "Yotpo Breach Ripples Across Retail",
-      "summary": "A breach at review platform Yotpo exposed names, emails, and order details from at least 68 Australian retailers, including Kmart, Bonds, and David Jones, with no passwords or payment cards reported.",
-      "affected": "68+ AU retail brands",
+      "summary": "A breach at review platform Yotpo exposed names, emails, and order details from at least 76 Australian companies, including Kmart, Bonds, and David Jones, with no passwords or payment cards reported.",
+      "affected": "76 companies listed",
       "relatedDay": 18,
       "articles": [
-        { "outlet": "The Nightly", "title": "Listed: every Australian business hacked in the last six months", "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109" },
+        { "outlet": "The Nightly", "title": "Listed: every Australian business, charity and agency hit in December", "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109" },
         { "outlet": "Bushletter", "title": "Kmart customer details accessed through Yotpo", "url": "https://www.bushletter.com/intruders-access-kmart-shoppers-emails-and-order-details/" }
       ]
     },
@@ -406,7 +437,7 @@
       "relatedDay": 16,
       "followUp": true,
       "articles": [
-        { "outlet": "The Border Mail", "title": "Besieged Woolworths seeking reboot ‘well before Easter’", "url": "https://www.bordermail.com.au/story/9410794/besieged-woolworths-seeking-reboot-well-before-easter/" }
+        { "outlet": "AP (ABC News US)", "title": "Woolworths won’t reopen online shopping until 2027", "url": "https://abcnews.com/Business/wireStory/australian-grocery-chain-woolworths-reopen-online-shopping-2027-138992342" }
       ]
     },
     {
@@ -955,11 +986,11 @@
       "category": "regulator",
       "badgeLabel": "Federal Court",
       "headline": "ACMA Sues Optus Mobile Over Triple Zero Outage",
-      "summary": "Following more than $13.5 million in 2024 fines, ACMA alleged 1,005 contraventions from Optus’s September 2025 emergency-call outage.",
+      "summary": "ACMA alleged 1,005 contraventions from the September 2025 emergency-call outage. Optus companies had already paid more than $12 million in penalties over an outage in November 2023.",
       "affected": "1,005 alleged breaches",
       "relatedWaveId": "acma-optus-court-2026",
       "articles": [
-        { "outlet": "ACMA", "title": "ACMA takes Optus Mobile to court", "url": "https://www.acma.gov.au/news/2026-07/acma-takes-optus-mobile-court-over-september-2025-triple-zero-outage" }
+        { "outlet": "ACMA", "title": "ACMA takes Optus Mobile to court", "url": "https://www.acma.gov.au/articles/2026-07/acma-takes-optus-mobile-court-over-september-2025-triple-zero-outage" }
       ]
     },
     {
@@ -1119,7 +1150,7 @@
       "affected": "Retail biometrics precedent",
       "relatedWaveId": "bunnings-art-2026",
       "articles": [
-        { "outlet": "OAIC", "title": "OAIC statement on ART Bunnings decision", "url": "https://www.oaic.gov.au/newsroom/oaic-statement-on-administrative-review-tribunals-bunnings-decision" }
+        { "outlet": "OAIC", "title": "OAIC statement on ART Bunnings decision", "url": "https://www.oaic.gov.au/news/media-centre/oaic-statement-on-administrative-review-tribunals-bunnings-decision" }
       ]
     },
     {

@@ -1,11 +1,11 @@
 # Sources & Audit Ledger
 
-**Last updated:** 30 December 2026. Each source also carries its own `verifiedDate`, the day it was last opened, and that is the date a door shows.
+**Last updated:** 30 December 2026. Each source also carries its own `verifiedDate`, the day it was last opened, and that is the date a door shows. All links were rechecked on 30 December, except pages that refuse automated visitors (ABC News, Drive, The Register, US News, DMARGE, Listcorp). Those keep their earlier date, and other outlets were used to check the December claims that rest on them.
 **Scope:** Strictly **2026** across the entire application.
 
 1. **Tab I (Advent Calendar, `data/incidents.json`):** Exact-date December 2026 doors (`27` incident days, `3` printable breach-free holiday postcards, `1` wax-sealed day, 31 December).
 2. **Tab II (The 2026 Wave, `data/wave-2026.json`):** `21` major 2026 incidents, court rulings, and regulator milestones outside individual December doors.
-3. **Tab III (Media Archives, `data/media-2026.json`):** `71` strictly 2026 public reporting, ASX, and regulator entries.
+3. **Tab III (Media Archives, `data/media-2026.json`):** `73` strictly 2026 public reporting, ASX, and regulator entries.
 
 ## Editorial & Legal Guardrails
 
@@ -30,8 +30,12 @@
 - **Supré (10 Nov to 24 Dec 2026):** Dates are confirmed by Supré. It says more than 32,000 customers may be affected.
 - **Synnex Australia (28 Dec 2026):** Synnex confirmed the incident in its own notice of 29 December. The count of 426 is Huntress’s and covers only the tenancies it protects. Synnex has given no total and has not said whether data was taken.
 - **Electrolux (25 and 27 Dec 2026):** 18,000 was the first estimate. On 28 December the company said the number was likely to be significantly lower, without giving a new one.
-- **Blackboard (26 Dec 2026):** Blackboard says a limited number of institutions may have had data affected. Nothing public says the University of Queensland is one of them.
+- **Blackboard (26 Dec 2026):** Blackboard says the intruder got into seven customers’ systems and lists none in Australia. Learn.UQ was back at 6:22pm on 28 December. The University of Queensland’s own breach (14,861 records, fake IT call on Teams) is separate.
 - **Telstra (26 Dec 2026):** A Boxing Day outage that Telstra said was unlikely to be a cyber attack. It is mentioned only for that reason.
+- **Qld Justice (9 Dec 2026):** The 11,300 documents are the Justice Department’s. Legal Aid Queensland’s 800 come from its own phishing attack and are not part of that figure.
+- **Dicker Data (21 Dec 2026):** Its notice first said 57 tenancies and now says 62, managed by 53 partners. It says it has found no evidence that data was stolen.
+- **Yotpo (Dec 2026):** 76 is the number of companies The Nightly had listed by 23 December, not a total from Yotpo. Other trackers count slightly more.
+- **Everlight Radiology (24 Dec 2026):** Queensland gave a first count of 15 patients, then added three more health services by 29 December without a new total.
 - **29 December 2026:** A postcard, because no newly breached Australian organisation was found for the date when rechecked on 30 December. The Synnex notice is dated 29 December, but it confirms the 28 December incident. If a new organisation’s notice appears, the postcard must be replaced.
 - **Culture Kings (30 Dec 2026):** Downstream customer notice from the 13 Dec Yotpo breach. Culture Kings says passwords, payment details, street addresses, and its own systems were unaffected; no customer total is published. Primary regulators (OAIC, ACMA, ASD/ACSC, Home Affairs) and tier-1 outlets published no separate standalone Australian breach or outage on 30 December.
 - **Australian Credit Bureaus:** Since 1 April 2026 there are two, **Equifax** and **Experian**, because **illion** became part of Experian. A person can ask one for a credit ban and have it passed on to the other.

@@ -24,7 +24,7 @@ const GUIDE_PLATES = [
     body: 'You cannot stop a lender archiving your old driver’s licence, so make it useless to borrow against. Ask Equifax or Experian for a free 21-day credit ban, and tell them to pass it on to the other. One form does both.',
     links: [
       { label: 'Equifax ban form', url: 'https://www.equifax.com.au/ban' },
-      { label: 'IDCARE on credit bans', url: 'https://www.idcare.org/fact-sheets/credit-bans-australia' }
+      { label: 'IDCARE on credit bans', url: 'https://www.idcare.org/learning-centre/fact-sheets/credit-bans-australia' }
     ]
   },
   {
@@ -33,7 +33,7 @@ const GUIDE_PLATES = [
     title: 'The Golden Passkey',
     body: 'Your retirement deserves better than a password retired from a 2014 forum. Pair a password manager with passkeys or authenticator-app MFA across email, banking, and super.',
     links: [
-      { label: 'ACSC MFA guide', url: 'https://www.cyber.gov.au/protect-yourself/resources-protect-yourself/personal-cyber-security-guides/protect-yourself-multi-factor-authentication' },
+      { label: 'ACSC MFA guide', url: 'https://www.cyber.gov.au/publication/personal-cyber-security-handbook/set-up-multi-factor-authentication' },
       { label: 'Have I Been Pwned', url: 'https://haveibeenpwned.com/' }
     ]
   },
@@ -74,7 +74,7 @@ const GUIDE_PLATES = [
     body: 'Free, official human help when something actually goes sideways: call IDCARE on 1800 595 160, ReportCyber on 1300 CYBER1, or Services Australia Scams on 1800 941 126.',
     links: [
       { label: 'IDCARE', url: 'https://www.idcare.org/' },
-      { label: 'ReportCyber', url: 'https://www.cyber.gov.au/report-and-recover/report' },
+      { label: 'ReportCyber', url: 'https://www.cyber.gov.au/submit-a-report' },
       { label: 'OAIC complaints', url: 'https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches/make-a-data-breach-complaint' }
     ]
   }
