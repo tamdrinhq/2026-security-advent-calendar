@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "The 2026 Australian Security Advent Calendar",
-    "openThroughDay": 29,
-    "daysSinceLastMajorBreach": 1,
+    "openThroughDay": 30,
+    "daysSinceLastMajorBreach": 2,
     "lastMajorBreachNote": "since the Synnex Australia report (28 Dec)",
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   },
   "days": [
     {
@@ -1069,8 +1069,28 @@
     {
       "day": 30,
       "dateLabel": "30 Dec 2026",
-      "status": "sealed",
-      "sealNote": "Sealed until 30 December. One day left in Australia’s longest month."
+      "status": "openable",
+      "title": "Culture Kings (Yotpo)",
+      "entity": "Culture Kings and Yotpo",
+      "category": "breach",
+      "scale": "No customer total published; downstream Yotpo notice",
+      "tagline": "Another streetwear parcel from the same review app",
+      "witHeadline": "Even the streetwear dropped a surprise parcel on 30 December, courtesy of the same review widget.",
+      "story": "On Wednesday 30 December 2026, Australian data breach trackers listed a customer notice from streetwear retailer Culture Kings. The company emailed shoppers to say names, email addresses, phone numbers, and products ordered had been copied in the third-party Yotpo breach that Yotpo confirmed on 13 December. Culture Kings said passwords, payment details, and street addresses were not involved, and its own website and internal systems were unaffected. No customer total was published.",
+      "rootCause": "Downstream Yotpo third-party review platform breach",
+      "regulatorStatus": "Customer notice reported; Yotpo confirmed breach 13 Dec",
+      "iconId": "wreath-today",
+      "learningPoint": "One shared review widget can still deliver fresh breach notices weeks after the platform first locks the door.",
+      "countermeasureTitle": "Question every order message that names your gear",
+      "countermeasureBody": "If you bought streetwear online this year, treat texts or emails quoting the exact item as unverified and check your order directly on the store’s site.",
+      "sources": [
+        {
+          "label": "Australian data breach tracker (Culture Kings, 30 Dec)",
+          "publisher": "IronSights",
+          "url": "https://ironsights.com.au/australian-data-breach-tracker",
+          "verifiedDate": "2026-12-30"
+        }
+      ]
     },
     {
       "day": 31,

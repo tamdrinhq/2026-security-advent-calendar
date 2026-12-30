@@ -2,9 +2,24 @@
   "meta": {
     "title": "2026 Australian Security Media Archive",
     "scope": "Publicly reported 2026 Australian cyber incidents, ASX disclosures, and regulator updates.",
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   },
   "entries": [
+    {
+      "id": "2026-12-30-culture-kings",
+      "dateISO": "2026-12-30",
+      "dateDisplay": "30 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Retail",
+      "headline": "Culture Kings Notifies Shoppers After Yotpo Breach",
+      "summary": "Culture Kings emailed customers that names, email addresses, phone numbers, and products ordered were copied via review platform Yotpo. Passwords, payment details, street addresses, and Culture Kings’ own systems were unaffected.",
+      "affected": "No total published",
+      "relatedDay": 30,
+      "articles": [
+        { "outlet": "IronSights", "title": "Australian data breach tracker", "url": "https://ironsights.com.au/australian-data-breach-tracker" }
+      ]
+    },
     {
       "id": "2026-12-28-synnex",
       "dateISO": "2026-12-28",
