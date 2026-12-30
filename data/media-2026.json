@@ -26,12 +26,13 @@
       "dateDisplay": "28 DEC 2026",
       "period": "dec2026",
       "category": "breach",
-      "badgeLabel": "Under Investigation",
-      "headline": "Huntress Warns of Misused Synnex Australia Login",
-      "summary": "Security firm Huntress said a technician’s login at the IT distributor was used to get access tokens in at least 426 Microsoft 365 tenancies. Synnex had not confirmed it, and no data theft has been established.",
-      "affected": "426+ business tenancies",
+      "badgeLabel": "IT Supply Chain",
+      "headline": "Synnex Australia Confirms Intruder Reached Customers’ Microsoft Accounts",
+      "summary": "An unauthorised account reached some customers’ Microsoft tenancies on 27 December. Synnex found it on 28 December, confirmed it the next day, and removed its access to all partners’ customers. It has not said whether data was taken.",
+      "affected": "426+ tenancies, per Huntress",
       "relatedDay": 28,
       "articles": [
+        { "outlet": "Synnex Australia", "title": "Important security update for all CSP partners", "url": "https://synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security" },
         { "outlet": "IronSights", "title": "Australian data breach tracker", "url": "https://ironsights.com.au/australian-data-breach-tracker" },
         { "outlet": "CIAOPS", "title": "The Synnex Australia compromise: what Huntress found", "url": "https://blog.ciaops.com/2026/12/29/the-synnex-australia-compromise-what-huntress-found-and-how-to-check-and-fix-it-with-grok-bot/" }
       ]
@@ -43,13 +44,14 @@
       "period": "dec2026",
       "category": "breach",
       "badgeLabel": "Card Skimming",
-      "headline": "Electrolux Says 18,000 Shoppers May Be Affected",
-      "summary": "Customers of five Australian online stores may have had contact and credit card details taken. The malicious script was placed using a supplier’s access.",
-      "affected": "About 18,000 shoppers",
+      "headline": "Electrolux Estimates 18,000 Shoppers, Then Says Fewer",
+      "summary": "Customers of five Australian online stores may have had contact and credit card details taken. The malicious script was placed using a supplier’s access. A day after giving the estimate, Electrolux said the real number was likely to be significantly lower.",
+      "affected": "First estimate 18,000; since called too high",
       "relatedDay": 27,
       "articles": [
         { "outlet": "Reuters (US News)", "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers", "url": "https://money.usnews.com/investing/news/articles/2026-12-27/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18-000-customers" },
-        { "outlet": "ABC News", "title": "Credit card details among data potentially stolen from 18,000 Electrolux customers", "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966" }
+        { "outlet": "ABC News", "title": "Credit card details among data potentially stolen from 18,000 Electrolux customers", "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966" },
+        { "outlet": "Insurance Journal", "title": "Electrolux cyberattack may have exposed Australian customer data", "url": "https://www.insurancejournal.com/news/international/2026/12/29/897220.htm" }
       ]
     },
     {
@@ -123,7 +125,7 @@
       "badgeLabel": "Card Skimming",
       "headline": "Skimming Code Found on Electrolux Stores",
       "summary": "Code on five Australian online stores may have captured card details typed in from 1 September to 25 December.",
-      "affected": "Total published 27 Dec",
+      "affected": "Estimate still being revised",
       "relatedDay": 25,
       "articles": [
         { "outlet": "IronSights", "title": "Australian data breach tracker", "url": "https://ironsights.com.au/australian-data-breach-tracker" },
