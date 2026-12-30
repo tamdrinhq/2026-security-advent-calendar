@@ -25,12 +25,10 @@ const DOOR_ART_MAP = {
   'koala-server': 'assets/medieval/doors/day-06.jpg',
   'kangaroo-shield': 'assets/medieval/doors/day-07.jpg',
   'wrench-ddos': 'assets/medieval/doors/day-09.jpg',
-  'echidna-chest': 'assets/medieval/doors/day-10.jpg',
   'clinic-hearth': 'assets/medieval/doors/day-13.jpg',
   'qantas-cockatoo': 'assets/medieval/doors/day-16.jpg',
   'health-owlet': 'assets/medieval/doors/day-17.jpg',
   'platypus-judge': 'assets/medieval/doors/day-18.jpg',
-  'wreath-today': 'assets/medieval/doors/day-20.jpg',
   'lyrebird-ministry': 'assets/medieval/doors/day-21.jpg',
   'wave-vic-education': 'assets/medieval/wave/vic-education.jpg',
   'wave-bunnings-art': 'assets/medieval/wave/bunnings-art.jpg',
@@ -71,7 +69,9 @@ const DOOR_ART_MAP = {
   'boxing-day-bell': 'assets/medieval/doors/day-26-boxing-day-bell.jpg',
   'counting-ledger': 'assets/medieval/doors/day-27-counting-ledger.jpg',
   'borrowed-key': 'assets/medieval/doors/day-28-borrowed-key.jpg',
-  'wombat-padlock': 'assets/medieval/doors/day-29-quiet-postcard.jpg'
+  'wombat-padlock': 'assets/medieval/doors/day-29-quiet-postcard.jpg',
+  'aldi-middle-aisle': 'assets/medieval/doors/day-19-aldi-aisle.jpg',
+  'culture-kings-yotpo': 'assets/medieval/doors/day-30-culture-kings.jpg'
 };
 
 const SEALED_ART_MAP = {
