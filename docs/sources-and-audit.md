@@ -1,9 +1,9 @@
 # Sources & Audit Ledger
 
-**Last updated:** 1 January 2027. Each source also carries its own `verifiedDate`, the day it was last opened, and that is the date a door shows. Most links were rechecked on 30 December, except pages that refuse automated visitors (ABC News, Drive, The Register, US News, DMARGE, Listcorp). Those keep their earlier date, and other outlets were used to check the December claims that rest on them. Sources for 27 to 31 December that were still changing were opened again on 1 January.
+**Last updated:** 1 January 2027. Each source also carries its own `verifiedDate`, the day it was last opened, and that is the date a door shows. Every cited page was opened again on 1 January, except those that refuse automated visitors (ABC News, Drive, The Register, The West Australian, US News, DMARGE, Listcorp). Those keep their earlier date.
 **Scope:** Strictly **2026** across the entire application.
 
-1. **Tab I (Advent Calendar, `data/incidents.json`):** Exact-date December 2026 doors (`28` incident days, `3` printable breach-free holiday postcards, `0` wax-sealed days).
+1. **Tab I (Advent Calendar, `data/incidents.json`):** Exact-date December 2026 doors (`28` incident days, `3` printable breach-free holiday postcards).
 2. **Tab II (The 2026 Wave, `data/wave-2026.json`):** `21` major 2026 incidents, court rulings, and regulator milestones outside individual December doors.
 3. **Tab III (Media Archives, `data/media-2026.json`):** `81` strictly 2026 public reporting, ASX, and regulator entries.
 
@@ -21,6 +21,7 @@
 - **ACMA v Optus Mobile (30 Jul 2026):** Federal Court civil proceedings alleging 1,005 emergency-call contraventions from the September 2025 Triple Zero outage.
 - **OAIC H1 2026 NDB Report (Oct 2026):** 667 notifications (Jan to Jun 2026), **11 breaches affecting more than 1M people worldwide** (up from 4); 65% malicious, 28% human error, 7% system fault; Health #1 sector (149 notices).
 - **Origin Energy (Jul and Dec 2026):** The July breach affected about 900,000 customers, but only about 60 had full bank account numbers accessed. The 1Bill (14 Dec) and customer portal (16 Dec) incidents are separate.
+- **Woolworths’ return (16 and 17 Dec 2026):** The AP story at abcnews.com was removed, so Reuters (TRT World) and AP (ITV News) are cited instead.
 - **Woolworths (4 Dec 2026):** 14 million is the number of records in the database, not a count of people.
 - **Monash IVF:** Injunction granted 11 Dec; data published 13 Dec. No total patient count has been confirmed.
 - **NSW agencies (15 Dec 2026):** Legal Aid NSW, TAFE NSW and NSW Police were three separate incidents.
@@ -30,7 +31,7 @@
 - **Supré (10 Nov to 24 Dec 2026):** Dates are confirmed by Supré. It says more than 32,000 customers may be affected.
 - **Synnex Australia (28 Dec 2026):** Synnex confirmed the incident in its own notice of 29 December. The count of 426 is Huntress’s and covers only the tenancies it protects. Synnex has given no total and has not said whether data was taken.
 - **Electrolux (25 and 27 Dec 2026):** 18,000 was the first estimate. On 28 December the company said the number was likely to be significantly lower, without giving a new one.
-- **Blackboard (26 Dec 2026):** Blackboard says the intruder got into seven customers’ systems and lists none in Australia. Learn.UQ was back at 6:22pm on 28 December. The University of Queensland’s own breach (14,861 records, fake IT call on Teams) is separate.
+- **Blackboard (26 Dec 2026):** Blackboard says the intruder got into seven customers’ systems and lists none in Australia. Learn.UQ was back at 6:22pm on 28 December. The University of Queensland’s own breach (14,861 records, fake IT call on Teams) is separate. The university said on 1 January 2027 that those records had been published.
 - **Telstra (26 Dec 2026):** A Boxing Day outage that Telstra said was unlikely to be a cyber attack. It is mentioned only for that reason.
 - **Qld Justice (9 Dec 2026):** The 11,300 documents are the Justice Department’s. Legal Aid Queensland’s 800 come from its own phishing attack and are not part of that figure.
 - **Dicker Data (21 Dec 2026):** Its notice first said 57 tenancies and now says 62, managed by 53 partners. It says it has found no evidence that data was stolen.

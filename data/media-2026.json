@@ -393,7 +393,7 @@
       "category": "breach",
       "badgeLabel": "Education",
       "headline": "Fake IT Call Costs University of Queensland 14,861 Records",
-      "summary": "Attackers posing as university IT staff on Microsoft Teams got into one staff account and copied records. The university is still working out what they contain. This is separate from the Blackboard outage.",
+      "summary": "Attackers posing as university IT staff on Microsoft Teams got into one staff account and copied records, which were published online on 1 January 2027. The university is still working out whose details they contain. This is separate from the Blackboard outage.",
       "affected": "14,861 records, not people",
       "relatedWaveId": "december-hackpocalypse-2026",
       "articles": [
@@ -564,7 +564,7 @@
       "relatedDay": 16,
       "followUp": true,
       "articles": [
-        { "outlet": "AP (ABC News US)", "title": "Woolworths won’t reopen online shopping until 2027", "url": "https://abcnews.com/Business/wireStory/australian-grocery-chain-woolworths-reopen-online-shopping-2027-138992342" }
+        { "outlet": "ITV News / AP", "title": "Woolworths won’t reopen online shopping until 2027", "url": "https://www.itv.com/news/2026-12-17/woolworths-online-shopping-suspended-until-2027-after-data-breach" }
       ]
     },
     {

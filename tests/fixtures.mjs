@@ -6,10 +6,8 @@ export const calendar = read('incidents');
 export const wave = read('wave-2026');
 export const media = read('media-2026');
 
-export const openDoors = calendar.days.filter((d) => d.status !== 'sealed');
 export const postcards = calendar.days.filter((d) => d.status === 'postcard');
 export const incidents = calendar.days.filter((d) => d.status === 'openable');
-export const sealed = calendar.days.filter((d) => d.status === 'sealed');
 
 const ANALYTICS = 'https://static.cloudflareinsights.com/';
 

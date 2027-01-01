@@ -66,7 +66,6 @@ rejects('a door with a mismatched date', cal, (c) => { openDoor(c).dateLabel = '
 rejects('a source checked after the last update', cal, (c) => { openDoor(c).sources[0].verifiedDate = '2027-12-31'; }, /after the site's last update/);
 rejects('a source without the date it was checked', cal, (c) => { delete openDoor(c).sources[0].verifiedDate; }, /has no verifiedDate/);
 rejects('a missing day', cal, (c) => { c.days.pop(); }, /Expected 31 days/);
-rejects('a forgotten openThroughDay', cal, (c) => { c.meta.openThroughDay -= 1; }, /openThroughDay is/);
 rejects('a media entry linked to the wrong door', med, (m) => { const e = linked(m); e.relatedDay = e.relatedDay === 2 ? 3 : 2; }, /but links to Day/);
 rejects('a follow-up dated before its door', med, (m) => { const e = m.entries.find((x) => x.followUp); e.dateISO = '2026-12-02'; }, /but links to Day/);
 rejects('a December entry the December filter would miss', med, (m) => { linked(m).period = 'h2-2026'; }, /has period/);
@@ -80,6 +79,7 @@ rejects('a stale update date', cal, (c) => { c.meta.lastUpdated = '2026-12-01'; 
 rejects('a stale door count in the README', 'README.md', (t) => t.replace(/`\d+` incident days/, '`99` incident days'), /README\.md is out of date/);
 rejects('a missing door picture', 'assets/fairy-art.js', (t) => t.replace('day-02.jpg', 'day-99.jpg'), /broken image/);
 rejects('a picture nothing uses', 'assets/fairy-art.js', (t) => t.replace(/ {2}'kookaburra-sms'.*\n/, ''), /Unused image: assets\/medieval\/doors\/day-01\.jpg/);
+rejects('a picture line no door uses', 'assets/fairy-art.js', (t) => t.replace("'kookaburra-sms'", "'nobody': 'assets/medieval/doors/day-01.jpg',\n  'kookaburra-sms'"), /maps "nobody", which no door/);
 rejects('an archive entry out of order', med, (m) => { m.entries.push(m.entries.shift()); }, /out of order/);
 rejects('a page without its security policy', '404.html', (t) => t.replace('Content-Security-Policy', 'x'), /missing its Content-Security-Policy/);
 rejects('a missing font file', 'assets/styles.css', (t) => t.replace('fonts/cinzel-latin-700', 'fonts/missing'), /broken url/);

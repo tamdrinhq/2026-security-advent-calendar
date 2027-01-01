@@ -1,22 +1,21 @@
 import AxeBuilder from '@axe-core/playwright';
-import { test, expect, calendar, wave, media, openDoors, postcards, incidents, sealed, openSite, goToHash } from './fixtures.mjs';
+import { test, expect, calendar, wave, media, postcards, incidents, openSite, goToHash } from './fixtures.mjs';
 
 const dialog = (page) => page.locator('#dossier-dialog');
 const toast = (page) => page.locator('#toast');
 const firstIncident = incidents[0].day;
-const lastOpen = calendar.meta.openThroughDay;
+const lastDay = calendar.days.length;
 
 test.describe('content', () => {
   test('the calendar shows every door in the data', async ({ page }) => {
     await openSite(page);
-    await expect(page.locator('[data-open]')).toHaveCount(openDoors.length);
-    await expect(page.locator('[data-sealed]')).toHaveCount(sealed.length);
+    await expect(page.locator('[data-open]')).toHaveCount(calendar.days.length);
     await expect(page.locator('.door-slot.is-postcard')).toHaveCount(postcards.length);
   });
 
-  test('every open door shows its own title, art and sources @layout', async ({ page }) => {
+  test('every door shows its own title, art and sources @layout', async ({ page }) => {
     await openSite(page);
-    for (const door of openDoors) {
+    for (const door of calendar.days) {
       await test.step(`Day ${door.day}`, async () => {
         await goToHash(page, `#day-${door.day}`);
         await expect(page.locator('#dossier-title')).toHaveText(door.status === 'postcard' ? door.greeting : door.title);
@@ -122,24 +121,24 @@ test.describe('links and dates', () => {
     const before = await page.evaluate(() => history.length);
     for (let i = 0; i < 3; i++) {
       await page.locator('#tab-calendar').click();
-      await page.locator('#latest-door').click();
+      await page.locator('#finale-door').click();
       await page.locator('#dossier-close').click();
     }
     expect(await page.evaluate(() => history.length)).toBe(before);
   });
 
-  test('the shortcut under the counter opens the newest door', async ({ page }) => {
+  test('the shortcut under the counter opens the last door', async ({ page }) => {
     await openSite(page);
-    await expect(page.locator('#latest-door')).toContainText(`Day ${lastOpen}`);
-    await page.locator('#latest-door').click();
-    await expect(page).toHaveURL(new RegExp(`#day-${lastOpen}$`));
+    await expect(page.locator('#finale-door')).toContainText(`Day ${lastDay}`);
+    await page.locator('#finale-door').click();
+    await expect(page).toHaveURL(new RegExp(`#day-${lastDay}$`));
     await page.keyboard.press('Escape');
-    await expect(page.locator('#latest-door')).toBeFocused();
+    await expect(page.locator('#finale-door')).toBeFocused();
   });
 
   test('a link that opens nothing never leaves the previous door on screen', async ({ page }) => {
     await openSite(page);
-    for (const hash of [...sealed.slice(0, 1).map((d) => `#day-${d.day}`), '#day-99', '#wave-nothing']) {
+    for (const hash of ['#day-99', '#wave-nothing']) {
       await goToHash(page, `#day-${firstIncident}`);
       await expect(dialog(page)).toBeVisible();
       await goToHash(page, hash);
@@ -156,33 +155,6 @@ test.describe('links and dates', () => {
     const copied = await page.evaluate(() => navigator.clipboard.readText());
     expect(copied).not.toContain('fbclid');
     expect(copied).toMatch(new RegExp(`/2026-security-advent-calendar/#day-${firstIncident}$`));
-  });
-
-  test('sealed doors never promise a date that has passed', async ({ page }) => {
-    test.skip(sealed.length === 0, 'every door is open');
-    const { day, sealNote } = sealed[0];
-    const label = page.locator(`[data-slot="${day}"] .seal-date`);
-    // Sydney is 11 hours ahead of UTC in December: check one minute either side of its midnight
-    await page.clock.setFixedTime(new Date(Date.UTC(2026, 11, day - 1, 12, 59)));
-    await openSite(page, `#day-${day}`);
-    await expect(label).toHaveText(`Sealed until ${day} Dec`);
-    await expect(toast(page)).toHaveText(sealNote);
-    await expect(dialog(page)).toBeHidden();
-
-    await page.clock.setFixedTime(new Date(Date.UTC(2026, 11, day - 1, 13, 1)));
-    await page.reload();
-    await expect(label).toHaveText('Opening soon');
-    await expect(toast(page)).toContainText('still at the scribe’s desk');
-  });
-
-  test('the newest door is only called Today on its own date', async ({ page }) => {
-    const badge = page.locator(`[data-slot="${lastOpen}"] .door-state-dot`);
-    await page.clock.setFixedTime(new Date(Date.UTC(2026, 11, lastOpen, 1)));
-    await openSite(page);
-    await expect(badge).toContainText('Today');
-    await page.clock.setFixedTime(new Date(Date.UTC(2027, 0, 5)));
-    await page.reload();
-    await expect(badge).toContainText('Latest');
   });
 
   test('unknown addresses get a styled 404 at any depth', async ({ page }) => {
@@ -208,7 +180,7 @@ test.describe('dialog and keyboard', () => {
   });
 
   test('focus stays on the same button between doors and returns on close', async ({ page }) => {
-    const [from] = openDoors.filter((d) => d.day < lastOpen - 1);
+    const [from] = calendar.days.filter((d) => d.day < lastDay - 1);
     await openSite(page);
     await page.locator(`[data-open="${from.day}"]`).click();
     await page.locator('#next-day').click();
@@ -336,7 +308,7 @@ test.describe('phones', () => {
         return r.width > 0 && (r.width < 24 || r.height < 24 || (el.matches('input') && parseFloat(getComputedStyle(el).fontSize) < 16));
       }).map((el) => el.id || el.className || el.textContent.trim());
     });
-    for (const view of ['#calendar', '#wave', '#archives', '#protect', `#day-${lastOpen}`, ...postcards.slice(0, 1).map((d) => `#day-${d.day}`)]) {
+    for (const view of ['#calendar', '#wave', '#archives', '#protect', `#day-${lastDay}`, ...postcards.slice(0, 1).map((d) => `#day-${d.day}`)]) {
       await goToHash(page, view);
       await expect.poll(tooSmall, view).toEqual([]);
     }
@@ -369,10 +341,6 @@ test.describe('phones', () => {
     await page.locator('#next-day').tap();
     await expect(page).toHaveURL(new RegExp(`#day-${firstIncident + 1}$`));
     await page.locator('#dossier-close').tap();
-    if (sealed.length) {
-      await page.locator(`[data-sealed="${sealed[0].day}"]`).tap();
-      await expect(toast(page)).toHaveClass(/is-visible/);
-    }
     for (const star of await page.locator('.star-hit').all()) await star.tap();
     await expect(toast(page)).toContainText('Southern Cross aligned');
     await page.locator('#tab-wave').tap();

@@ -21,20 +21,20 @@ A static site with no framework and no build step. The browser loads one page, t
 | `data/media-2026.json` | The Media Archives, newest first |
 | `scripts/validate.mjs` | Checks the data, citations, artwork, links and the numbers in these docs |
 
-## Opening a new door
+## Correcting an entry
 
-1. In `data/incidents.json`, replace the day's sealed entry with an `openable` or `postcard` one. Cite specific articles, and set each `verifiedDate` to the day you opened it.
-2. In the same file, update `openThroughDay`, `daysSinceLastMajorBreach`, `lastMajorBreachNote` and `lastUpdated`.
-3. Add the matching entry at the top of `data/media-2026.json`. Set `lastUpdated` there and in `data/wave-2026.json` too.
-4. Add the picture (see below), then run `node scripts/validate.mjs`. It lists every count and date in the docs that needs changing.
+All 31 doors are open, so changes from here are corrections and follow-ups.
 
-A sealed door whose date has arrived reads "Opening soon" until its entry is published.
+1. Edit the entry in `data/`. Cite a specific page, and set its `verifiedDate` to the day you opened it. A source may be rechecked in 2027, but every story stays in 2026.
+2. Later news about a door gets its own entry in `data/media-2026.json`, newest first, with `"followUp": true`.
+3. Set the same `lastUpdated` in all three data files.
+4. Run `node scripts/validate.mjs`. It lists every count and date in the docs that needs changing.
 
-## Adding a picture
+The breach counter (`daysSinceLastMajorBreach`) stays at its 31 December 2026 reading.
 
-Save a square JPEG, 640×640, in `assets/medieval/doors/` or `assets/medieval/wave/`, and add a line for its `iconId` in `assets/fairy-art.js`.
+## Changing a picture
 
-If the picture is not ready, use a line in `PLACEHOLDER_ART_MAP`. It borrows spare pictures from the same set. When the real one arrives, point the line at it and move it to `DOOR_ART_MAP`. The validator reports any picture that nothing uses.
+Save a square JPEG, 640×640, over the old one in `assets/medieval/doors/` or `assets/medieval/wave/`. For a new file name, change the line for its `iconId` in `assets/fairy-art.js`. The validator reports missing pictures, pictures nothing uses, and lines nothing uses.
 
 ## Design rules
 
@@ -64,7 +64,7 @@ If the picture is not ready, use a line in `PLACEHOLDER_ART_MAP`. It borrows spa
 
 - `scripts/validate.mjs` needs no install.
 - `tests/validate.test.mjs` breaks a copy of the repository in different ways, to prove the validator notices.
-- `tests/site.spec.mjs` runs in Playwright on iPhone (WebKit), Android and desktop (Chromium). It covers doors, links, keyboard use, printing, Easter eggs and accessibility (axe). It reads the live data, so opening a door needs no test changes. Analytics is blocked, so tests never count as visits.
+- `tests/site.spec.mjs` runs in Playwright on iPhone (WebKit), Android and desktop (Chromium). It covers doors, links, keyboard use, printing, Easter eggs and accessibility (axe). It reads the live data, so correcting an entry needs no test changes. Analytics is blocked, so tests never count as visits.
 
 ## Publishing
 

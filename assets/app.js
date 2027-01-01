@@ -6,7 +6,6 @@
 import {
   renderStorybookCorners,
   getDoorArt,
-  getSealedArt,
   getGuideArt,
   renderSwoopingMagpie,
   renderPeekingPossum
@@ -14,6 +13,7 @@ import {
 
 const OPENED_KEY = 'au-advent-2026-opened-v5';
 const TABS = ['calendar', 'wave', 'archives', 'protect'];
+const LAST_DAY = 31;
 
 // The "Protect Yourself" plates. Informational only: no checkboxes or progress to track.
 const GUIDE_PLATES = [
@@ -261,50 +261,22 @@ function switchTab(nextTab, pushHash = true) {
   }
 }
 
-/* ---------- Dates ---------- */
-// Day of December 2026 in Sydney: 0 before the month starts, 32 once it is over
-function sydneyDecemberDay() {
-  const iso = new Intl.DateTimeFormat('en-CA', { timeZone: 'Australia/Sydney', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
-  if (iso < '2026-12-01') return 0;
-  return iso > '2026-12-31' ? 32 : Number(iso.slice(8));
-}
-
 /* ---------- Render Tab 1: Strictly December 2026 Calendar ---------- */
 function renderCalendar() {
   const grid = document.getElementById('calendar-grid');
   if (!grid || !state.calendar) return;
-  const latestDay = state.calendar.meta.openThroughDay;
-  const sydneyDay = sydneyDecemberDay();
 
-  // Phones show two doors a row, so the newest is a long scroll away without this
-  const latestBtn = document.getElementById('latest-door');
-  latestBtn.textContent = `Open ${latestDay === sydneyDay ? 'today’s door' : 'the latest door'}: Day ${latestDay} →`;
-  latestBtn.hidden = false;
+  // Phones show two doors a row, so the last one is a long scroll away without this
+  const finaleBtn = document.getElementById('finale-door');
+  finaleBtn.textContent = `Open the finale: Day ${LAST_DAY} →`;
+  finaleBtn.hidden = false;
 
   grid.innerHTML = state.calendar.days.map((item) => {
-    if (item.status === 'sealed') {
-      // The date can arrive before the door is written up, so never promise a past date
-      const isDue = sydneyDay >= item.day;
-      return `
-        <div class="door-slot is-sealed" data-slot="${item.day}">
-          <button type="button" class="door-btn" data-sealed="${item.day}">
-            <div class="seal-art-backdrop" aria-hidden="true">${getSealedArt(item.day)}</div>
-            <span class="seal-ribbon" aria-hidden="true"></span>
-            <span class="wax-seal">${item.day}</span>
-            <span class="seal-date">${isDue ? 'Opening soon' : `Sealed until ${item.day} Dec`}</span>
-          </button>
-        </div>
-      `;
-    }
-
-    const isLatest = item.day === latestDay;
-    const latestLabel = item.day === sydneyDay ? 'Today' : 'Latest';
+    const isFinale = item.day === LAST_DAY;
     const isOpened = state.opened.has(item.day);
     const isPostcard = item.status === 'postcard';
-    const badge = isPostcard
-      ? (isLatest ? `${latestLabel} Postcard` : 'Postcard')
-      : (isLatest ? latestLabel : isOpened ? 'Read' : '');
-    const slotClass = ['door-slot', isLatest ? 'is-today' : '', isPostcard ? 'is-postcard' : ''].filter(Boolean).join(' ');
+    const badge = isPostcard ? 'Postcard' : isFinale ? 'Finale' : isOpened ? 'Read' : '';
+    const slotClass = ['door-slot', isFinale ? 'is-finale' : '', isPostcard ? 'is-postcard' : ''].filter(Boolean).join(' ');
     // Starts with the visible text, so voice control users can say what they see
     const actionLabel = `${[item.day, badge, item.tagline].filter(Boolean).join(' ')}. Open ${item.title}`;
 
@@ -472,7 +444,7 @@ function postcardHtml(item, footer) {
 }
 
 function openDossier(dayNum) {
-  const item = state.calendar?.days.find((d) => d.day === dayNum && d.status !== 'sealed');
+  const item = state.calendar?.days.find((d) => d.day === dayNum);
   if (!item) return;
 
   state.activeDay = dayNum;
@@ -481,13 +453,12 @@ function openDossier(dayNum) {
   saveOpened();
   renderCalendar(); // refreshes the "Read" badge
 
-  const maxDay = state.calendar.meta.openThroughDay;
   const isPostcard = item.status === 'postcard';
   const copyBtn = '<button type="button" class="dossier-nav-btn" id="copy-day">Copy link</button>';
   const footer = `
     <button type="button" class="dossier-nav-btn" id="prev-day" ${dayNum <= 1 ? 'disabled style="visibility:hidden"' : ''}>← Day ${pad(Math.max(dayNum - 1, 1))}</button>
     ${isPostcard ? `<div class="postcard-actions"><button type="button" class="pc-print-btn" id="print-postcard">Print 6×4 Postcard</button>${copyBtn}</div>` : copyBtn}
-    <button type="button" class="dossier-nav-btn" id="next-day" ${dayNum >= maxDay ? 'disabled style="visibility:hidden"' : ''}>Day ${pad(dayNum + 1)} →</button>
+    <button type="button" class="dossier-nav-btn" id="next-day" ${dayNum >= LAST_DAY ? 'disabled style="visibility:hidden"' : ''}>Day ${pad(dayNum + 1)} →</button>
   `;
   showDialog({
     html: isPostcard ? postcardHtml(item, footer) : dossierHtml(item, `Day ${pad(item.day)}, ${item.dateLabel}`, footer),
@@ -732,14 +703,6 @@ function initEasterEggs() {
   );
 }
 
-function showSealNote(dayNum) {
-  const item = state.calendar?.days.find((d) => d.day === dayNum && d.status === 'sealed');
-  if (!item) return;
-  showToast(sydneyDecemberDay() >= dayNum
-    ? `Day ${dayNum} is still at the scribe’s desk. Check back soon.`
-    : item.sealNote);
-}
-
 // One pill is pressed at a time in each group
 function wireFilter(attribute, onPick) {
   const pills = document.querySelectorAll(`[${attribute}]`);
@@ -763,26 +726,13 @@ function wireEvents() {
     switchTab(tabs[next].dataset.tab);
   });
 
-  const grid = document.getElementById('calendar-grid');
-  if (grid) {
-    grid.addEventListener('click', (e) => {
-      const openBtn = e.target.closest('[data-open]');
-      if (openBtn) { triggerDoorOpen(Number(openBtn.dataset.open)); return; }
-      const sealedBtn = e.target.closest('[data-sealed]');
-      if (sealedBtn) {
-        const dayNum = Number(sealedBtn.dataset.sealed);
-        const slot = sealedBtn.closest('.door-slot');
-        if (slot) {
-          slot.classList.remove('is-rattling');
-          void slot.offsetWidth;
-          slot.classList.add('is-rattling');
-        }
-        showSealNote(dayNum);
-      }
-    });
-  }
+  // Doors are redrawn whenever one is opened, so listen on the grid
+  document.getElementById('calendar-grid').addEventListener('click', (e) => {
+    const openBtn = e.target.closest('[data-open]');
+    if (openBtn) triggerDoorOpen(Number(openBtn.dataset.open));
+  });
 
-  document.getElementById('latest-door').addEventListener('click', () => openDossier(state.calendar.meta.openThroughDay));
+  document.getElementById('finale-door').addEventListener('click', () => openDossier(LAST_DAY));
 
   // Cards and rows are redrawn by filters and search, so listen on their containers
   for (const id of ['wave-grid', 'timeline-list']) {
@@ -841,9 +791,8 @@ function wireEvents() {
     if (!state.activeDay || !state.calendar) return;
     // Alt+Left is the browser's own Back shortcut, so leave every key combination alone
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || e.target.matches('input')) return;
-    const maxDay = state.calendar.meta.openThroughDay;
     if (e.key === 'ArrowLeft' && state.activeDay > 1) openDossier(state.activeDay - 1);
-    if (e.key === 'ArrowRight' && state.activeDay < maxDay) openDossier(state.activeDay + 1);
+    if (e.key === 'ArrowRight' && state.activeDay < LAST_DAY) openDossier(state.activeDay + 1);
   });
 }
 
@@ -851,15 +800,14 @@ function openFromHash() {
   const hash = window.location.hash;
   const dayMatch = hash.match(/^#day-(\d+)$/);
   const waveMatch = hash.match(/^#wave-(.+)$/);
-  // Sealed doors and mistyped links open nothing, so an earlier door must not stay on screen
-  const opensNothing = (dayMatch && !state.calendar.days.some((d) => d.day === Number(dayMatch[1]) && d.status !== 'sealed'))
+  // A mistyped link opens nothing, so an earlier door must not stay on screen
+  const opensNothing = (dayMatch && !state.calendar.days.some((d) => d.day === Number(dayMatch[1])))
     || (waveMatch && !state.wave.entries.some((e) => e.id === waveMatch[1]));
   if (opensNothing && (state.activeDay || state.activeWaveId)) closeDossier();
 
   if (dayMatch) {
     switchTab('calendar', false);
     openDossier(Number(dayMatch[1]));
-    showSealNote(Number(dayMatch[1]));
   } else if (waveMatch) {
     switchTab('wave', false);
     openWaveDossier(waveMatch[1]);

@@ -805,13 +805,13 @@ body::before {
   z-index: 4;
 }
 
-.door-slot.is-today .door-medallion {
+.door-slot.is-finale .door-medallion {
   background: var(--crimson);
   border-color: var(--gold-bright);
   color: var(--parchment);
 }
 
-.door-slot.is-today .door-btn {
+.door-slot.is-finale .door-btn {
   border: 2.5px solid var(--crimson);
   box-shadow: 0 14px 32px rgba(158, 33, 38, 0.2), 0 0 0 4px rgba(217, 169, 78, 0.26);
 }
@@ -833,11 +833,6 @@ body::before {
   border-color: #2e5a44;
   color: #1f4d36;
   background: linear-gradient(180deg, #f9fcf7 0%, #dcead9 100%);
-}
-.door-slot.is-postcard.is-today .door-medallion {
-  background: #2e5a44;
-  border-color: var(--gold-bright);
-  color: #fffdf5;
 }
 .door-slot.is-postcard .door-caption { color: #204634; }
 .door-slot.is-postcard .door-state-dot {
@@ -888,90 +883,6 @@ body::before {
   background: var(--parchment-2);
   color: var(--crimson);
   border: 1px solid rgba(158, 33, 38, 0.28);
-}
-
-/* Future Wax-Sealed Doors */
-.door-slot.is-sealed .door-btn {
-  background: linear-gradient(155deg, #f1e6ce 0%, #e6d7b8 100%);
-  border-style: dashed;
-  justify-content: center;
-  gap: 10px;
-}
-
-.seal-art-backdrop {
-  position: absolute;
-  inset: 4px;
-  border-radius: 50% 50% 6px 6px / 28% 28% 6px 6px;
-  overflow: hidden;
-  z-index: 0;
-  pointer-events: none;
-}
-
-.seal-art-backdrop::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at 50% 50%, rgba(246, 239, 224, 0.32) 0%, rgba(241, 230, 206, 0.14) 70%, rgba(230, 215, 184, 0.28) 100%);
-}
-
-.seal-shutter-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  display: block;
-  opacity: 0.82;
-}
-
-.seal-ribbon {
-  position: absolute;
-  z-index: 1;
-  left: 0; right: 0; top: 50%;
-  height: 12px;
-  transform: translateY(-50%);
-  background: linear-gradient(180deg, #b8343a, #8d1b20);
-  opacity: 0.88;
-}
-
-.wax-seal {
-  position: relative;
-  z-index: 2;
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 32%, #d43b40 0%, #9b1d23 68%, #630f13 100%);
-  border: 2px solid rgba(246, 222, 158, 0.65);
-  box-shadow: 0 7px 14px rgba(80, 16, 20, 0.3);
-  display: grid;
-  place-items: center;
-  font-family: var(--font-display);
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--parchment);
-}
-
-.seal-date {
-  position: relative;
-  z-index: 2;
-  font-family: var(--font-ui);
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding: 3px 9px;
-  border-radius: 3px;
-  background: var(--parchment);
-  border: 1px solid var(--gold-line);
-  color: var(--ink);
-}
-
-.door-slot.is-rattling .wax-seal {
-  animation: seal-rattle 0.4s var(--spring);
-}
-@keyframes seal-rattle {
-  0%, 100% { transform: rotate(0deg) scale(1); }
-  25% { transform: rotate(-12deg) scale(1.08); }
-  55% { transform: rotate(10deg) scale(1.05); }
 }
 
 /* Whisper-small Sources & Audit Footnote */
@@ -1993,7 +1904,6 @@ body::before {
 @media (max-width: 680px) {
   .calendar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .door-state-dot { top: 24px; right: 50%; transform: translateX(50%); padding: 1.5px 6px; white-space: nowrap; z-index: 4; }
-  .seal-date { font-size: 0.64rem; letter-spacing: 0.03em; padding-inline: 6px; text-wrap: balance; }
   .wave-grid { grid-template-columns: 1fr; }
   .guide-grid { grid-template-columns: 1fr; }
   .postcard-sheet { grid-template-columns: minmax(0, 1fr); min-height: 0; }

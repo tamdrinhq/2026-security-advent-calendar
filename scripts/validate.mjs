@@ -49,7 +49,6 @@ for (const file of ['index.html', '404.html', 'assets/app.js', 'data/incidents.j
 const CATEGORIES = new Set(['breach', 'outage', 'privacy', 'scam']);
 const DOSSIER_FIELDS = ['title', 'entity', 'category', 'scale', 'witHeadline', 'story', 'rootCause', 'regulatorStatus', 'iconId', 'learningPoint', 'countermeasureTitle', 'countermeasureBody', 'sources'];
 const FIELDS = {
-  sealed: ['sealNote'],
   postcard: ['title', 'tagline', 'iconId', 'greeting', 'body', 'postmark'],
   openable: ['tagline', ...DOSSIER_FIELDS]
 };
@@ -72,9 +71,7 @@ function checkIcon(where, item) {
 
 /* ---------- The calendar: one entry per day, in order ---------- */
 if (calendar.days.length !== 31) fail(`Expected 31 days in data/incidents.json, found ${calendar.days.length}`);
-const openDays = new Map(calendar.days.filter((d) => d.status !== 'sealed').map((d) => [d.day, d]));
-const latestOpen = Math.max(...openDays.keys());
-if (calendar.meta.openThroughDay !== latestOpen) fail(`openThroughDay is ${calendar.meta.openThroughDay} but the last open door is ${latestOpen}`);
+const days = new Map(calendar.days.map((d) => [d.day, d]));
 
 calendar.days.forEach((d, i) => {
   const where = `Day ${d.day}`;
@@ -83,7 +80,6 @@ calendar.days.forEach((d, i) => {
   if (!FIELDS[d.status]) { fail(`${where} invalid status: ${d.status}`); return; }
   requireFields(where, d, FIELDS[d.status]);
   checkIcon(where, d);
-  if (d.status === 'sealed' && d.day < latestOpen) fail(`${where} is sealed but a later door is open`);
   if (d.status !== 'openable') return;
   checkDossier(where, d);
   if (!d.story?.includes(`${d.day} December 2026`)) fail(`${where} story does not mention its own date`);
@@ -97,7 +93,7 @@ for (const w of wave.entries) {
   checkDossier(where, w);
   checkIcon(where, w);
   if (!w.dateLabel?.includes('2026')) fail(`${where} dateLabel is not in 2026: ${w.dateLabel}`);
-  if (w.jumpToDay && !openDays.has(w.jumpToDay)) fail(`${where} links to unopened Day ${w.jumpToDay}`);
+  if (w.jumpToDay && !days.has(w.jumpToDay)) fail(`${where} links to unknown Day ${w.jumpToDay}`);
 }
 
 /* ---------- Media Archives: dates and links to the other two files ---------- */
@@ -110,10 +106,10 @@ for (const e of media.entries) {
   // The December filter reads the period, so it has to agree with the date
   if (isDecember !== (e.period === 'dec2026')) fail(`${where} has period "${e.period}" but is dated ${e.dateISO}`);
   // A quiet-day postcard cannot sit beside something reported for the same date
-  if (isDecember && openDays.get(day)?.status === 'postcard') fail(`${where} reports an incident on a postcard day`);
+  if (isDecember && days.get(day)?.status === 'postcard') fail(`${where} reports an incident on a postcard day`);
   if (e.relatedWaveId && !wave.entries.some((w) => w.id === e.relatedWaveId)) fail(`${where} links to unknown Wave item ${e.relatedWaveId}`);
   if (!e.relatedDay) continue;
-  if (!openDays.has(e.relatedDay)) fail(`${where} links to unopened Day ${e.relatedDay}`);
+  if (!days.has(e.relatedDay)) fail(`${where} links to unknown Day ${e.relatedDay}`);
   // A follow-up reports later news about an earlier door; everything else links to its own date
   const datesAgree = e.followUp ? day > e.relatedDay : day === e.relatedDay;
   if (!isDecember || !datesAgree) fail(`${where} is dated ${e.dateISO} but links to Day ${e.relatedDay}`);
@@ -136,6 +132,11 @@ for (const [where, url] of cited) {
 }
 
 /* ---------- Artwork and fonts: nothing broken, nothing left over ---------- */
+const usedIcons = new Set([...calendar.days, ...wave.entries].map((item) => item.iconId));
+const doorArt = artSource.match(/DOOR_ART_MAP = \{([\s\S]*?)\};/)[1];
+for (const [, iconId] of doorArt.matchAll(/'([\w-]+)':/g)) {
+  if (!usedIcons.has(iconId)) fail(`assets/fairy-art.js maps "${iconId}", which no door or dossier uses`);
+}
 const code = artSource + appSource + Object.values(pages).join('');
 for (const [, file] of artSource.matchAll(/["'](assets\/medieval\/[^"']+)["']/g)) {
   if (!exists(file)) fail(`assets/fairy-art.js broken image: ${file}`);
@@ -156,14 +157,14 @@ if (/fonts\.(googleapis|gstatic)\.com/.test(css + Object.values(pages).join(''))
 
 /* ---------- Counts and dates quoted in the docs ---------- */
 const count = (status) => calendar.days.filter((d) => d.status === status).length;
-const [incidents, postcards, sealed] = ['openable', 'postcard', 'sealed'].map(count);
+const [incidents, postcards] = ['openable', 'postcard'].map(count);
 const updated = calendar.meta.lastUpdated;
 for (const other of [wave, media]) if (other.meta.lastUpdated !== updated) fail(`lastUpdated differs: ${other.meta.title} says ${other.meta.lastUpdated}, the calendar says ${updated}`);
 const formatDate = (month) => new Intl.DateTimeFormat('en-AU', { day: 'numeric', month, year: 'numeric', timeZone: 'UTC' }).format(new Date(`${updated}T00:00:00Z`));
-const overview = [`${incidents} incidents, ${postcards} postcards`, `${sealed} sealed + ${wave.entries.length} Wave`, `updated ${formatDate('short')}`];
+const overview = [`${incidents} incidents, ${postcards} postcards`, `${wave.entries.length} Wave, ${media.entries.length} archive`, `updated ${formatDate('short')}`];
 const quoted = {
-  'README.md': [`\`${incidents}\` incident days`, `\`${postcards}\` printable`, `\`${sealed}\` wax-sealed`],
-  'docs/sources-and-audit.md': [`\`${incidents}\` incident days`, `\`${postcards}\` printable`, `\`${sealed}\` wax-sealed`, `\`${wave.entries.length}\` major`, `\`${media.entries.length}\` strictly`, formatDate('long')],
+  'README.md': [`\`${incidents}\` incident days`, `\`${postcards}\` printable`],
+  'docs/sources-and-audit.md': [`\`${incidents}\` incident days`, `\`${postcards}\` printable`, `\`${wave.entries.length}\` major`, `\`${media.entries.length}\` strictly`, formatDate('long')],
   'docs/assets/calendar-overview-light.svg': overview,
   'docs/assets/calendar-overview-dark.svg': overview,
   'index.html': [`last updated ${formatDate('long')}`]
@@ -192,7 +193,7 @@ if (errors.length > 0) {
 }
 
 console.log('Validation PASSED!');
-console.log(`  - Advent calendar: ${incidents} incident days, ${postcards} postcards, ${sealed} sealed`);
+console.log(`  - Advent calendar: ${incidents} incident days, ${postcards} postcards`);
 console.log(`  - The 2026 Wave: ${wave.entries.length} entries`);
 console.log(`  - Media Archives: ${media.entries.length} entries`);
 console.log(`  - Citations: ${cited.length} links, all to specific pages`);
