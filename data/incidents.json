@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "The 2026 Australian Security Advent Calendar",
-    "openThroughDay": 30,
-    "daysSinceLastMajorBreach": 2,
-    "lastMajorBreachNote": "since the Synnex Australia report (28 Dec)",
-    "lastUpdated": "2026-12-30"
+    "openThroughDay": 31,
+    "daysSinceLastMajorBreach": 0,
+    "lastMajorBreachNote": "as 2026 closed (Equifax and CommSec, 31 Dec)",
+    "lastUpdated": "2027-01-01"
   },
   "days": [
     {
@@ -842,7 +842,7 @@
           "label": "Australian data breach tracker",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker",
-          "verifiedDate": "2026-12-30"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -886,7 +886,7 @@
           "label": "Australian data breach tracker",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker",
-          "verifiedDate": "2026-12-30"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -924,7 +924,7 @@
           "label": "Australian data breach tracker",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker",
-          "verifiedDate": "2026-12-30"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -984,7 +984,7 @@
       "witHeadline": "While the nation dozed through day two of the Test, somebody was doing the counting.",
       "story": "On Sunday 27 December 2026, Electrolux Group put a number on its card-skimming incident: about 18,000 customers may have had names, contact details, and credit card details taken. The next day it said the real figure was likely to be significantly lower. Bunnings sent a second day of emails to online shoppers. ConnectWise, whose software many IT providers use, said it had contained suspicious activity on database servers in Australia. A backup there held encrypted keys for a limited number of partners, and the keys were reset.",
       "rootCause": "Malicious script (Electrolux); database servers (ConnectWise)",
-      "regulatorStatus": "Electrolux revising its count; ConnectWise portal restored",
+      "regulatorStatus": "Electrolux revising its count; ConnectWise investigation closed",
       "iconId": "counting-ledger",
       "learningPoint": "The first number is a guess, the second is an estimate, and the one that matters is whether you are in it.",
       "countermeasureTitle": "Read last month’s statement, line by line",
@@ -1018,7 +1018,13 @@
           "label": "Australian data breach tracker",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker",
-          "verifiedDate": "2026-12-30"
+          "verifiedDate": "2027-01-01"
+        },
+        {
+          "label": "ConnectWise Portal for Australia: investigation closed",
+          "publisher": "ConnectWise",
+          "url": "https://www.connectwise.com/company/trust/advisories",
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -1045,13 +1051,13 @@
           "label": "Important security update for all CSP partners",
           "publisher": "Synnex Australia",
           "url": "https://synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security",
-          "verifiedDate": "2026-12-30"
+          "verifiedDate": "2027-01-01"
         },
         {
           "label": "Australian data breach tracker",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker",
-          "verifiedDate": "2026-12-30"
+          "verifiedDate": "2027-01-01"
         },
         {
           "label": "What Huntress found at Synnex Australia",
@@ -1078,25 +1084,25 @@
       "dateLabel": "29 Dec 2026",
       "status": "postcard",
       "title": "The Inbox Takes a Breather",
-      "tagline": "No new names today, print postcard",
+      "tagline": "A quieter day, print postcard",
       "iconId": "wombat-padlock",
       "postmark": "QUIET\n29 DEC\n2026",
       "greeting": "Wishing You an Uneventful New Year",
-      "body": "We found no new Australian breach on 29 December, just updates on older ones. The wombat is not getting attached. Spend the peace wisely: update your phone, finish the ham, and give your passwords a decent burial."
+      "body": "We found no new Australian data breach on 29 December, though MyBudget did tie its app outage to a cyber incident. The wombat is not getting attached. Spend the peace wisely: update your phone, finish the ham, and give your passwords a decent burial."
     },
     {
       "day": 30,
       "dateLabel": "30 Dec 2026",
       "status": "openable",
-      "title": "Culture Kings (Yotpo)",
-      "entity": "Culture Kings and Yotpo",
+      "title": "Culture Kings & Programmed",
+      "entity": "Culture Kings (via Yotpo) and Programmed (via FastTrack360)",
       "category": "breach",
-      "scale": "No customer total published; downstream Yotpo notice",
+      "scale": "No totals published; both came through a supplier",
       "tagline": "Another streetwear parcel from the same review app",
       "witHeadline": "The drop nobody queued for.",
-      "story": "On Wednesday 30 December 2026, Australian data breach trackers listed a customer notice from streetwear retailer Culture Kings. The company emailed shoppers to say names, email addresses, phone numbers, and products ordered had been copied in the third-party Yotpo breach that Yotpo confirmed on 13 December. Culture Kings said passwords, payment details, and street addresses were not involved, and its own website and internal systems were unaffected. No customer total was published.",
-      "rootCause": "Downstream Yotpo third-party review platform breach",
-      "regulatorStatus": "Customer notice reported; Yotpo confirmed breach 13 Dec",
+      "story": "On Wednesday 30 December 2026, Australian data breach trackers listed a customer notice from streetwear retailer Culture Kings. The company emailed shoppers to say names, email addresses, phone numbers, and products ordered had been copied in the third-party Yotpo breach that Yotpo confirmed on 13 December. Culture Kings said passwords, payment details, and street addresses were not involved, and its own systems were unaffected. The same day, staffing firm Programmed said an intruder had got into FastTrack360, the recruitment software it uses. Details of staff and job applicants may be affected, including ID documents and bank details. Neither gave a total.",
+      "rootCause": "Supplier breaches: Yotpo (reviews) and FastTrack360 (recruitment)",
+      "regulatorStatus": "Yotpo confirmed 13 Dec; FastTrack360 investigation continuing",
       "iconId": "culture-kings-yotpo",
       "learningPoint": "A supplier gets breached once. The apology emails turn up for weeks.",
       "countermeasureTitle": "Question every order message that names your gear",
@@ -1106,15 +1112,83 @@
           "label": "Australian data breach tracker (Culture Kings, 30 Dec)",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker",
-          "verifiedDate": "2026-12-30"
+          "verifiedDate": "2027-01-01"
+        },
+        {
+          "label": "FastTrack360 security update",
+          "publisher": "Programmed",
+          "url": "https://programmed.com.au/fasttrack-360-security-update/",
+          "verifiedDate": "2027-01-01"
+        },
+        {
+          "label": "Cyber incident update on FastTrack360",
+          "publisher": "The Access Group",
+          "url": "https://www.theaccessgroup.com/en-au/products/fasttrack360/cyber-incident-update/",
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
     {
       "day": 31,
       "dateLabel": "31 Dec 2026",
-      "status": "sealed",
-      "sealNote": "New Year’s Eve stays sealed. Here’s to 2027: passkeys, backups, and fewer open APIs."
+      "status": "openable",
+      "title": "Equifax, CommSec & a $1B Tally",
+      "entity": "Equifax Australia, CommSec (via AU10TIX), Smiggle, Peter Alexander, mycar & Woolworths",
+      "category": "breach",
+      "scale": "At least 10 people got false loan alerts; no Equifax or CommSec total",
+      "tagline": "Credit checks, stolen passports, and a $1B bill",
+      "witHeadline": "Most people saw the year out with a drink. Somebody saw it out with other people’s credit files.",
+      "story": "On Thursday 31 December 2026, Equifax Australia confirmed that someone had used a lender’s login to open individual credit files over three days. ABC News knew of at least 10 people alerted to $1,000 Pepper Money loan enquiries they never made. Pepper Money said its own systems were not compromised. CommSec said a small number of international share applicants were caught in a breach at AU10TIX, an overseas identity checker, where passports, licences, and selfies were taken. Smiggle, Peter Alexander, and mycar sent notices of their own. Woolworths put its lost sales since 8 December at about $1 billion.",
+      "rootCause": "Misused lender login (Equifax); identity checker breach (CommSec)",
+      "regulatorStatus": "Equifax blocking affected files; CommSec’s broker contacting customers",
+      "iconId": "health-owlet",
+      "learningPoint": "Your passport goes to the broker, then the broker’s broker, then whoever checks the selfie. Any one of them can lose it.",
+      "countermeasureTitle": "Put a free ban on your credit file",
+      "countermeasureBody": "Ask Equifax or Experian for a 21-day credit ban and have them pass it to the other. If CommSec contacted you, tell whoever issued the ID that a copy was taken.",
+      "sources": [
+        {
+          "label": "Equifax customers report fraudulent loan attempts",
+          "publisher": "ABC News (Equifax)",
+          "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766",
+          "verifiedDate": "2026-12-31"
+        },
+        {
+          "label": "CommSec clients have passport and ID details stolen",
+          "publisher": "ABC News (CommSec)",
+          "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210",
+          "verifiedDate": "2026-12-31"
+        },
+        {
+          "label": "Australian passports, driver’s licences and facial ID stolen in CommSec supplier hack",
+          "publisher": "The Nightly",
+          "url": "https://thenightly.com.au/business/australian-passports-drivers-licence-details-and-facial-id-stolen-in-commsec-supplier-hack-c-23356236",
+          "verifiedDate": "2027-01-01"
+        },
+        {
+          "label": "ASX announcement: update on Woolworths Group cyber incidents (31 Dec 2026)",
+          "publisher": "Woolworths Group",
+          "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html",
+          "verifiedDate": "2027-01-01"
+        },
+        {
+          "label": "Data security breach: customer update",
+          "publisher": "Smiggle",
+          "url": "https://help.smiggle.com.au/hc/en-au/articles/51551246417677-Data-security-breach-Customer-update",
+          "verifiedDate": "2027-01-01"
+        },
+        {
+          "label": "Data security breach: customer update",
+          "publisher": "Peter Alexander",
+          "url": "https://help.peteralexander.com.au/hc/en-au/articles/51551030862733-Data-security-breach-Customer-update",
+          "verifiedDate": "2027-01-01"
+        },
+        {
+          "label": "Aussie car service giant hit by cyber attack",
+          "publisher": "Yahoo Finance (mycar)",
+          "url": "https://au.finance.yahoo.com/news/aussie-car-giant-hit-cyber-123759756.html",
+          "verifiedDate": "2027-01-01"
+        }
+      ]
     }
   ]
 }

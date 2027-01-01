@@ -63,6 +63,7 @@ rejects('a news index as a source', med, (m) => { m.entries[0].articles[0].url =
 rejects('an insecure source link', cal, (c) => { openDoor(c).sources[0].url = 'http://example.com/story'; }, /invalid source URL/);
 rejects('a door whose story is about another date', cal, (c) => { const d = openDoor(c); d.story = d.story.replace(`${d.day} December 2026`, '31 December 2026'); }, /story does not mention its own date/);
 rejects('a door with a mismatched date', cal, (c) => { openDoor(c).dateLabel = '30 Dec 2026'; }, /dateLabel is/);
+rejects('a source checked after the last update', cal, (c) => { openDoor(c).sources[0].verifiedDate = '2027-12-31'; }, /after the site's last update/);
 rejects('a source without the date it was checked', cal, (c) => { delete openDoor(c).sources[0].verifiedDate; }, /has no verifiedDate/);
 rejects('a missing day', cal, (c) => { c.days.pop(); }, /Expected 31 days/);
 rejects('a forgotten openThroughDay', cal, (c) => { c.meta.openThroughDay -= 1; }, /openThroughDay is/);
@@ -75,7 +76,7 @@ rejects('a breach reported on a quiet-day postcard', cal, (c) => {
   Object.assign(day, { status: 'postcard', greeting: 'x', body: 'x', postmark: 'x' });
 }, /on a postcard day/);
 rejects('an entry from another year', med, (m) => { m.entries[0].dateISO = '2025-12-22'; }, /outside 2026/);
-rejects('a stale update date', cal, (c) => { c.meta.lastUpdated = '2026-12-31'; }, /out of date/);
+rejects('a stale update date', cal, (c) => { c.meta.lastUpdated = '2026-12-01'; }, /out of date/);
 rejects('a stale door count in the README', 'README.md', (t) => t.replace(/`\d+` incident days/, '`99` incident days'), /README\.md is out of date/);
 rejects('a missing door picture', 'assets/fairy-art.js', (t) => t.replace('day-02.jpg', 'day-99.jpg'), /broken image/);
 rejects('a picture nothing uses', 'assets/fairy-art.js', (t) => t.replace(/ {2}'kookaburra-sms'.*\n/, ''), /Unused image: assets\/medieval\/doors\/day-01\.jpg/);

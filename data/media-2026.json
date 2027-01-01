@@ -2,9 +2,136 @@
   "meta": {
     "title": "2026 Australian Security Media Archive",
     "scope": "Publicly reported 2026 Australian cyber incidents, ASX disclosures, and regulator updates.",
-    "lastUpdated": "2026-12-30"
+    "lastUpdated": "2027-01-01"
   },
   "entries": [
+    {
+      "id": "2026-12-31-equifax-credit-files",
+      "dateISO": "2026-12-31",
+      "dateDisplay": "31 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Credit Bureau",
+      "headline": "Equifax Australia Confirms Credit Files Accessed via Lender Login",
+      "summary": "An unauthorised third party used credentials assigned to a lending customer to view individual credit files over three days. ABC News knew of at least 10 consumers alerted to unrequested $1,000 Pepper Money loan enquiries. Equifax disabled the access and is placing blocks on affected reports.",
+      "affected": "10+ consumers known; no total published",
+      "relatedDay": 31,
+      "articles": [
+        { "outlet": "ABC News", "title": "Equifax customers report fraudulent loan attempts after credit files breach", "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766" },
+        { "outlet": "Pickr", "title": "Equifax incident ends a month of hacks that felt like a year", "url": "https://www.pickr.com.au/news/2026/equifax-incident-ends-a-month-of-hacks-that-felt-like-a-year/" }
+      ]
+    },
+    {
+      "id": "2026-12-31-commsec-au10tix",
+      "dateISO": "2026-12-31",
+      "dateDisplay": "31 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Identity & Banking",
+      "headline": "CommSec Warns International Traders Over AU10TIX ID Theft",
+      "summary": "CommSec began notifying international share trading applicants whose passports, driver licences, and facial verification selfies were stolen in a November breach at overseas ID vendor AU10TIX. CommSec said its own systems were unaffected and offered 12 months of Truyu identity monitoring.",
+      "affected": "Small subset of international traders; no total",
+      "relatedDay": 31,
+      "articles": [
+        { "outlet": "ABC News", "title": "CommSec clients have passport and ID details stolen in third-party cyber attack", "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210" },
+        { "outlet": "The Nightly", "title": "Australian passports, drivers’ licence details and facial ID stolen in CommSec supplier hack", "url": "https://thenightly.com.au/business/australian-passports-drivers-licence-details-and-facial-id-stolen-in-commsec-supplier-hack-c-23356236" },
+        { "outlet": "The West Australian", "title": "Australian passports, driver’s licences and facial IDs stolen in CommSec supplier hack", "url": "https://thewest.com.au/business/banking/australian-passports-drivers-licence-details-and-facial-id-stolen-in-commsec-supplier-hack-c-23356143" }
+      ]
+    },
+    {
+      "id": "2026-12-31-smiggle-peter-alexander",
+      "dateISO": "2026-12-31",
+      "dateDisplay": "31 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Retail",
+      "headline": "Smiggle and Peter Alexander Tell Customers of Breaches",
+      "summary": "The two Premier Investments brands posted near-identical notices. First names and email addresses were accessed, plus surnames and mobile numbers where customers had given them. Passwords, payment details and addresses were not.",
+      "affected": "Australia and New Zealand; no total",
+      "relatedDay": 31,
+      "articles": [
+        { "outlet": "Smiggle", "title": "Data security breach: customer update", "url": "https://help.smiggle.com.au/hc/en-au/articles/51551246417677-Data-security-breach-Customer-update" },
+        { "outlet": "Peter Alexander", "title": "Data security breach: customer update", "url": "https://help.peteralexander.com.au/hc/en-au/articles/51551030862733-Data-security-breach-Customer-update" }
+      ]
+    },
+    {
+      "id": "2026-12-31-mycar",
+      "dateISO": "2026-12-31",
+      "dateDisplay": "31 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Automotive",
+      "headline": "mycar Says Online Booking Customers’ Details Were Accessed",
+      "summary": "Tyre and service chain mycar found unauthorised access to part of its website and booking platform on 23 December. Names, contact details and partial payment details were involved, but no full card numbers.",
+      "affected": "Some online customers; no total",
+      "relatedDay": 31,
+      "articles": [
+        { "outlet": "Yahoo Finance", "title": "Aussie car service giant hit by cyber attack", "url": "https://au.finance.yahoo.com/news/aussie-car-giant-hit-cyber-123759756.html" }
+      ]
+    },
+    {
+      "id": "2026-12-31-woolworths-billion-hit",
+      "dateISO": "2026-12-31",
+      "dateDisplay": "31 DEC 2026",
+      "period": "dec2026",
+      "category": "outage",
+      "badgeLabel": "Follow-Up",
+      "headline": "Woolworths Puts December Cyber Sales Hit at About $1.0 Billion",
+      "summary": "In an ASX update, Woolworths estimated its 8 to 30 December cyber disruption cut group sales by about $1.0 billion, led by $860 million in Australian Food. Core SAP and warehouse systems are running again, with online shopping expected back before the end of January.",
+      "affected": "About $1.0B group sales impact",
+      "relatedDay": 14,
+      "followUp": true,
+      "articles": [
+        { "outlet": "Woolworths Group", "title": "ASX announcement: update on Woolworths Group cyber incidents", "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html" },
+        { "outlet": "ABC News", "title": "Woolworths reveals $1 billion cost of cyber attack", "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270" }
+      ]
+    },
+    {
+      "id": "2026-12-31-david-jones-gift-cards",
+      "dateISO": "2026-12-31",
+      "dateDisplay": "31 DEC 2026",
+      "period": "dec2026",
+      "category": "outage",
+      "badgeLabel": "Fraud Suspension",
+      "headline": "David Jones Pauses Gift Card and Rewards Redemptions",
+      "summary": "From 31 December 2026, David Jones temporarily suspended gift card redemptions, David Jones Rewards purchases online and in store, and returns gift cards, citing an increase in fraudulent activity.",
+      "affected": "Gift card & rewards holders",
+      "relatedDay": 31,
+      "articles": [
+        { "outlet": "David Jones", "title": "Consumer notices: David Jones Gift Cards and Rewards", "url": "https://www.davidjones.com/customer-care/consumer-notices" }
+      ]
+    },
+    {
+      "id": "2026-12-30-programmed-fasttrack360",
+      "dateISO": "2026-12-30",
+      "dateDisplay": "30 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Recruitment",
+      "headline": "Programmed Warns Staff and Applicants After FastTrack360 Breach",
+      "summary": "The Access Group found on 17 December that an intruder had downloaded files from FastTrack360, software used by recruitment and labour hire firms. Programmed says ID documents and bank details may be affected, but nobody’s information has been confirmed as compromised.",
+      "affected": "Staff and job applicants; no total",
+      "relatedDay": 30,
+      "articles": [
+        { "outlet": "Programmed", "title": "FastTrack360 security update", "url": "https://programmed.com.au/fasttrack-360-security-update/" },
+        { "outlet": "The Access Group", "title": "Cyber incident update on FastTrack360", "url": "https://www.theaccessgroup.com/en-au/products/fasttrack360/cyber-incident-update/" }
+      ]
+    },
+    {
+      "id": "2026-12-30-mybudget",
+      "dateISO": "2026-12-30",
+      "dateDisplay": "30 DEC 2026",
+      "period": "dec2026",
+      "category": "outage",
+      "badgeLabel": "Budgeting App",
+      "headline": "MyBudget App Returns After Cyber Incident",
+      "summary": "MyBudget took its app and client portal offline after unusual activity on 20 December, and said on 29 December that it was cyber related. The app is back. It says client money is safe, and has not confirmed whether personal information was affected.",
+      "affected": "App users; data impact not confirmed",
+      "relatedWaveId": "december-hackpocalypse-2026",
+      "articles": [
+        { "outlet": "MyBudget", "title": "App and portal update", "url": "https://www.mybudget.com.au/outage/" }
+      ]
+    },
     {
       "id": "2026-12-30-culture-kings",
       "dateISO": "2026-12-30",
@@ -62,7 +189,7 @@
       "category": "breach",
       "badgeLabel": "IT Supply Chain",
       "headline": "ConnectWise Contains Activity on Australian Servers",
-      "summary": "A backup on the affected database servers held encrypted keys for a limited number of partners. ConnectWise reset the keys and restored its Australian portal.",
+      "summary": "A backup on the affected database servers held encrypted keys for a limited number of partners. ConnectWise reset the keys, took its Australian portal down again on 30 December, then restored it and closed the investigation.",
       "affected": "Limited number of partners",
       "relatedDay": 27,
       "articles": [

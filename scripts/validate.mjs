@@ -60,7 +60,11 @@ function requireFields(where, item, fields) {
 function checkDossier(where, item) {
   if (item.category && !CATEGORIES.has(item.category)) fail(`${where} invalid category: ${item.category}`);
   // The dossier prints this date, so every source needs one
-  for (const s of item.sources ?? []) if (!/^2026-\d\d-\d\d$/.test(s.verifiedDate)) fail(`${where} source "${s.label}" has no verifiedDate`);
+  for (const s of item.sources ?? []) {
+    // Stories are strictly 2026, but their sources can still be rechecked after the year ends
+    if (!/^202[67]-\d\d-\d\d$/.test(s.verifiedDate)) fail(`${where} source "${s.label}" has no verifiedDate`);
+    else if (s.verifiedDate > calendar.meta.lastUpdated) fail(`${where} source "${s.label}" was checked after the site's last update`);
+  }
 }
 function checkIcon(where, item) {
   if (item.iconId && !artSource.includes(`'${item.iconId}'`)) fail(`${where} iconId "${item.iconId}" missing in assets/fairy-art.js`);
