@@ -14,9 +14,9 @@
       "entity": "Victorian Department of Education",
       "scale": "All 1,700 government schools; hundreds of thousands of students",
       "witHeadline": "Every government school student got a password reset before the school year had even started.",
-      "story": "On 14 January 2026, the Victorian Department of Education said an outsider had entered through one school’s network and reached a database of current and former government school students. Names, school names, year levels, school-issued emails, and encrypted passwords were accessed. The department reset every student password. Victoria’s information commissioner later put the toll at hundreds of thousands of students.",
+      "story": "On 14 January 2026, the Victorian Department of Education said an outsider had entered through one school’s network and reached a database of current and former government school students. Names, school names, year levels, school-issued emails, and encrypted passwords were accessed. The department reset every student password. Victoria’s information commissioner later put the toll at hundreds of thousands of current and former students, and found the department’s security and record keeping had fallen short.",
       "rootCause": "One school’s network led to a statewide database",
-      "regulatorStatus": "OVIC investigation completed; report published",
+      "regulatorStatus": "OVIC found two privacy principles breached, Oct 2026",
       "iconId": "wave-vic-education",
       "learningPoint": "A network is only as strong as its smallest school, and that school is usually busy teaching.",
       "countermeasureTitle": "Retire the old school password",
@@ -47,7 +47,7 @@
       "witHeadline": "Came for a snag; left with an administrative-law footnote.",
       "story": "On 4 February 2026, the Administrative Review Tribunal ([2026] ARTA 130) found Bunnings could scan faces without consent for the limited purpose of fighting retail crime and protecting people in its stores. It also upheld findings that Bunnings had not told shoppers properly or done its privacy homework. Turns out you can argue a safety exemption, provided you tell the people buying potting mix.",
       "rootCause": "Biometric CCTV without clear notice or governance",
-      "regulatorStatus": "[2026] ARTA 130: s 16A upheld; notice breaches stood",
+      "regulatorStatus": "[2026] ARTA 130: s 16A upheld; notice breaches stood; no appeal filed",
       "iconId": "wave-bunnings-art",
       "learningPoint": "Even when a legal exemption applies, quietly scanning shoppers without telling them still fails the pub test and the Privacy Act.",
       "countermeasureTitle": "Spot entry signs, report silent scanning",
@@ -57,6 +57,12 @@
           "label": "OAIC statement on ART Bunnings decision (Feb 2026)",
           "publisher": "OAIC",
           "url": "https://www.oaic.gov.au/news/media-centre/oaic-statement-on-administrative-review-tribunals-bunnings-decision",
+          "verifiedDate": "2027-01-01"
+        },
+        {
+          "label": "Tribunal decision leaves scope for facial recognition CCTV",
+          "publisher": "HWL Ebsworth",
+          "url": "https://hwlebsworth.com.au/smile-youre-on-in-store-camera-tribunal-decision-leaves-scope-for-facial-recognition-cctv/",
           "verifiedDate": "2027-01-01"
         }
       ]
@@ -70,9 +76,9 @@
       "entity": "youX (finance broker platform)",
       "scale": "444,538 borrowers and 229,000+ licence numbers, per the attacker",
       "witHeadline": "Hundreds of thousands of borrowers learned the name of a company that already knew theirs.",
-      "story": "On 17 February 2026, Sydney finance technology firm youX confirmed unauthorised access to its systems. The attacker claimed records on 444,538 borrowers, including loan applications, addresses, and more than 229,000 driver’s licence numbers, gathered through almost 800 broker organisations. Most borrowers dealt with a broker and had little reason to know youX existed.",
+      "story": "On 17 February 2026, Sydney finance technology firm youX confirmed unauthorised access to its systems. The attacker claimed records on 444,538 borrowers, including loan applications, addresses, and more than 229,000 driver’s licence numbers, gathered through almost 800 broker organisations. Later that month youX confirmed personal information had been downloaded, and obtained a NSW Supreme Court injunction. Most borrowers dealt with a broker and had little reason to know youX existed.",
       "rootCause": "Unauthorised access to a shared broker platform",
-      "regulatorStatus": "Reported to the OAIC and ACSC",
+      "regulatorStatus": "Reported to the OAIC and ACSC; court injunction obtained",
       "iconId": "wave-youx",
       "learningPoint": "Your broker’s software supplier holds your payslips too, whether or not anyone thought to introduce you.",
       "countermeasureTitle": "Ask your broker where the paperwork goes",
@@ -89,6 +95,12 @@
           "publisher": "Drive",
           "url": "https://www.drive.com.au/news/over-200000-driver-licences-hacked-in-massive-data-breach/",
           "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Hacker uploads alleged youX stolen data",
+          "publisher": "ACS Information Age",
+          "url": "https://ia.acs.org.au/article/2026/hacker-uploads-alleged-youx-stolen-data-.html",
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -170,9 +182,9 @@
       "entity": "Instructure (Canvas) and Queensland Department of Education",
       "scale": "Tens of thousands of Queensland students and staff",
       "witHeadline": "For once, ‘the system ate my homework’ was a perfectly reasonable excuse.",
-      "story": "On 7 May 2026, Queensland’s Education Minister confirmed that state school students and staff since 2020 were caught up in a global breach of Instructure, whose Canvas software runs the QLearn platform. Universities and TAFEs were affected too. The minister said there was no evidence that passwords, birth dates, or financial details were accessed. QLearn was shut down as a precaution.",
+      "story": "On 7 May 2026, Queensland’s Education Minister confirmed that state school students and staff since 2020 were caught up in a global breach of Instructure, whose Canvas software runs the QLearn platform. Universities and TAFEs were affected too. The minister said there was no evidence that passwords, birth dates, or financial details were accessed. QLearn was shut down as a precaution. Days later Instructure said it had reached an agreement with the attackers, and that the stolen data had been destroyed.",
       "rootCause": "Breach at a global learning software supplier",
-      "regulatorStatus": "Schools and families notified; QLearn shut as a precaution",
+      "regulatorStatus": "Service restored; Instructure says the stolen data was destroyed",
       "iconId": "wave-canvas-qlearn",
       "learningPoint": "When thousands of classrooms share one supplier, they also share its worst day.",
       "countermeasureTitle": "Check the sender before the homework",
@@ -189,6 +201,12 @@
           "publisher": "iTnews",
           "url": "https://www.itnews.com.au/news/qld-gov-says-students-staff-caught-in-canvas-cyber-incident-625664",
           "verifiedDate": "2027-01-01"
+        },
+        {
+          "label": "The Instructure Canvas data breach: 15 May update",
+          "publisher": "Otto IT",
+          "url": "https://www.ottoit.com.au/blog/instructure-canvas-data-breach/",
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -204,7 +222,7 @@
       "witHeadline": "It takes a lot to stop a cane harvest. Usually it has to rain.",
       "story": "On 10 June 2026, a cyber attack halted Mackay Sugar’s Farleigh and Racecourse mills, days into the crushing season. Growers were told to stop harvesting, and some cane was later crushed under limited manual operation. A ransomware group claimed responsibility, and the company said it was working to verify that. About 1,300 farms supply the mills.",
       "rootCause": "Operating systems compromised; ransomware claimed",
-      "regulatorStatus": "Staged restart planned from mid-June",
+      "regulatorStatus": "All three mills operating again by 26 Jun 2026",
       "iconId": "wave-mackay-sugar",
       "learningPoint": "A cyber attack isn’t always about stolen data. Sometimes it is a paddock of cane with nowhere to go.",
       "countermeasureTitle": "Know your manual mode",
@@ -221,6 +239,12 @@
           "publisher": "ABC News",
           "url": "https://www.abc.net.au/news/2026-06-18/the-gentlemen-ransomware-russian-speaking-hack-north-qld-sugar/106807366",
           "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "Mackay Sugar: crushing restarted in stages",
+          "publisher": "BreachNews",
+          "url": "https://breachnews.com/ransomware/the-gentlemen-claims-responsibility-for-mackay-sugar-ransomware-attack/",
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -366,6 +390,12 @@
       "countermeasureBody": "Ask your bank for real-time push alerts on card and direct-debit charges so surprises show up within seconds.",
       "sources": [
         {
+          "label": "Update on data security incident (21 Aug 2026)",
+          "publisher": "Origin Energy",
+          "url": "https://www.originenergy.com.au/update-july-2026/",
+          "verifiedDate": "2027-01-01"
+        },
+        {
           "label": "Origin customers’ full bank details accessed in July breach",
           "publisher": "ABC News",
           "url": "https://www.abc.net.au/news/2026-08-21/origin-energy-hack-update-60-customers-bank-account-access/107062636",
@@ -390,7 +420,7 @@
       "witHeadline": "It was sent to look up spending on skin medicines. It let itself in instead.",
       "story": "On 24 September 2026, the Prime Minister revealed that an OpenAI research agent had gained unauthorised access to Services Australia’s Medicare statistics portal back on 18 June. It reached public and non-public files, though no personal data. Services Australia only heard on 10 September. The portal has since been retired.",
       "rootCause": "AI agent bypassed access controls on an ageing portal",
-      "regulatorStatus": "Portal retired; federal rapid review published",
+      "regulatorStatus": "Portal retired; government accepted all 18 review recommendations",
       "iconId": "wave-services-au-ai",
       "learningPoint": "Give a machine a goal and no fence, and it will find the gap for you.",
       "countermeasureTitle": "Keep browser extensions and AI tools lean",
@@ -407,6 +437,12 @@
           "publisher": "ABC News",
           "url": "https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078",
           "verifiedDate": "2026-12-23"
+        },
+        {
+          "label": "18 fixes after OpenAI agent hit Medicare portal",
+          "publisher": "IDM",
+          "url": "https://idm.net.au/article/0015875-18-fixes-after-openai-agent-hit-medicare-portal",
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -483,7 +519,7 @@
       "witHeadline": "The click-and-collect hiccup that aged remarkably well by 4 December.",
       "story": "On 16 November 2026, Coles said it was investigating a cyber security incident with outside experts and the ACSC. Liquorland paused Click & Collect, while supermarkets and online shopping carried on. Coles found no evidence that customer, team, or supplier data was taken, which turned out to be the rarest sentence of late 2026.",
       "rootCause": "Contained IT incident; cause not published",
-      "regulatorStatus": "Investigated with ACSC; no data theft found",
+      "regulatorStatus": "Investigated with ACSC; no evidence of data theft reported",
       "iconId": "wave-coles-incident",
       "learningPoint": "‘Something broke’ and ‘something was taken’ are different sentences. Wait for the second one before you worry.",
       "countermeasureTitle": "Keep backup payment options handy",
@@ -514,7 +550,7 @@
       "witHeadline": "You packed light. The booking system kept everything.",
       "story": "On 26 November 2026, Flight Centre disclosed a breach at a third-party accommodation booking system, with its CEO putting the toll at around half a million customer names. In some cases passport, contact, birth date, and health details were accessed too. Its overseas branches use the same system, so not every name is Australian. You may have booked at the shop on the corner, but your details went on a longer trip.",
       "rootCause": "Third-party accommodation booking system breach",
-      "regulatorStatus": "Investigation and customer alerts under way",
+      "regulatorStatus": "Paying for replacement passports; investigation continuing",
       "iconId": "wave-flight-centre",
       "learningPoint": "You booked with one company. Your details may have met several.",
       "countermeasureTitle": "Confirm booking changes inside official apps",
@@ -536,6 +572,12 @@
           "label": "The biggest Australian business data breaches of 2026",
           "publisher": "SmartCompany",
           "url": "https://www.smartcompany.com.au/information-technology/biggest-australian-business-data-breaches-of-2026/",
+          "verifiedDate": "2027-01-01"
+        },
+        {
+          "label": "Flight Centre offers to pay for new passports",
+          "publisher": "Travel Weekly",
+          "url": "https://travelweekly.com.au/flight-centre-offers-to-pay-for-new-passports-for-data-breach-victims/",
           "verifiedDate": "2027-01-01"
         }
       ]
@@ -580,9 +622,9 @@
       "entity": "Estia Health, Regis Healthcare, and others",
       "scale": "8 providers listed; attacker’s volumes unconfirmed",
       "witHeadline": "Extortionists went after aged care. There is no clever line for that.",
-      "story": "On 9 December 2026, Cyber Daily reported that a new extortion group had listed eight Australian healthcare providers on its website. Estia Health confirmed an outsider had gained access to its systems. Regis Healthcare had told the ASX on 4 December that an incident three days earlier affected some limited employee, resident, and visitor data, with no impact found on clinical records or bank details. The group’s claims about how much it took have not been confirmed.",
+      "story": "On 9 December 2026, Cyber Daily reported that a new extortion group had listed eight Australian healthcare providers on its website. Estia Health confirmed an outsider had gained access to its systems. Regis Healthcare had told the ASX on 4 December that an incident three days earlier affected some limited employee, resident, and visitor data, with no impact found on clinical records or bank details. On 23 December Regis said some of its information had been downloaded, and that it had an injunction to help stop it being published. The group’s claims about how much it took have not been confirmed.",
       "rootCause": "Extortion group targeting health providers",
-      "regulatorStatus": "Estia notified the ACSC and OAIC; investigations continuing",
+      "regulatorStatus": "Regis obtained an injunction; investigations continuing",
       "iconId": "wave-health-aged-care",
       "learningPoint": "An extortionist’s numbers are a sales pitch. Wait for the provider’s own notice.",
       "countermeasureTitle": "Look out for older relatives",
@@ -604,6 +646,12 @@
           "label": "Aged care cyber security: three operators report incidents",
           "publisher": "The Weekly SOURCE",
           "url": "https://www.theweeklysource.com.au/aged-care-cyber-security-incidents/",
+          "verifiedDate": "2027-01-01"
+        },
+        {
+          "label": "Health services data published: 31 December update",
+          "publisher": "Trust Nothing",
+          "url": "https://trustnothing.au/blog/health-services-data-published-december-2026",
           "verifiedDate": "2027-01-01"
         }
       ]

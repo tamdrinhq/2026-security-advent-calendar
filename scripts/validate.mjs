@@ -175,7 +175,7 @@ for (const [file, phrases] of Object.entries(quoted)) {
 }
 
 /* ---------- Links between files in this repository ---------- */
-for (const file of ['README.md', 'CONTRIBUTING.md', 'docs/sources-and-audit.md', 'docs/architecture.md', 'index.html', '404.html']) {
+for (const file of ['README.md', 'CONTRIBUTING.md', 'SECURITY.md', 'docs/sources-and-audit.md', 'docs/architecture.md', 'index.html', '404.html']) {
   // <base> names the deployed folder, not a file in this repository
   const text = readText(file).replace(/<base [^>]*>/g, '');
   const folder = path.dirname(path.join(root, file));

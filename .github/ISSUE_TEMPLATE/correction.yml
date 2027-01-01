@@ -1,0 +1,25 @@
+name: Correction or update
+description: A fact, date, number or link that is wrong or out of date
+title: "Correction: "
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+      placeholder: Door 16, or the name of a 2026 Wave dossier
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change, and to what?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source
+      description: The address of the specific page, not a homepage. Never link to stolen data.
+      placeholder: https://
+    validations:
+      required: true
