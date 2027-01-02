@@ -243,8 +243,8 @@ function renderCounter() {
 /* ---------- View Transitions Tab Switch ---------- */
 function switchTab(nextTab, pushHash = true) {
   if (!TABS.includes(nextTab)) return;
+  state.tab = nextTab; // at once: the fade below can start late, above all on iPhones
   const apply = () => {
-    state.tab = nextTab;
     document.querySelectorAll('.tab-btn').forEach((btn) => {
       btn.setAttribute('aria-selected', btn.dataset.tab === nextTab ? 'true' : 'false');
       btn.tabIndex = btn.dataset.tab === nextTab ? 0 : -1;

@@ -380,18 +380,22 @@ test.describe('motion and Easter eggs', () => {
     await expect(dialog(page)).toBeVisible();
   });
 
-  test('changing tabs quickly causes no errors, and a door never opens over another tab', async ({ page }) => {
+  test('a slow or skipped fade between tabs causes no errors, and no door opens over another tab', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'no-preference' });
+    // Stands in for the real fade: it starts after a door has finished swinging, and is then skipped.
+    // The page fixture fails this test if the skipped fade is reported as an error.
+    await page.addInitScript(() => {
+      document.startViewTransition = (update) => {
+        setTimeout(update, 700);
+        return { ready: Promise.reject(new DOMException('Transition was skipped', 'AbortError')) };
+      };
+    });
     await openSite(page);
-    // The page fixture fails this test if a skipped fade is reported as an error
-    await page.evaluate(() => { for (const tab of ['wave', 'archives', 'protect', 'calendar']) document.getElementById(`tab-${tab}`).click(); });
-    await expect(page.locator('#panel-calendar')).toBeVisible();
     await page.evaluate((day) => {
       document.querySelector(`[data-open="${day}"]`).click();
       document.getElementById('tab-wave').click();
     }, firstIncident);
     await expect(page.locator('#panel-wave')).toBeVisible();
-    await page.waitForTimeout(800);
     await expect(dialog(page)).toBeHidden();
   });
 
