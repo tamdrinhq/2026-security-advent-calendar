@@ -163,7 +163,8 @@ for (const other of [wave, media]) if (other.meta.lastUpdated !== updated) fail(
 const formatDate = (month) => new Intl.DateTimeFormat('en-AU', { day: 'numeric', month, year: 'numeric', timeZone: 'UTC' }).format(new Date(`${updated}T00:00:00Z`));
 const overview = [`${incidents} incidents, ${postcards} postcards`, `${wave.entries.length} Wave, ${media.entries.length} archive`, `updated ${formatDate('short')}`];
 const quoted = {
-  'README.md': [`\`${incidents}\` incident days`, `\`${postcards}\` printable`],
+  'README.md': [`\`${incidents}\` incident days`, `\`${postcards}\` printable`, formatDate('long')],
+  'CONTRIBUTING.md': [formatDate('long')],
   'docs/sources-and-audit.md': [`\`${incidents}\` incident days`, `\`${postcards}\` printable`, `\`${wave.entries.length}\` major`, `\`${media.entries.length}\` strictly`, formatDate('long')],
   'docs/assets/calendar-overview-light.svg': overview,
   'docs/assets/calendar-overview-dark.svg': overview,

@@ -3,7 +3,7 @@
     "title": "The 2026 Australian Security Advent Calendar",
     "daysSinceLastMajorBreach": 0,
     "lastMajorBreachNote": "as 2026 closed (Equifax and CommSec, 31 Dec)",
-    "lastUpdated": "2027-01-01"
+    "lastUpdated": "2027-01-02"
   },
   "days": [
     {
@@ -83,7 +83,7 @@
           "label": "Woolworths Group cyber incident page",
           "publisher": "Woolworths Group",
           "url": "https://www.woolworthsgroup.com.au/au/en/cyber-incident.html",
-          "verifiedDate": "2027-01-01"
+          "verifiedDate": "2027-01-02"
         }
       ]
     },
@@ -115,7 +115,7 @@
           "label": "Woolworths Group cyber incident page",
           "publisher": "Woolworths Group",
           "url": "https://www.woolworthsgroup.com.au/au/en/cyber-incident.html",
-          "verifiedDate": "2027-01-01"
+          "verifiedDate": "2027-01-02"
         },
         {
           "label": "Australia Post hack exposes data of 5 million Australians",
@@ -216,7 +216,7 @@
           "label": "Woolworths Group cyber incident page",
           "publisher": "Woolworths Group",
           "url": "https://www.woolworthsgroup.com.au/au/en/cyber-incident.html",
-          "verifiedDate": "2027-01-01"
+          "verifiedDate": "2027-01-02"
         },
         {
           "label": "Australia Post hack exposes data of 5 million Australians",
@@ -278,7 +278,7 @@
           "label": "Queensland Government cyber response",
           "publisher": "Queensland Government",
           "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
-          "verifiedDate": "2027-01-01"
+          "verifiedDate": "2027-01-02"
         }
       ]
     },
@@ -404,7 +404,7 @@
           "label": "Queensland Government cyber response",
           "publisher": "Queensland Government",
           "url": "https://www.cdsb.qld.gov.au/news/cyber-response",
-          "verifiedDate": "2027-01-01"
+          "verifiedDate": "2027-01-02"
         },
         {
           "label": "Victims’ and witnesses’ information accessed in Justice Department scam",
@@ -802,12 +802,12 @@
       "title": "ASIC Goes Offline, Petbarn & Smith Family",
       "entity": "ASIC, Treasury, Petbarn, The Smith Family & WEHI",
       "category": "breach",
-      "scale": "ASIC dark until 4 Jan; customer totals not published",
+      "scale": "ASIC closed 23 Dec to 4 Jan; customer totals not published",
       "tagline": "Closed for Christmas, on expert advice",
       "witHeadline": "The corporate regulator went off the register, politely and on purpose.",
       "story": "On Wednesday 23 December 2026, ASIC closed its online registers and portals from 5pm until 9am on 4 January. It was a precaution on Australian Signals Directorate advice, and no breach was reported. Treasury’s foreign investment portal and several employment department systems announced breaks too. Petbarn told customers that someone had reached a database on 18 and 19 December holding contact details, birth dates, order histories, and partial card details, but no full card numbers. The Smith Family warned that details typed into some donation pages may have been accessed through its supplier Funraisin, and SBS reported a breach at medical research institute WEHI involving volunteer blood donors.",
       "rootCause": "Precautionary closures; a customer database and a donation supplier",
-      "regulatorStatus": "ASIC due back 9am, 4 Jan; Petbarn and Funraisin investigating",
+      "regulatorStatus": "ASIC closure planned to 9am, 4 Jan; Petbarn and Funraisin investigating",
       "iconId": "service-shutdown",
       "learningPoint": "Nobody can break into a counter that is shut. If the watch is going on holidays, some of the doors should too.",
       "countermeasureTitle": "Turn off what nobody will be watching",
@@ -841,7 +841,7 @@
           "label": "Australian data breach tracker",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker",
-          "verifiedDate": "2027-01-01"
+          "verifiedDate": "2027-01-02"
         }
       ]
     },
@@ -885,7 +885,7 @@
           "label": "Australian data breach tracker",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker",
-          "verifiedDate": "2027-01-01"
+          "verifiedDate": "2027-01-02"
         }
       ]
     },
@@ -923,7 +923,7 @@
           "label": "Australian data breach tracker",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker",
-          "verifiedDate": "2027-01-01"
+          "verifiedDate": "2027-01-02"
         }
       ]
     },
@@ -1017,7 +1017,7 @@
           "label": "Australian data breach tracker",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker",
-          "verifiedDate": "2027-01-01"
+          "verifiedDate": "2027-01-02"
         },
         {
           "label": "ConnectWise Portal for Australia: investigation closed",
@@ -1050,13 +1050,13 @@
           "label": "Important security update for all CSP partners",
           "publisher": "Synnex Australia",
           "url": "https://synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security",
-          "verifiedDate": "2027-01-01"
+          "verifiedDate": "2027-01-02"
         },
         {
           "label": "Australian data breach tracker",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker",
-          "verifiedDate": "2027-01-01"
+          "verifiedDate": "2027-01-02"
         },
         {
           "label": "What Huntress found at Synnex Australia",
@@ -1081,13 +1081,46 @@
     {
       "day": 29,
       "dateLabel": "29 Dec 2026",
-      "status": "postcard",
-      "title": "The Inbox Takes a Breather",
-      "tagline": "A quieter day, print postcard",
+      "status": "openable",
+      "title": "Chemist Warehouse & MyBudget",
+      "entity": "Chemist Warehouse and MyBudget",
+      "category": "breach",
+      "scale": "About 4,300 Chemist Warehouse customers; MyBudget impact not confirmed",
+      "tagline": "Padlock on, letterbox wide open",
+      "witHeadline": "This door used to be a postcard about a lovely quiet day. Then the chemist rang.",
+      "story": "On Tuesday 29 December 2026, Chemist Warehouse shut down a breach it says had been hidden in its records for several weeks. It told the public on 1 January. About 4,300 customers in Australia and New Zealand had personal details accessed, along with the last four digits and expiry dates of their cards. The records came from online payments declined as possible fraud. The chain said no health information was reached, and took its website offline for more security work. On 10 December its owner, Sigma Healthcare, had said no data breach had occurred. Also on 29 December, budgeting service MyBudget said the trouble that took its app and client portal offline was cyber related. It had not confirmed whether personal information was affected.",
+      "rootCause": "Not published by either company",
+      "regulatorStatus": "Chemist Warehouse told authorities and is contacting customers",
       "iconId": "wombat-padlock",
-      "postmark": "QUIET\n29 DEC\n2026",
-      "greeting": "Wishing You an Uneventful New Year",
-      "body": "We found no new Australian data breach on 29 December, though MyBudget did tie its app outage to a cyber incident. The wombat is not getting attached. Spend the peace wisely: update your phone, finish the ham, and give your passwords a decent burial."
+      "learningPoint": "A payment that never went through still leaves a record. Shops keep the failures too.",
+      "countermeasureTitle": "Be wary of a call about a failed payment",
+      "countermeasureBody": "Someone who knows your last four digits and expiry date can sound just like your bank. Hang up, then ring the number on the back of your card.",
+      "sources": [
+        {
+          "label": "Chemist Warehouse finds breach of declined payments dataset",
+          "publisher": "iTnews",
+          "url": "https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300",
+          "verifiedDate": "2027-01-02"
+        },
+        {
+          "label": "Chemist Warehouse finds a hidden data breach 19 days after ruling one out",
+          "publisher": "The Next Web",
+          "url": "https://thenextweb.com/news/chemist-warehouse-data-breach-4300-customers-website-offline",
+          "verifiedDate": "2027-01-02"
+        },
+        {
+          "label": "App and portal update",
+          "publisher": "MyBudget",
+          "url": "https://www.mybudget.com.au/outage/",
+          "verifiedDate": "2027-01-02"
+        },
+        {
+          "label": "Australian data breach tracker",
+          "publisher": "IronSights",
+          "url": "https://ironsights.com.au/australian-data-breach-tracker",
+          "verifiedDate": "2027-01-02"
+        }
+      ]
     },
     {
       "day": 30,
@@ -1099,7 +1132,7 @@
       "scale": "No totals published; both came through a supplier",
       "tagline": "Another streetwear parcel from the same review app",
       "witHeadline": "The drop nobody queued for.",
-      "story": "On Wednesday 30 December 2026, Australian data breach trackers listed a customer notice from streetwear retailer Culture Kings. The company emailed shoppers to say names, email addresses, phone numbers, and products ordered had been copied in the third-party Yotpo breach that Yotpo confirmed on 13 December. Culture Kings said passwords, payment details, and street addresses were not involved, and its own systems were unaffected. The same day, staffing firm Programmed said an intruder had got into FastTrack360, the recruitment software it uses. Details of staff and job applicants may be affected, including ID documents and bank details. Neither gave a total.",
+      "story": "On Wednesday 30 December 2026, streetwear retailer Culture Kings was reported to have emailed shoppers to say names, email addresses, phone numbers, and products ordered had been copied in the third-party Yotpo breach that Yotpo confirmed on 13 December. Culture Kings said passwords, payment details, and street addresses were not involved, and its own systems were unaffected. The same day, staffing firm Programmed said an intruder had got into FastTrack360, the recruitment software it uses. Details of staff and job applicants may be affected, including ID documents and bank details. Neither gave a total.",
       "rootCause": "Supplier breaches: Yotpo (reviews) and FastTrack360 (recruitment)",
       "regulatorStatus": "Yotpo confirmed 13 Dec; FastTrack360 investigation continuing",
       "iconId": "culture-kings-yotpo",
@@ -1108,10 +1141,16 @@
       "countermeasureBody": "If you bought streetwear online this year, treat texts or emails quoting the exact item as unverified and check your order directly on the store’s site.",
       "sources": [
         {
+          "label": "Culture Kings warns shoppers after data incident",
+          "publisher": "Gold Coast Magazine",
+          "url": "https://gcmag.com.au/culture-kings-warns-shoppers-after-data-incident/",
+          "verifiedDate": "2027-01-02"
+        },
+        {
           "label": "Australian data breach tracker (Culture Kings, 30 Dec)",
           "publisher": "IronSights",
           "url": "https://ironsights.com.au/australian-data-breach-tracker",
-          "verifiedDate": "2027-01-01"
+          "verifiedDate": "2027-01-02"
         },
         {
           "label": "FastTrack360 security update",

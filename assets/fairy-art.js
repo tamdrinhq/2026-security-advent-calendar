@@ -40,7 +40,7 @@ const DOOR_ART_MAP = {
   'boxing-day-bell': 'assets/medieval/doors/day-26-boxing-day-bell.jpg',
   'counting-ledger': 'assets/medieval/doors/day-27-counting-ledger.jpg',
   'borrowed-key': 'assets/medieval/doors/day-28-borrowed-key.jpg',
-  'wombat-padlock': 'assets/medieval/doors/day-29-quiet-postcard.jpg',
+  'wombat-padlock': 'assets/medieval/doors/day-29-wombat-padlock.jpg',
   'culture-kings-yotpo': 'assets/medieval/doors/day-30-culture-kings.jpg',
   'health-owlet': 'assets/medieval/doors/day-31-owl-scribe.jpg',
   'wave-vic-education': 'assets/medieval/wave/vic-education.jpg',

@@ -8,11 +8,11 @@
 
 December 2026 was a rough month for Australian data. This is the month as an advent calendar: one door a day, drawn like a 1480s Flemish *Book of Hours*, with dry wit, checked sources and one useful thing to do about each story.
 
-All 31 doors are open. Corrections are still welcome.
+The calendar is complete. It records what was known on 2 January 2027, and no further updates are planned.
 
 ## What is inside
 
-- **I. Advent Calendar:** `28` incident days, `3` printable 6×4 postcards for the quiet ones, and a brass breach counter.
+- **I. Advent Calendar:** `29` incident days, `2` printable 6×4 postcards for the quiet ones, and a brass breach counter.
 - **II. The 2026 Wave:** the year's other standout incidents, court rulings and regulator milestones.
 - **III. Media Archives:** public reporting, ASX disclosures and regulator updates, with search and filters.
 - **IV. Protect Yourself:** six illustrated habits that make stolen details less useful.

@@ -224,6 +224,15 @@ test.describe('dialog and keyboard', () => {
     await expect(page).toHaveURL(/#day-1$/);
   });
 
+  test('the postcard fields show where the keyboard is', async ({ page }) => {
+    test.skip(!postcards.length, 'no postcards');
+    await openSite(page, `#day-${postcards[0].day}`);
+    const line = page.locator('.pc-line-row').first();
+    await expect(line).toHaveCSS('box-shadow', 'none');
+    await page.getByLabel('Postcard recipient').focus();
+    await expect(line).not.toHaveCSS('box-shadow', 'none');
+  });
+
   test('tabs follow the arrow, Home and End keys', async ({ page }) => {
     await openSite(page);
     await page.locator('#tab-calendar').focus();
@@ -369,6 +378,21 @@ test.describe('motion and Easter eggs', () => {
     await page.locator(`[data-open="${firstIncident}"]`).click();
     await expect(page.locator(`[data-slot="${firstIncident}"]`)).toHaveClass(/is-swinging/);
     await expect(dialog(page)).toBeVisible();
+  });
+
+  test('changing tabs quickly causes no errors, and a door never opens over another tab', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'no-preference' });
+    await openSite(page);
+    // The page fixture fails this test if a skipped fade is reported as an error
+    await page.evaluate(() => { for (const tab of ['wave', 'archives', 'protect', 'calendar']) document.getElementById(`tab-${tab}`).click(); });
+    await expect(page.locator('#panel-calendar')).toBeVisible();
+    await page.evaluate((day) => {
+      document.querySelector(`[data-open="${day}"]`).click();
+      document.getElementById('tab-wave').click();
+    }, firstIncident);
+    await expect(page.locator('#panel-wave')).toBeVisible();
+    await page.waitForTimeout(800);
+    await expect(dialog(page)).toBeHidden();
   });
 
   test('the breach counter always settles on the number in the data', async ({ page }) => {

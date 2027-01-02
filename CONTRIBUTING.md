@@ -1,12 +1,11 @@
 # Contributing
 
-Thanks for helping keep Australia's unofficial December 2026 security advent calendar accurate, funny, and genuinely useful.
+The calendar is complete. It records what was known on 2 January 2027, and no further updates are planned. Later news is not being added, but if a fact was wrong, please say so.
 
-## What we welcome
+## What still helps
 
-- **Citation corrections & updates:** Did an OAIC investigation move forward, a Federal Court penalty land, or a primary regulator link change? Open a PR updating `data/incidents.json` with the `https://` address of the page itself, and set `verifiedDate` to the day you opened it. The door prints that date.
-- **Countermeasure improvements:** Keep advice concise, practical, free where possible, and grounded in official Australian guidance (ASD/ACSC, IDCARE, Scamwatch, NASC, OAIC, ACMA).
-- **Bug & accessibility fixes:** Improvements to keyboard navigation, contrast, screen-reader labels, or mobile stamp layout are always appreciated.
+- **Corrections:** Open an issue, or a pull request that edits the entry in `data/` with the `https://` address of the page itself. Set `verifiedDate` to the day you opened it. The door prints that date.
+- **Bugs and accessibility problems:** Anything broken on a phone, with a keyboard, or with a screen reader.
 
 ## Editorial & legal guardrails
 

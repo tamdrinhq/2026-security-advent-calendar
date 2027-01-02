@@ -1,5 +1,5 @@
-name: Correction or update
-description: A fact, date, number or link that is wrong or out of date
+name: Correction
+description: A fact, date, number or link that is wrong. Later news is not being added.
 title: "Correction: "
 body:
   - type: input
