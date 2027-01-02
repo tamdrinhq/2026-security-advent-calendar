@@ -1,6 +1,6 @@
 /* ==========================================================================
    The 2026 Australian Security Advent Calendar
-   Unified 1480s Flemish Book of Hours Australian Fairy Tale
+   Drawn as a 1480s Flemish Book of Hours with Australian animals and plants
    © 2026 Tamdrin. All rights reserved.
    ========================================================================== */
 
@@ -161,7 +161,7 @@ body::before {
   z-index: 1;
 }
 
-/* Document-Anchored Illuminated Folio Frame (zero overlap while scrolling) */
+/* The illuminated frame around the page */
 .folio-frame {
   position: relative;
   min-height: 100vh;
@@ -206,7 +206,7 @@ body::before {
 .folio-rail-left { left: 14px; }
 .folio-rail-right { right: 14px; transform: scaleX(-1); }
 
-/* Unified 1480s Book of Hours Australian Native Flora & Fauna Marginalia */
+/* Corner artwork: native flora and fauna */
 .botanical-frame {
   position: absolute;
   inset: 0;
@@ -328,7 +328,7 @@ body::before {
 }
 
 /* ==========================================================================
-   Concept 1: Illuminated Manuscript Rubric Header
+   Title
    ========================================================================== */
 .masthead {
   text-align: center;
@@ -464,7 +464,7 @@ body::before {
 }
 
 /* ==========================================================================
-   Concept 1: 4 Gothic Pointed-Arch Folio Ledger Tabs (Tight Rhythm)
+   Tabs: four pointed arches
    ========================================================================== */
 .tab-nav {
   position: relative;
@@ -1516,7 +1516,7 @@ body::before {
 .dossier-nav-btn:disabled { opacity: 0.4; cursor: default; }
 
 /* ==========================================================================
-   Style A: Printable 6x4 Dual-Panel Holiday Postcard
+   Printable 6x4 postcard
    ========================================================================== */
 .dossier-dialog.is-postcard-dialog {
   width: min(820px, calc(100% - 24px));
@@ -1687,8 +1687,12 @@ body::before {
   font-style: italic;
   font-size: 0.96rem;
   color: #2b1c12;
-  outline: none;
+  outline: none; /* the whole line lights up instead, below */
   padding: 0;
+}
+.pc-line-row:focus-within {
+  border-bottom-color: var(--crimson);
+  box-shadow: 0 2px 0 var(--crimson);
 }
 
 .pc-print-btn {

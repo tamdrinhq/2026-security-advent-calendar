@@ -2,7 +2,7 @@
   "meta": {
     "title": "2026 Australian Security Media Archive",
     "scope": "Publicly reported 2026 Australian cyber incidents, ASX disclosures, and regulator updates.",
-    "lastUpdated": "2027-01-01"
+    "lastUpdated": "2027-01-02"
   },
   "entries": [
     {
@@ -118,21 +118,6 @@
       ]
     },
     {
-      "id": "2026-12-30-mybudget",
-      "dateISO": "2026-12-30",
-      "dateDisplay": "30 DEC 2026",
-      "period": "dec2026",
-      "category": "outage",
-      "badgeLabel": "Budgeting App",
-      "headline": "MyBudget App Returns After Cyber Incident",
-      "summary": "MyBudget took its app and client portal offline after unusual activity on 20 December, and said on 29 December that it was cyber related. The app is back. It says client money is safe, and has not confirmed whether personal information was affected.",
-      "affected": "App users; data impact not confirmed",
-      "relatedWaveId": "december-hackpocalypse-2026",
-      "articles": [
-        { "outlet": "MyBudget", "title": "App and portal update", "url": "https://www.mybudget.com.au/outage/" }
-      ]
-    },
-    {
       "id": "2026-12-30-culture-kings",
       "dateISO": "2026-12-30",
       "dateDisplay": "30 DEC 2026",
@@ -144,7 +129,39 @@
       "affected": "No total published",
       "relatedDay": 30,
       "articles": [
+        { "outlet": "Gold Coast Magazine", "title": "Culture Kings warns shoppers after data incident", "url": "https://gcmag.com.au/culture-kings-warns-shoppers-after-data-incident/" },
         { "outlet": "IronSights", "title": "Australian data breach tracker", "url": "https://ironsights.com.au/australian-data-breach-tracker" }
+      ]
+    },
+    {
+      "id": "2026-12-29-chemist-warehouse",
+      "dateISO": "2026-12-29",
+      "dateDisplay": "29 DEC 2026",
+      "period": "dec2026",
+      "category": "breach",
+      "badgeLabel": "Retail",
+      "headline": "Chemist Warehouse Shuts Down a Breach Hidden for Weeks",
+      "summary": "Personal details, last four card digits, and expiry dates were accessed in records of declined online payments. Chemist Warehouse shut the breach down on 29 December and disclosed it on 1 January 2027. It said no health information was reached.",
+      "affected": "About 4,300 customers, including New Zealand",
+      "relatedDay": 29,
+      "articles": [
+        { "outlet": "iTnews", "title": "Chemist Warehouse finds breach of declined payments dataset", "url": "https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300" },
+        { "outlet": "The Next Web", "title": "Chemist Warehouse finds a hidden data breach 19 days after ruling one out", "url": "https://thenextweb.com/news/chemist-warehouse-data-breach-4300-customers-website-offline" }
+      ]
+    },
+    {
+      "id": "2026-12-29-mybudget",
+      "dateISO": "2026-12-29",
+      "dateDisplay": "29 DEC 2026",
+      "period": "dec2026",
+      "category": "outage",
+      "badgeLabel": "Budgeting App",
+      "headline": "MyBudget Says App Outage Was Cyber Related",
+      "summary": "MyBudget took its app and client portal offline after unusual activity on 20 December. The app was back by 30 December, with the portal still offline. It says client money is safe, and has not confirmed whether personal information was affected.",
+      "affected": "App users; data impact not confirmed",
+      "relatedDay": 29,
+      "articles": [
+        { "outlet": "MyBudget", "title": "App and portal update", "url": "https://www.mybudget.com.au/outage/" }
       ]
     },
     {
@@ -393,7 +410,7 @@
       "category": "breach",
       "badgeLabel": "Education",
       "headline": "Fake IT Call Costs University of Queensland 14,861 Records",
-      "summary": "Attackers posing as university IT staff on Microsoft Teams got into one staff account and copied records, which were published online on 1 January 2027. The university is still working out whose details they contain. This is separate from the Blackboard outage.",
+      "summary": "Attackers posing as university IT staff on Microsoft Teams got into one staff account and copied records, which were published online on 1 January 2027. Early signs are that they include names, UQ ID numbers, safety reports, student immunisation records, and some old salaries. This is separate from the Blackboard outage.",
       "affected": "14,861 records, not people",
       "relatedWaveId": "december-hackpocalypse-2026",
       "articles": [

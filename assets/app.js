@@ -255,7 +255,8 @@ function switchTab(nextTab, pushHash = true) {
     if (pushHash) history.replaceState(null, '', `#${nextTab}`);
   };
   if (document.startViewTransition && !prefersReducedMotion()) {
-    document.startViewTransition(apply);
+    // Changing tab again mid-fade skips the first fade, which the browser reports as an error
+    document.startViewTransition(apply).ready.catch(() => {});
   } else {
     apply();
   }
@@ -302,7 +303,8 @@ function triggerDoorOpen(dayNum) {
   if (slot && !prefersReducedMotion() && !state.opened.has(dayNum)) {
     slot.classList.add('is-swinging');
     setTimeout(() => {
-      openDossier(dayNum);
+      // The visitor may have moved to another tab while the door was swinging
+      if (state.tab === 'calendar') openDossier(dayNum);
       setTimeout(() => slot.classList.remove('is-swinging'), 300);
     }, 340);
   } else {

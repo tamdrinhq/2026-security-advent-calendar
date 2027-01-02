@@ -23,10 +23,10 @@ A static site with no framework and no build step. The browser loads one page, t
 
 ## Correcting an entry
 
-All 31 doors are open, so changes from here are corrections and follow-ups.
+The calendar is complete, so the only changes left are corrections.
 
 1. Edit the entry in `data/`. Cite a specific page, and set its `verifiedDate` to the day you opened it. A source may be rechecked in 2027, but every story stays in 2026.
-2. Later news about a door gets its own entry in `data/media-2026.json`, newest first, with `"followUp": true`.
+2. December news that came after a door has its own entry in `data/media-2026.json`, newest first, with `"followUp": true`.
 3. Set the same `lastUpdated` in all three data files.
 4. Run `node scripts/validate.mjs`. It lists every count and date in the docs that needs changing.
 
